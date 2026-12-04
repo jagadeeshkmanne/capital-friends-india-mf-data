@@ -1,0 +1,638 @@
+{
+  "about": "Where each fund house publishes its monthly portfolio files. README.md (\"When a fund house changes its site\") explains every field.",
+  "fundHouses": [
+    {
+      "id": "360-one",
+      "name": "360 ONE Mutual Fund",
+      "enabled": true,
+      "site": "https://www.360.one/asset/mutual-funds/downloads/",
+      "format": "https://x-docket.360.one/IN_MF_MONTHLY_PORTFOLIO_{Mon}{YYYY}{*}.xlsx",
+      "page": "https://www.360.one/asset/mutual-funds/downloads/",
+      "note": "One workbook a month, a sheet per scheme; the file name ends in a hash, so the page finds it."
+    },
+    {
+      "id": "abakkus",
+      "name": "Abakkus Mutual Fund",
+      "enabled": true,
+      "site": "https://www.abakkusmf.com/statutory-disclosures.html",
+      "format": "https://www.abakkusmf.com/uploads/Abakkus_MF_{Month}_{DD}_{YYYY}_{*}.xls",
+      "page": "https://www.abakkusmf.com/statutory-disclosures.html",
+      "browser": "page",
+      "note": "One workbook for all schemes. The page is filled in by a script, so it is read in the browser."
+    },
+    {
+      "id": "aditya-birla-sun-life",
+      "name": "Aditya Birla Sun Life Mutual Fund",
+      "enabled": true,
+      "site": "https://mutualfund.adityabirlacapital.com/forms-and-downloads/portfolio",
+      "format": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/monthly-portfolio/{YYYY}/{*}{DD}{MM}{YYYY}{*}.zip",
+      "page": "https://mutualfund.adityabirlacapital.com/postlogin/CustomApi/Resources/FactsheetAccordionById?id=3ccab227-9de5-4494-b78d-2b4f7c0c054a&ctype=%2Fsitecore%2Fcontent%2FRoot%2FBSL%2FLibrary%2FLists%2FFAQ%2FCustomer%20Types%2FIndividual&month=%20&year=0 HOST:https://mutualfund.adityabirlacapital.com",
+      "names": {
+        "ABSLUS03": "Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Fund Of Funds",
+        "ABSLUS10": "Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Fund Of Funds"
+      },
+      "note": "One zip a month holding one .xls, a sheet per scheme; the file list is JSON behind the portfolio page."
+    },
+    {
+      "id": "alphagrep",
+      "name": "AlphaGrep Mutual Fund",
+      "enabled": true,
+      "site": "https://www.alphagrepmf.ai/disclosures",
+      "format": "auto",
+      "page": "https://www.alphagrepmf.ai/disclosures",
+      "browser": "page"
+    },
+    {
+      "id": "angel-one",
+      "name": "Angel One Mutual Fund",
+      "enabled": true,
+      "site": "https://www.angelonemf.com/downloads",
+      "format": "https://cms.angelonemf.com/amc-cms/wp-content/uploads/formidable/20/Monthly-Portfolio-{Month}{*}{YYYY}-{*}.xlsx",
+      "page": "https://www.angelonemf.com/downloads",
+      "note": "A file per scheme; one or two of them run the month and year together (\"October2026\")."
+    },
+    {
+      "id": "ask",
+      "name": "ASK MUTUAL FUND",
+      "enabled": false,
+      "note": "No rule yet: its monthly files have not been found on its site."
+    },
+    {
+      "id": "axis",
+      "name": "Axis Mutual Fund",
+      "enabled": true,
+      "site": "https://www.axismf.com/statutory-disclosures",
+      "format": "auto",
+      "page": "https://www.axismf.com/statutory-disclosures",
+      "browser": "axis",
+      "names": {
+        "AXISBLI": "Axis BSE India Sectors Leaders Index Fund",
+        "AXISIFD": "Axis Strategic Bond Fund",
+        "AXISTAA": "Axis Treasury Advantage Fund"
+      },
+      "note": "One workbook for all schemes. The page shows no links: a year and a month are chosen and the file comes from a Download button."
+    },
+    {
+      "id": "bajaj-finserv",
+      "name": "Bajaj Finserv Mutual Fund",
+      "enabled": true,
+      "site": "https://www.bajajamc.com/downloads?statutory-disclosures=",
+      "format": "https://media.bajajamc.com/wp-content/uploads/{*}/{*}Monthly-Portfolio-as-on-{DD}-{Mon}-{YYYY}{*}.xlsx",
+      "page": "https://www.bajajamc.com/wp-json/wp/v2/media?search=monthly-portfolio-as-on-{DD}-{mon}-{YYYY}&per_page=100",
+      "note": "A file per scheme; the list comes from the site's own media search, asked for this month's files."
+    },
+    {
+      "id": "bandhan",
+      "name": "Bandhan Mutual Fund",
+      "enabled": true,
+      "site": "https://bandhanmutual.com/downloads/disclosures",
+      "format": "https://storage.googleapis.com/nonprod-static-assets-121to59kaawfgfi7bol/{*}/{*}{DD}-{month}-{YYYY}.xlsx",
+      "page": "https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=1 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=2 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=3 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=4 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=5 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=6 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=7 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=8 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=9 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=10 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=11 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=12 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=13 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=14 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=15 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=16 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=17 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=18 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=19 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=20 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=21 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=22 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=23 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=24 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=25 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=26 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=27 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=28 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=29 https://cmsnew.bandhanmutual.com/wp-json/finance-api/v1/posts/monthly-portfolios?page=30 EOM",
+      "note": "A file per scheme, posted one per news item; the feed takes no filter, so the recent pages are read in turn."
+    },
+    {
+      "id": "bank-of-india",
+      "name": "Bank of India Mutual Fund",
+      "enabled": true,
+      "site": "https://www.boimf.in/investor-corner#t2",
+      "format": "https://www.boimf.in/docs/default-source/investorcorner/monthly-portfolio/monthly-portfolio---{DD}-{mon}-{YYYY}.xlsx",
+      "page": "POST:https://www.boimf.in/AjaxService.asmx/GetDocuments?{\"pagno\":0,\"category\":null,\"fromDate\":null,\"toDate\":null,\"LibraryName\":\"InvestorCorner\",\"folderName\":\"MONTHLY%20PORTFOLIO\",\"CategoryValue\":\"no\"}",
+      "note": "One workbook a month, a sheet per scheme; the month is spelt in full some months and short in others."
+    },
+    {
+      "id": "baroda-bnp-paribas",
+      "name": "Baroda BNP Paribas Mutual Fund",
+      "enabled": true,
+      "site": "https://www.barodabnpparibasmf.in/downloads/monthly-portfolio-scheme",
+      "format": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_{DD}-{MM}-{YYYY}_{*}.xls",
+      "page": "https://www.barodabnpparibasmf.in/downloads/monthly-portfolio-scheme",
+      "names": {
+        "T0ME43": "Baroda BNP Paribas Income Plus Arbitrage Active FOF",
+        "T0ME48": "Baroda BNP Paribas Best-in-Class Strategy Fund"
+      },
+      "note": "One workbook for all schemes (an .xlsx named .xls); its link ends in a document number."
+    },
+    {
+      "id": "canara-robeco",
+      "name": "Canara Robeco Mutual Fund",
+      "enabled": true,
+      "site": "https://www.canararobeco.com/documents/statutory-disclosures/scheme-dashboard/scheme-monthly-portfolio/",
+      "format": "https://www.canararobeco.com/wp-content/uploads/{*}/{CODE}-{*}-{Month}-{YYYY}.xlsx",
+      "page": "https://www.canararobeco.com/documents/statutory-disclosures/scheme-dashboard/scheme-monthly-portfolio/?filteryear={YYYY}&filtermonth={M}&pagination=1 https://www.canararobeco.com/documents/statutory-disclosures/scheme-dashboard/scheme-monthly-portfolio/?filteryear={YYYY}&filtermonth={M}&pagination=2 https://www.canararobeco.com/documents/statutory-disclosures/scheme-dashboard/scheme-monthly-portfolio/?filteryear={YYYY}&filtermonth={M}&pagination=3 https://www.canararobeco.com/documents/statutory-disclosures/scheme-dashboard/scheme-monthly-portfolio/?filteryear={YYYY}&filtermonth={M}&pagination=4",
+      "codes": {
+        "IN": "Canara Robeco Infrastructure Fund",
+        "BA": "Canara Robeco Balanced Advantage Fund",
+        "VF": "Canara Robeco Value Fund",
+        "TA": "Canara Robeco Ultra Short Term Fund",
+        "SC": "Canara Robeco Small Cap Fund",
+        "OF": "Canara Robeco Overnight Fund",
+        "MO": "Canara Robeco Corporate Bond Fund",
+        "MN": "Canara Robeco Manufacturing Fund",
+        "MI": "Canara Robeco Conservative Hybrid Fund",
+        "MF": "Canara Robeco Multi Cap Fund",
+        "MD": "Canara Robeco Mid Cap Fund",
+        "MA": "Canara Robeco Multi Asset Allocation Fund",
+        "LI": "Canara Robeco Liquid Fund",
+        "LC": "Canara Robeco Large Cap Fund",
+        "BF": "Canara Robeco Banking and Financial Services Fund",
+        "IF": "Canara Robeco Medium to Long Term Fund",
+        "GL": "Canara Robeco GILT Fund",
+        "GB": "Canara Robeco Aggressive Hybrid Fund",
+        "FR": "Canara Robeco Ultra Short to Short Term Fund",
+        "FE": "Canara Robeco Focused Fund",
+        "ET": "Canara Robeco ELSS – Tax Saver Fund",
+        "EQ": "Canara Robeco Large and Mid Cap Fund",
+        "DV": "Canara Robeco Flexi cap Fund",
+        "DB": "Canara Robeco Dynamic Term Fund",
+        "CY": "Canara Robeco Short Term Fund",
+        "CF": "Canara Robeco Consumption Fund",
+        "BP": "Canara Robeco Banking and PSU Debt Fund"
+      },
+      "names": {
+        "BF": "Canara Robeco Banking and Financials Services Fund"
+      },
+      "note": "A file per scheme, listed on 3 pages a month."
+    },
+    {
+      "id": "capitalmind",
+      "name": "Capitalmind Mutual Fund",
+      "enabled": true,
+      "site": "https://capitalmindmf.com/statutory-disclosures.html",
+      "format": "https://capitalmindmf.com/uploads/{*}Monthly_Portfolio_Disclosure_{Month}_{*}{YYYY}_{*}.xlsx",
+      "page": "https://capitalmindmf.com/statutory-disclosures.html",
+      "note": "A file per scheme; some months carry the day as well (\"August_31_2026\"), so {*} stands in for it."
+    },
+    {
+      "id": "carnelian",
+      "name": "Carnelian Mutual Fund",
+      "enabled": true,
+      "site": "https://carnelianmf.com/statutory-disclosures",
+      "format": "auto",
+      "page": "https://carnelianmf.com/statutory-disclosures"
+    },
+    {
+      "id": "choice",
+      "name": "Choice Mutual Fund",
+      "enabled": true,
+      "site": "https://choicemf.com/disclosures/monthly-portfolio",
+      "format": "https://doc.choicemf.com/portfolio-reports/{*}Monthly_Portfolio_Report_{Month}_{YYYY}{*}.xlsx",
+      "page": "POST:https://choicemf.com/api/monthly-portfolio-report/portfolio-website-list?{} BASE:https://doc.choicemf.com",
+      "note": "A file per scheme; the list gives a path with no site in front, which BASE puts back."
+    },
+    {
+      "id": "dsp",
+      "name": "DSP Mutual Fund",
+      "enabled": true,
+      "site": "https://www.dspim.com/about-us/mandatory-disclosure/portfolio-disclosures",
+      "format": "https://www.dspim.com/media/pages/mandatory-disclosures/portfolio-disclosures/{*}/dsp-monthend-portfolio-as-on-{D}-{month}-{YYYY}.zip",
+      "page": "https://www.dspim.com/mandatory-disclosures/portfolio-disclosures",
+      "note": "A zip a month (debt and equity workbooks, a sheet per scheme) in a folder with a random name."
+    },
+    {
+      "id": "edelweiss",
+      "name": "Edelweiss Mutual Fund",
+      "enabled": true,
+      "site": "https://www.edelweissmf.com/statutory/portfolio-of-schemes",
+      "format": "auto",
+      "page": "https://www.edelweissmf.com/statutory#Portfolio-of-Schemes",
+      "browser": "edelweiss",
+      "names": {
+        "EDFF32": "BHARAT Bond ETF FOF - April 2032",
+        "EDFF33": "BHARAT Bond ETF FOF - April 2033",
+        "EDCF28": "Edelweiss CRISIL IBX AAA Financial Services - Jan 2028 Index Fund",
+        "EEIAFF": "Edelweiss Income Plus Arbitrage Active Fund of Funds",
+        "EENLMG": "Edelweiss Nifty LargeMidcap 250 Plus 8-13 yr G-Sec 70-30 Index Fund"
+      },
+      "note": "One workbook for all schemes, listed under the \"Monthly Portfolio and Risk-o-Meter\" tab of the page."
+    },
+    {
+      "id": "franklin-templeton",
+      "name": "Franklin Templeton Mutual Fund",
+      "enabled": true,
+      "site": "https://www.franklintempletonindia.com/investor/reports?firstFilter-12",
+      "format": "https://www.franklintempletonindia.com/download/en-in/monthly-portfolio-dsclr/{*}/{*}Monthly-Portfolio-ISIN-{DD}-{Mon}-{YYYY}.xlsx",
+      "page": "https://www.franklintempletonindia.com/api/literature/v1/responseLitJson?type=report BASE:https://www.franklintempletonindia.com/download",
+      "names": {
+        "FICBF": "Franklin India Corporate Debt Fund",
+        "FIFIRF": "Franklin India Floating Rate Fund",
+        "FIGF": "Franklin India Government Securities Fund",
+        "FIIF-NSE": "Franklin India Index Fund- NSE Nifty 50 Index Fund",
+        "FILTF": "Franklin India Long Duration Fund",
+        "FIMLTF": "Franklin India Medium to Long Duration Fund",
+        "FIUSST": "Franklin India Low Duration Fund",
+        "FIUSTF": "Franklin India Ultra Short Duration Fund"
+      },
+      "note": "One workbook, a sheet per scheme; each stock's short future is in its own \"derivative exposure %\" column."
+    },
+    {
+      "id": "groww",
+      "name": "Groww Mutual Fund",
+      "enabled": true,
+      "site": "https://growwmf.in/statutory-disclosure/portfolio",
+      "format": "https://assets-netstorage.growwmf.in/compliance_docs/Statutory Disclosure/Portfolio/{*}/Monthly Portfolio- {Mon} {DD}{*}{YYYY}.xlsx",
+      "page": "https://growwmf.in/statutory-disclosure/portfolio",
+      "names": {
+        "EV": "Groww Nifty EV & New Age Automotive ETF FOF"
+      },
+      "note": "One workbook a month, a sheet per scheme; the file name has spaces and sometimes a comma before the year."
+    },
+    {
+      "id": "hdfc",
+      "name": "HDFC Mutual Fund",
+      "enabled": true,
+      "site": "https://www.hdfcfund.com/statutory-disclosure/portfolio/monthly-portfolio",
+      "format": "https://files.hdfcfund.com/s3fs-public/{*}/Monthly {*} - {DD} {Month} {YYYY}.xlsx",
+      "page": "https://www.hdfcfund.com/statutory-disclosure/portfolio/monthly-portfolio",
+      "browser": "page",
+      "note": "A file per scheme (about 110) listed on one page, which shows the latest month. A hedged stock's own short future is in an \"Unhedged % to NAV\" column."
+    },
+    {
+      "id": "helios",
+      "name": "Helios Mutual Fund",
+      "enabled": true,
+      "site": "https://www.heliosmf.in/portfolio-disclosure/",
+      "format": "https://www.heliosmf.in/wp-content/uploads/{*}/{*}monthly-portfolio-as-on-{Dth}-{month}-{YYYY}.xlsx",
+      "page": "https://www.heliosmf.in/portfolio-disclosure/",
+      "note": "A file per scheme, every month on one page; \"monthly\" in the name keeps the fortnightly files out."
+    },
+    {
+      "id": "hsbc",
+      "name": "HSBC Mutual Fund",
+      "enabled": true,
+      "site": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources/information-library",
+      "format": "https://www.assetmanagement.hsbc.co.in/{*}/media/files/attachments/india/mutual-funds/portfolios/document-{DD}{MM}{YYYY}/{*}-{DD}-{Mon}-{YYYY}",
+      "page": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources/information-library",
+      "note": "A file per scheme, all months on one page; the links carry no file extension (the file is read by its first bytes)."
+    },
+    {
+      "id": "icici-prudential",
+      "name": "ICICI Prudential Mutual Fund",
+      "enabled": true,
+      "site": "https://www.icicipruamc.com/news-and-media/downloads?currentTabFilter=Disclosures&&subCatTabFilter=MonthlyPortfolioDisclosures",
+      "format": "https://www.icicipruamc.com/blob/downloads/Files/Monthly Portfolio Disclosures/{YYYY}/{Mon4}/Monthly-Portfolio-Disclosure-{Month}-{YYYY}.zip",
+      "page": "https://www.icicipruamc.com/news-and-media/downloads?currentTabFilter=Disclosures&&subCatTabFilter=MonthlyPortfolioDisclosures",
+      "note": "One zip a month, a workbook per scheme (about 150); each section's subtotal is on its heading row."
+    },
+    {
+      "id": "ilfs",
+      "name": "IL&FS Mutual Fund (IDF)",
+      "enabled": false,
+      "note": "No rule yet: its monthly files have not been found on its site."
+    },
+    {
+      "id": "invesco",
+      "name": "Invesco Mutual Fund",
+      "enabled": true,
+      "site": "https://invescomutualfund.com/literature-and-form?tab=Complete",
+      "format": "https://www.invescomutualfund.com/docs/default-source/completes-monthly-holding/{*}.xlsx",
+      "page": "https://www.invescomutualfund.com/api/CompleteMonthlyHoldings?year={YYYY}&classification=equity https://www.invescomutualfund.com/api/CompleteMonthlyHoldings?year={YYYY}&classification=fixed-income https://www.invescomutualfund.com/api/CompleteMonthlyHoldings?year={YYYY}&classification=fund-of-funds https://www.invescomutualfund.com/api/CompleteMonthlyHoldings?year={YYYY}&classification=exchange-traded-fund https://www.invescomutualfund.com/api/CompleteMonthlyHoldings?year={YYYY}&classification=hybrid https://www.invescomutualfund.com/api/CompleteMonthlyHoldings?year={YYYY}&classification=fixed-maturity-plans https://www.invescomutualfund.com/api/CompleteMonthlyHoldings?year={YYYY}&classification=index-funds NEAR",
+      "note": "A file per scheme; its API lists a year at a time, the month being the field name (\"OctUrl\")."
+    },
+    {
+      "id": "iti",
+      "name": "ITI Mutual Fund",
+      "enabled": true,
+      "site": "https://www.itiamc.com/statuory-disclosure?type=Portfolio%20Disclosures",
+      "format": "auto",
+      "page": "https://www.itiamc.com/statuory-disclosure?type=Portfolio%20Disclosures",
+      "browser": "iti",
+      "note": "One workbook for all schemes, behind a download icon on the row \"Monthly Portfolio - <month> <year>\" (no link)."
+    },
+    {
+      "id": "jio-blackrock",
+      "name": "Jio BlackRock Mutual Fund",
+      "enabled": true,
+      "site": "https://www.jioblackrockamc.com/statutory-disclosure/disclosures/monthly-portfolio-disclosure",
+      "format": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-{*}.xlsx",
+      "page": "https://www.jioblackrockamc.com/statutory-disclosure/disclosures/monthly-portfolio-disclosure NEAR:200",
+      "browser": "jio",
+      "note": "A file per scheme. The file names carry no month (jioblackro-<id>.xlsx): the month is in the link text (\"...-Monthly-Portfolio-31-10-2026\"), which NEAR checks."
+    },
+    {
+      "id": "jm-financial",
+      "name": "JM Financial Mutual Fund",
+      "enabled": true,
+      "site": "https://www.jmfinancialmf.com/downloads/Portfolio-Disclosure",
+      "format": "https://www.jmfinancialmf.com/CMS/downloads/{*}/Monthly{*}Portfolio{*}{Mon} {DD}, {YYYY}.xlsx",
+      "page": "https://www.jmfinancialmf.com/downloads/Portfolio-Disclosure",
+      "browser": "jm",
+      "note": "A file per scheme, with uneven spacing in the names. The page shows five at a time, by financial year."
+    },
+    {
+      "id": "kotak-mahindra",
+      "name": "Kotak Mahindra Mutual Fund",
+      "enabled": true,
+      "site": "https://www.kotakmf.com/Information/forms-and-downloads",
+      "format": "https://vatseelabs-s3.kotakmf.com/FormsDownloads/Portfolios/{*}/ConsolidatedSEBIPortfolio{Month}{YYYY}.xlsx",
+      "page": "https://www.kotakmf.com/api/kotakapi/forms/user/getsubheaderList/417?option=51&pagination=1&pageSize=60&pageNumber=1 BASE:https://vatseelabs-s3.kotakmf.com/FormsDownloads",
+      "names": {
+        "KGI": "Kotak Gilt Fund -Investment"
+      },
+      "note": "One workbook, a sheet per scheme (about 120); the folder changes every month, so the list comes from its API."
+    },
+    {
+      "id": "lakshya",
+      "name": "Lakshya Mutual Fund",
+      "enabled": false,
+      "note": "No rule yet: its monthly files have not been found on its site."
+    },
+    {
+      "id": "lic",
+      "name": "LIC Mutual Fund",
+      "enabled": true,
+      "site": "https://www.licmf.com/downloads/monthly-portfolio",
+      "format": "https://www.licmf.com/assets/pdf/statuary_disclosure_new/{*}/LIC MF Monthly {*} Portfolio_{Mon}-{YY}.xlsx",
+      "page": "POST:https://www.licmf.com/downloads/consolidated-portfolio-files?id=639&month={M}&year={YYYY}",
+      "names": {
+        "LEULIS": "LIC MF ULIS"
+      },
+      "note": "Two workbooks a month (debt, equity), a sheet per scheme; the list comes from a POST, as on its page."
+    },
+    {
+      "id": "mahindra-manulife",
+      "name": "Mahindra Manulife Mutual Fund",
+      "enabled": true,
+      "site": "https://www.mahindramanulife.com/downloads#disclosures-portfolio-disclosure-monthly-portfolio-disclosure",
+      "format": "auto",
+      "page": "https://www.mahindramanulife.com/downloads#mandatory-disclosures",
+      "browser": "mahindra",
+      "note": "One workbook for all schemes, behind a \"not a US person\" notice and a button \"Download Monthly Portfolio Disclosure - <month>, <year>\"."
+    },
+    {
+      "id": "mirae-asset",
+      "name": "Mirae Asset Mutual Fund",
+      "enabled": true,
+      "site": "https://www.miraeassetmf.co.in/downloads/portfolio",
+      "format": "https://www.miraeassetmf.co.in/docs/default-source/portfolios/{*}_{mon}{YYYY}.xlsx",
+      "page": "POST:https://www.miraeassetmf.co.in/AjaxService/GetDownloadsData?{\"request\":{\"modulename\":\"portfolio_tab1\",\"pgno\":1,\"pgsize\":300}}",
+      "note": "A file per scheme (about 100); the list comes from a JSON POST, the month is in each file's name."
+    },
+    {
+      "id": "monarch",
+      "name": "Monarch Mutual Fund",
+      "enabled": true,
+      "site": "https://www.monarchamc.in/forms-downloads/portfolio-holdings/monthly",
+      "format": "auto",
+      "page": "https://www.monarchamc.in/forms-downloads/portfolio-holdings/monthly"
+    },
+    {
+      "id": "motilal-oswal",
+      "name": "Motilal Oswal Mutual Fund",
+      "enabled": true,
+      "site": "https://www.motilaloswalmf.com/downloads/scheme-portfolio-details",
+      "format": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/month-end-portfolio/{*}/Scheme Portfolio Details {Month} {YYYY}.xlsx",
+      "page": "https://www.motilaloswalmf.com/content/aem-cloud-dept-backend-motilal-oswal/api/search-documents.json?year=&category=month%20end%20portfolio&month=&type=mf",
+      "names": {
+        "YO27": "Motilal Oswal Asset Allocation FOF- C",
+        "YO44": "Motilal Oswal Developed Market Ex US ETFs Fund of Funds"
+      },
+      "note": "One workbook a month, a sheet per scheme; it is filed under the month after the one it covers."
+    },
+    {
+      "id": "navi",
+      "name": "Navi Mutual Fund",
+      "enabled": true,
+      "site": "https://navi.com/mutual-fund/downloads/portfolio",
+      "format": "https://public-assets.prod.navi-tech.in/navi-website-assests/documents/Navi_{*}_1st_{Dth}_{Month}_{YYYY}_{*}.xlsx",
+      "page": "https://navi.com/mutual-fund/downloads/portfolio",
+      "browser": "navi",
+      "names": {
+        "Navi Nifty SmallCap250 Momentum Qlty 100": "Navi Nifty Smallcap 250 Momentum quality index fund"
+      },
+      "note": "A file per scheme, named with the month and an upload stamp. The list appears once a financial year and a month are chosen."
+    },
+    {
+      "id": "nippon-india",
+      "name": "Nippon India Mutual Fund",
+      "enabled": true,
+      "site": "https://mf.nipponindiaim.com/investor-service/downloads/factsheet-portfolio-and-other-disclosures",
+      "format": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-{DD}-{Mon}-{YY}.xls",
+      "page": "https://mf.nipponindiaim.com/investor-service/downloads/factsheet-portfolio-and-other-disclosures",
+      "note": "One .xls, a sheet per scheme."
+    },
+    {
+      "id": "nj",
+      "name": "NJ Mutual Fund",
+      "enabled": true,
+      "site": "https://downloads.njmutualfund.com/njmf_download.php?nme=127",
+      "format": "https://downloads.njmutualfund.com/viewfile.php?file=NJ-MF-Monthly-Portfolio-{*}-{Month}-{YYYY}-{*}.xlsx",
+      "page": "https://downloads.njmutualfund.com/njmf_download.php?nme=127",
+      "note": "A file per scheme; the file name sits in the link's query string, not its path."
+    },
+    {
+      "id": "old-bridge",
+      "name": "Old Bridge Mutual Fund",
+      "enabled": true,
+      "site": "https://oldbridgemf.com/statutory-disclosures.html",
+      "format": "https://www.oldbridgemf.com/uploads/OBMF_{*}_Portfolio_{Mon}_{YY}_{*}.xlsx",
+      "page": "https://www.oldbridgemf.com/statutory-disclosures.html",
+      "browser": "page",
+      "note": "A file per scheme; September is written \"Sept\", which the short month name allows for."
+    },
+    {
+      "id": "pgim-india",
+      "name": "PGIM India Mutual Fund",
+      "enabled": true,
+      "site": "https://www.pgimindia.com/mutual-funds/disclosures/Portfolios/Monthly-Portfolio",
+      "format": "https://www.pgimindia.com/api/v1/brochure/about-us/image/{*} {Mon} {YYYY}.xlsx",
+      "page": "POST:https://www.pgimindia.com/api/v1/brochure/published/disclosure?{\"headerId\":2,\"sectionId\":\"SECTION_747960037\",\"source\":\"W\",\"branchCode\":null}",
+      "browser": "pgim",
+      "names": {
+        "PGIM India Global Select Real Estate Sec. FOF": "PGIM India Global Select Real Estate Securities Fund of Fund"
+      },
+      "note": "A file per scheme, one POST for every month at once; the file names have spaces in them."
+    },
+    {
+      "id": "ppfas",
+      "name": "PPFAS Mutual Fund",
+      "enabled": true,
+      "site": "https://amc.ppfas.com/downloads/portfolio-disclosure/",
+      "format": "https://amc.ppfas.com/downloads/portfolio-disclosure/{YYYY}/{CODE}_PPFAS_Monthly_Portfolio_Report_{Month}_{DD}_{YYYY}.xlsx",
+      "page": "https://amc.ppfas.com/downloads/portfolio-disclosure/",
+      "codes": {
+        "PPFCF": "Parag Parikh Flexi Cap Fund",
+        "PPLCF": "Parag Parikh Large Cap Fund",
+        "PPTSF": "Parag Parikh ELSS Tax Saver Fund",
+        "PPCHF": "Parag Parikh Conservative Hybrid Fund",
+        "PPDAAF": "Parag Parikh Dynamic Asset Allocation Fund",
+        "PPAF": "Parag Parikh Arbitrage Fund",
+        "PPLF": "Parag Parikh Liquid Fund"
+      }
+    },
+    {
+      "id": "quant",
+      "name": "quant Mutual Fund",
+      "enabled": true,
+      "site": "https://quantmutual.com/statutory-disclosures",
+      "format": "https://quantmutual.com/Admin/disclouser/quant_{*}_{DD}_{Mon}_{YYYY}.xlsx",
+      "page": "POST:https://quantmutual.com/statutorydisclosures.aspx/displaydisclouser2?{id:'{M}',cat:'MONTHLY%20PORTFOLIO%20-%20FUND%20-%20WISE',tab:'{YYYY}'}",
+      "note": "A file per scheme, dated the last working day; the month's list is a JSON POST, as on its page."
+    },
+    {
+      "id": "quantum",
+      "name": "Quantum Mutual Fund",
+      "enabled": true,
+      "site": "https://www.quantumamc.com/portfolio/combined/-1/1/0/0",
+      "format": "https://www.quantumamc.com/FileCDN/FactSheet/{*}.xlsx",
+      "page": "https://www.quantumamc.com/portfolio/combined/-1/1/{YYYY}/{M}",
+      "note": "One workbook a month, a sheet per scheme; the file name is a guid, so the page picks the month."
+    },
+    {
+      "id": "samco",
+      "name": "Samco Mutual Fund",
+      "enabled": true,
+      "site": "https://www.samcomf.com/StatutoryDisclosure",
+      "format": "https://media.samcomf.com/scomamc/amc_documents/IN_MF_MONTHLY_PORTFOLIO_{Month}_{YYYY}_{*}.xlsx | https://media.samcomf.com/scomamc/amc_documents/IN_MF_Portfolio_Monthly_Fortnightly_{*}_{DD}{MM}{YYYY}_{*}.xlsx",
+      "page": "https://www.samcomf.com/StatutoryDisclosure",
+      "note": "A file per scheme; the overnight fund is filed under a second name, so two formats are given."
+    },
+    {
+      "id": "sbi",
+      "name": "SBI Mutual Fund",
+      "enabled": true,
+      "site": "https://www.sbimf.com/portfolios",
+      "format": "https://www.sbimf.com/docs/default-source/scheme-portfolios/all-schemes-monthly-portfolio---as-on-{Dth}-{month}-{YYYY}.xlsx",
+      "page": "https://www.sbimf.com/portfolios",
+      "names": {
+        "CRIIBXSDLIndexJune34": "SBI Crisil - IBX SDL Index - June 2034 Index Fund",
+        "SEHF": "SBI Aggresive Hybrid Fund",
+        "SFMP- Series 1": "SBI Fixed Maturity Plan (FMP) - Series 1",
+        "SFMP- Series 6": "SBI Fixed Maturity Plan (FMP) - Series 6",
+        "SFMP- Series 34": "SBI Fixed Maturity Plan (FMP) - Series 34",
+        "SFMP- Series 53": "SBI Fixed Maturity Plan (FMP) - Series 53",
+        "SFMP- Series 54": "SBI Fixed Maturity Plan (FMP) - Series 54",
+        "SFMP- Series 55": "SBI Fixed Maturity Plan (FMP) - Series 55",
+        "SFMP- Series 57": "SBI Fixed Maturity Plan (FMP) - Series 57",
+        "SFMP- Series 58": "SBI Fixed Maturity Plan (FMP) - Series 58",
+        "SFMP- Series 60": "SBI Fixed Maturity Plan (FMP) - Series 60",
+        "SFMP- Series 61": "SBI Fixed Maturity Plan (FMP) - Series 61"
+      },
+      "note": "One workbook, a sheet per scheme."
+    },
+    {
+      "id": "shriram",
+      "name": "Shriram Mutual Fund",
+      "enabled": true,
+      "site": "https://www.shriramamc.in/investor-statutory-disclosures",
+      "format": "https://cdn.shriramamc.in/uploads/Statutory-disclosure/Monthly--Fortnightly--Weekly-Portfolio-of-Scheme(s)/Monthly-Portfolio-for-the-Financial-Year/{FY}/Monthly-Portfolio-Shriram-Mutual-Fund-{Month}-{YYYY}.xls",
+      "page": "https://www.shriramamc.in/investor-statutory-disclosures",
+      "note": "One .xls for all schemes, in a folder per financial year."
+    },
+    {
+      "id": "sundaram",
+      "name": "Sundaram Mutual Fund",
+      "enabled": true,
+      "site": "https://www.sundarammutual.com/Monthly-Fortnightly-Adhoc-Portfolios",
+      "format": "auto",
+      "page": "POST:https://www.sundarammutual.com/ajax/Modules_Disclosure_Monthly_Fortnightly_Adhoc_Portfolios,App_Web_yzmrzodh.ashx?_method=GetCategory&_session=no?Catid=Monthly",
+      "browser": "sundaram",
+      "note": "Two workbooks a month (equity, fixed income) with numbered names; found by their link text on the list."
+    },
+    {
+      "id": "tata",
+      "name": "Tata Mutual Fund",
+      "enabled": true,
+      "site": "https://www.tatamutualfund.com/schemes-related/portfolio",
+      "format": "https://www.tatamutualfund.com/system/files/{*}/Monthly Portfolio as {*}{Month} {YYYY}{*}.xlsx",
+      "page": "https://www.tatamutualfund.com/schemes-related/portfolio",
+      "browser": "page",
+      "names": {
+        "TFF": "Tata Treasury Advantage Fund",
+        "TGSFR": "Tata Gilt Securities Fund",
+        "TNSIFDEC27": "Tata Nifty SDL Plus AAA PSU Bond Dec 6040 Index Fund"
+      },
+      "note": "One workbook for all schemes; the file name changes a little each month, so it is found on the page."
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus Mutual Fund",
+      "enabled": true,
+      "site": "https://taurusmutualfund.com/monthly-portfolio",
+      "format": "https://taurusmutualfund.com/sites/default/files/downloads/Taurus_{CODE}_Monthly_Portfolio_Report_Performance_{Month}_{YYYY}.xlsx",
+      "page": "https://taurusmutualfund.com/monthly-portfolio",
+      "codes": {
+        "Flexi_Cap_Fund": "Taurus Flexi Cap Fund",
+        "Large_Cap_Fund": "Taurus Large Cap Fund",
+        "Mid_Cap_Fund": "Taurus Mid Cap Fund",
+        "Elss_Tax_Saver_Fund": "Taurus ELSS Tax Saver Fund",
+        "Ethical_Fund": "Taurus Ethical Fund",
+        "Infrastructure_Fund": "Taurus Infrastructure Fund",
+        "Banking_Fin_Serv_Fund": "Taurus Banking & Financial Services Fund",
+        "Nifty50_Index_Fund": "Taurus Nifty 50 Index Fund"
+      },
+      "note": "A file per scheme."
+    },
+    {
+      "id": "trust",
+      "name": "Trust Mutual Fund",
+      "enabled": true,
+      "site": "https://www.trustmf.com/disclosures?activeTab=portfolio-disclosures",
+      "format": "https://trustmf.com/Content/{*}/Monthly Port_{*}.xlsx",
+      "page": "POST:https://www.trustmf.com/api/api/Trust/GetData?{\"systemQueryFileName\":\"disclosuresweb.xml\",\"tagName\":\"GetDisclosureByType\",\"searchField\":\"\",\"searchValue\":\"\",\"sortField\":\"uploaddate\",\"sortDirection\":\"DESC\",\"replaceField\":\"_slug_\",\"replaceValue\":\"portfolio-monthly-disclosure\"} NEAR:200",
+      "note": "One workbook a month, a sheet per scheme; its name is an upload stamp, so the month is read from the record's title."
+    },
+    {
+      "id": "unifi",
+      "name": "Unifi Mutual Fund",
+      "enabled": true,
+      "site": "https://unifimf.com/statutorydocuments/#monthly-portfolio-disclosure",
+      "format": "https://unifimf.com/wp-content/uploads/fund-sheets/MP-{*}-{DD}{MM}{YYYY}.xlsx",
+      "page": "https://unifimf.com/statutorydocuments/",
+      "note": "A file per scheme; \"MP-\" is the monthly file and \"FN-\" the fortnightly one."
+    },
+    {
+      "id": "union",
+      "name": "Union Mutual Fund",
+      "enabled": true,
+      "site": "https://www.unionmf.com/about-us/downloads/monthly-portfolio",
+      "format": "https://www.unionmf.com/docs/default-source/{*}/{month}-{YYYY}/monthly-portfolio-report-{*}-{DD}-{MM}-{YYYY}.xlsx",
+      "page": "https://www.unionmf.com/about-us/downloads/monthly-portfolio",
+      "browser": "union",
+      "note": "A file per scheme, every month on one page."
+    },
+    {
+      "id": "uti",
+      "name": "UTI Mutual Fund",
+      "enabled": true,
+      "site": "https://www.utimf.com/downloads/consolidate-all-portfolio-disclosure",
+      "format": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/{*}/uti_mf_scheme_portfolios_{DD}.{MM}.{YYYY}{*}.zip",
+      "page": "https://www.utimf.com/api/get-consolidate-portfolio-disclosure?year={YYYY}&month={Month}",
+      "note": "A zip a month; one sheet in it holds every scheme, one under another; the zip's link comes from a JSON list."
+    },
+    {
+      "id": "wealth-company",
+      "name": "The Wealth Company Mutual Fund",
+      "enabled": true,
+      "site": "https://www.wealthcompanyamc.in/literature-forms/portfolio-documents/monthly/",
+      "format": "https://www.wealthcompanyamc.in/uploads/Monthly_Portfolio_{*}.xlsx",
+      "page": "https://www.wealthcompanyamc.in/literature-forms/portfolio-documents/monthly/ NEAR:300",
+      "note": "A file per scheme; the file name holds no month at all, so it is read from the record beside it."
+    },
+    {
+      "id": "whiteoak-capital",
+      "name": "WhiteOak Capital Mutual Fund",
+      "enabled": true,
+      "site": "https://mf.whiteoakamc.com/regulatory-disclosures/scheme-portfolios",
+      "format": "https://content.whiteoakamc.com/{*}_{Mon}_{YYYY}_{*}.xlsx",
+      "page": "https://cms.whiteoakamc.com/api/scheme-portfolios?filters%5Bperiod%5D%5B%24eq%5D=Monthly&pagination%5BpageSize%5D=100&sort%5B0%5D=published_date:desc&populate=*",
+      "browser": "whiteoak",
+      "names": {
+        "WhiteOak Diversified Equity Small Cap Active FOF": "WhiteOak Capital Diversified Equity Small Cap Active FOF",
+        "WhiteOak Capital Pharma and Healthcare Fund": "WhiteOak Capital Pharma and Heathcare Fund"
+      },
+      "note": "A file per scheme; its list is asked for the monthly ones only, so the fortnightly files are left out."
+    },
+    {
+      "id": "zerodha-case",
+      "name": "Zerodha CASE Mutual Fund",
+      "enabled": true,
+      "site": "https://www.zerodhafundhouse.com/resources/disclosures",
+      "format": "https://assets.zerodhafundhouse.com/statutory-reports/portfolio-disclosures/{*}Monthly Portfolio {Month} {YYYY}.xlsx",
+      "page": "https://www.zerodhacasefunds.com/resources/disclosures/portfolio-disclosures",
+      "names": {
+        "ZEN50- Monthly Portfolio": "Zerodha CASE Nifty 50 ETF"
+      },
+      "note": "A file per scheme; the file names have spaces and the dash before them is not always spaced."
+    }
+  ]
+}

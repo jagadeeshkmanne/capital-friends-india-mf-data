@@ -1,23 +1,26 @@
-# Licence for the data
+# The data: Creative Commons Attribution 4.0 (CC BY 4.0)
 
-The data files in this repository (everything under `docs/`) are made available under the
-**Creative Commons Attribution 4.0 International** licence (CC BY 4.0).
+Everything under `docs/v1/` and `data/` in this repository is licensed under the
+[Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/).
 
-- Summary: https://creativecommons.org/licenses/by/4.0/
-- Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+**You may** copy it, share it, change it and build on it, for any purpose, including commercial work.
 
-You may copy, share and adapt the data for any purpose, including commercial use, as long as you give credit.
+**You must** give credit, with a link, wherever you show or redistribute the data or something made from it:
 
-## How to give credit
+> Data: [Capital Friends](https://capitalfriends.in)
 
-Show a line like this, with the link, wherever you display or publish the data or something built from it:
-
-> Data: Capital Friends open mutual fund data - https://capitalfriends.in
+A line like that in your app's "About" or "Sources", in a chart's footnote, or in a paper's references is enough.
+Every data file carries the same line in its `credit` field.
 
 ## What the licence covers
 
-It covers this compilation: the common shape, the classification, the matching to AMFI codes and the checks. The underlying
-facts come from the public monthly portfolio disclosures of the fund houses and from AMFI; this licence claims nothing over
-those facts.
+The holdings themselves are facts that each fund house publishes in its monthly portfolio disclosure, and the fund
+names, codes and ISINs are from AMFI. This licence covers what this project adds: collecting them every month,
+reading and checking them, matching them to AMFI's funds, and the way they are arranged here.
 
-The code in this repository is licensed separately, under the GNU Affero General Public License v3 (see `LICENSE`).
+## No warranty
+
+The data is provided as it is. It may be incomplete or wrong, and it is not investment advice. Every scheme file names
+the fund house's own document it was read from (`source`): check against it before relying on a number.
+
+The code in this repository is under the MIT licence: see `LICENSE`.

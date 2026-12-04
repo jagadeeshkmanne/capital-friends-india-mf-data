@@ -1,6 +1,6 @@
-# what the script downloads and works on: only the finished data under docs/ is kept in git
+# downloaded workbooks: they can always be fetched again, and they are large
 raw/
-tmp/
 node_modules/
+tmp/
 *.log
 .DS_Store

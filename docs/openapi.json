@@ -1,0 +1,1684 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Capital Friends - India mutual fund data",
+  "version": "1.0.0",
+  "description": "What every Indian mutual fund holds, read every month from the fund houses' own portfolio disclosures.\n\nThe \"API\" is a set of plain files on GitHub Pages: read-only, no key, no sign-up, readable from any site. Start at `/index.json`. Look a fund up by its AMFI code (which never changes); a scheme's own address is its name and changes if the fund is renamed.\n\n\"Latest\" is each fund house's newest month, so files can be for different months for a few days at the start of a month. Every file states its month.\n\nEvery list carries a mark, `v`, for each thing it points to. A mark changes only when that file's content changes, so an app can keep what it has and fetch only what moved.",
+  "license": {
+   "name": "Data: CC BY 4.0 - credit \"Data: Capital Friends (capitalfriends.in)\"",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "contact": {
+   "name": "Capital Friends",
+   "url": "https://capitalfriends.in"
+  }
+ },
+ "externalDocs": {
+  "description": "README: every file and field, and how the data is made",
+  "url": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme"
+ },
+ "servers": [
+  {
+   "url": "https://jagadeeshkmanne.github.io/capital-friends-india-mf-data/v1"
+  }
+ ],
+ "tags": [
+  {
+   "name": "Start here"
+  },
+  {
+   "name": "Funds",
+   "description": "By AMFI code."
+  },
+  {
+   "name": "Schemes",
+   "description": "A scheme with every holding, and the lists of schemes."
+  },
+  {
+   "name": "Stocks",
+   "description": "Who holds a stock."
+  },
+  {
+   "name": "Months",
+   "description": "A whole month in two files."
+  }
+ ],
+ "paths": {
+  "/index.json": {
+   "get": {
+    "tags": [
+     "Start here"
+    ],
+    "summary": "What exists: months, fund houses, marks",
+    "description": "The fund houses with the month each is at, the months on file, and the mark of every list. Fetch this once a day to see what changed.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Index"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/coverage.json": {
+   "get": {
+    "tags": [
+     "Start here"
+    ],
+    "summary": "How complete the data is",
+    "description": "Per fund house: how many of AMFI's live funds have holdings, and which schemes are missing or could not be matched.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Coverage"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/latest/funds/{amfiCode}.json": {
+   "get": {
+    "tags": [
+     "Funds"
+    ],
+    "summary": "One fund by its AMFI code",
+    "description": "The fund's name, plan and ISIN, the scheme it belongs to and that scheme's split. Small: enough for showing an asset allocation without fetching the holdings.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Fund"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not covered: there is no such file."
+     }
+    },
+    "parameters": [
+     {
+      "name": "amfiCode",
+      "in": "path",
+      "required": true,
+      "description": "The fund's AMFI code.",
+      "schema": {
+       "type": "integer"
+      },
+      "example": 122639
+     }
+    ]
+   }
+  },
+  "/latest/amfi-codes.json": {
+   "get": {
+    "tags": [
+     "Funds"
+    ],
+    "summary": "AMFI code -> scheme, for every fund covered",
+    "description": "One file with every AMFI code that has holdings and the id of its scheme.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "codes": {
+           "type": "object",
+           "additionalProperties": {
+            "type": "string"
+           },
+           "description": "AMFI code -> scheme id."
+          },
+          "credit": {
+           "type": "string",
+           "description": "The credit to show when you use the data (CC BY 4.0)."
+          }
+         },
+         "required": [
+          "codes",
+          "credit"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/latest/fund-isins.json": {
+   "get": {
+    "tags": [
+     "Funds"
+    ],
+    "summary": "A fund's ISIN -> its AMFI code",
+    "description": "For following a fund of funds into the funds it holds: a \"Fund Units\" holding carries the ISIN of the fund held.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "isins": {
+           "type": "object",
+           "additionalProperties": {
+            "type": "integer"
+           },
+           "description": "ISIN -> AMFI code."
+          },
+          "credit": {
+           "type": "string",
+           "description": "The credit to show when you use the data (CC BY 4.0)."
+          }
+         },
+         "required": [
+          "isins",
+          "credit"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/latest/{fundHouse}/{scheme}.json": {
+   "get": {
+    "tags": [
+     "Schemes"
+    ],
+    "summary": "One scheme with every holding",
+    "description": "Take the address from a fund's `scheme.path`, or from a list.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Scheme"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not covered: there is no such file."
+     }
+    },
+    "parameters": [
+     {
+      "name": "fundHouse",
+      "in": "path",
+      "required": true,
+      "description": "The fund house's id, from /index.json.",
+      "schema": {
+       "type": "string"
+      },
+      "example": "ppfas"
+     },
+     {
+      "name": "scheme",
+      "in": "path",
+      "required": true,
+      "description": "The scheme's name as in its id.",
+      "schema": {
+       "type": "string"
+      },
+      "example": "parag-parikh-flexi-cap-fund"
+     }
+    ]
+   }
+  },
+  "/latest/{fundHouse}/index.json": {
+   "get": {
+    "tags": [
+     "Schemes"
+    ],
+    "summary": "One fund house: its schemes",
+    "description": "Every scheme of the fund house with its split and its mark (no holdings).",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/FundHouse"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not covered: there is no such file."
+     }
+    },
+    "parameters": [
+     {
+      "name": "fundHouse",
+      "in": "path",
+      "required": true,
+      "description": "The fund house's id, from /index.json.",
+      "schema": {
+       "type": "string"
+      },
+      "example": "ppfas"
+     }
+    ]
+   }
+  },
+  "/latest/schemes.json": {
+   "get": {
+    "tags": [
+     "Schemes"
+    ],
+    "summary": "Every scheme (no holdings)",
+    "description": "Every scheme of every fund house with its split, AMFI codes and mark. About 1 MB.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "schemes": {
+           "type": "array",
+           "items": {
+            "$ref": "#/components/schemas/SchemeSummary"
+           }
+          },
+          "credit": {
+           "type": "string",
+           "description": "The credit to show when you use the data (CC BY 4.0)."
+          }
+         },
+         "required": [
+          "schemes",
+          "credit"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/latest/stocks/{isin}.json": {
+   "get": {
+    "tags": [
+     "Stocks"
+    ],
+    "summary": "Every scheme that holds a stock",
+    "description": "Equity, foreign equity and REIT / InvIT units, by ISIN, biggest weight first.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Stock"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not covered: there is no such file."
+     }
+    },
+    "parameters": [
+     {
+      "name": "isin",
+      "in": "path",
+      "required": true,
+      "description": "The stock's ISIN.",
+      "schema": {
+       "type": "string"
+      },
+      "example": "INE040A01034"
+     }
+    ]
+   }
+  },
+  "/latest/stocks.json": {
+   "get": {
+    "tags": [
+     "Stocks"
+    ],
+    "summary": "Every stock held",
+    "description": "With how many schemes and fund houses hold it, most widely held first.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "stocks": {
+           "type": "array",
+           "items": {
+            "$ref": "#/components/schemas/StockSummary"
+           }
+          },
+          "credit": {
+           "type": "string",
+           "description": "The credit to show when you use the data (CC BY 4.0)."
+          }
+         },
+         "required": [
+          "stocks",
+          "credit"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/{month}/schemes.json": {
+   "get": {
+    "tags": [
+     "Months"
+    ],
+    "summary": "Every scheme of a month (no holdings)",
+    "description": "One line per scheme: its name, AMFI codes, split and source.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "month": {
+           "type": "string",
+           "description": "The month the portfolio is for.",
+           "examples": [
+            "2026-10"
+           ],
+           "pattern": "^\\d{4}-\\d{2}$"
+          },
+          "schemes": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "id": {
+              "type": "string",
+              "description": "\"<fund house>/<name>\"."
+             },
+             "key": {
+              "type": "string",
+              "description": "The reader's own code for the scheme (from the file or sheet name)."
+             },
+             "name": {
+              "type": "string",
+              "description": "The scheme's name."
+             },
+             "fundHouse": {
+              "type": "string",
+              "description": "The fund house's id."
+             },
+             "amfiCodes": {
+              "type": "array",
+              "items": {
+               "type": "integer"
+              }
+             },
+             "assets": {
+              "$ref": "#/components/schemas/Assets"
+             },
+             "marketCap": {
+              "$ref": "#/components/schemas/MarketCap"
+             },
+             "geography": {
+              "$ref": "#/components/schemas/Geography"
+             },
+             "stocks": {
+              "type": "integer",
+              "description": "How many stocks the scheme holds (hedged-out positions are not counted)."
+             },
+             "total": {
+              "type": "number",
+              "description": "What the holdings add up to, in percent. Close to 100."
+             },
+             "holdings": {
+              "type": "integer",
+              "description": "How many holdings it has in holdings.csv.gz."
+             },
+             "source": {
+              "type": "string",
+              "description": "The file it was read from."
+             },
+             "read": {
+              "type": "string",
+              "description": "The date it was read (YYYY-MM-DD)."
+             }
+            },
+            "required": [
+             "id",
+             "key",
+             "name",
+             "fundHouse",
+             "amfiCodes",
+             "assets",
+             "marketCap",
+             "geography",
+             "stocks",
+             "total",
+             "holdings",
+             "source",
+             "read"
+            ]
+           }
+          }
+         },
+         "required": [
+          "month",
+          "schemes"
+         ]
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not covered: there is no such file."
+     }
+    },
+    "parameters": [
+     {
+      "name": "month",
+      "in": "path",
+      "required": true,
+      "description": "A month from /index.json.",
+      "schema": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}$"
+      },
+      "example": "2026-10"
+     }
+    ]
+   }
+  },
+  "/{month}/holdings.csv.gz": {
+   "get": {
+    "tags": [
+     "Months"
+    ],
+    "summary": "Every holding of a month, as one CSV",
+    "description": "A gzip-compressed CSV with the columns month, fund_house, scheme, scheme_id, holding, isin, industry, asset, weight, cap, hedged. In Python: `pandas.read_csv(url)`.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/gzip": {
+        "schema": {
+         "type": "string",
+         "format": "binary"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not covered: there is no such file."
+     }
+    },
+    "parameters": [
+     {
+      "name": "month",
+      "in": "path",
+      "required": true,
+      "description": "A month from /index.json.",
+      "schema": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}$"
+      },
+      "example": "2026-10"
+     }
+    ]
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "LookThrough": {
+    "type": "object",
+    "properties": {
+     "assets": {
+      "$ref": "#/components/schemas/Assets"
+     },
+     "marketCap": {
+      "$ref": "#/components/schemas/MarketCap"
+     },
+     "geography": {
+      "$ref": "#/components/schemas/Geography"
+     },
+     "followed": {
+      "type": "number",
+      "description": "Percent of the fund units held that could be followed into the fund behind them. 100 when all of them could."
+     }
+    },
+    "required": [
+     "assets",
+     "marketCap",
+     "geography",
+     "followed"
+    ],
+    "description": "Only on a scheme that holds other funds (a fund of funds). Its real split: its own holdings plus, for every fund it holds, that fund's split in proportion. Use this in place of assets / marketCap / geography when it is there. A fund that could not be followed stays under fundUnits."
+   },
+   "LookThroughFunds": {
+    "type": "object",
+    "properties": {
+     "assets": {
+      "$ref": "#/components/schemas/Assets"
+     },
+     "marketCap": {
+      "$ref": "#/components/schemas/MarketCap"
+     },
+     "geography": {
+      "$ref": "#/components/schemas/Geography"
+     },
+     "followed": {
+      "type": "number",
+      "description": "Percent of the fund units held that could be followed into the fund behind them. 100 when all of them could."
+     },
+     "funds": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "name": {
+         "type": "string",
+         "description": "The fund held, as the fund house writes it."
+        },
+        "isin": {
+         "type": "string",
+         "description": "Its ISIN."
+        },
+        "weight": {
+         "type": "number",
+         "description": "Percent of net assets."
+        },
+        "scheme": {
+         "type": "string",
+         "description": "The id of the scheme behind it. Missing when it could not be followed (a foreign fund, or one not covered)."
+        }
+       },
+       "required": [
+        "name",
+        "isin",
+        "weight"
+       ]
+      },
+      "description": "The funds it holds."
+     }
+    },
+    "required": [
+     "assets",
+     "marketCap",
+     "geography",
+     "followed",
+     "funds"
+    ],
+    "description": "The look-through split, with the funds it was made from."
+   },
+   "Assets": {
+    "type": "object",
+    "properties": {
+     "equityIndia": {
+      "type": "number",
+      "description": "Shares listed in India, after taking out the hedged part. Percent of the scheme's net assets."
+     },
+     "equityAbroad": {
+      "type": "number",
+      "description": "Shares listed outside India. Percent of the scheme's net assets."
+     },
+     "arbitrage": {
+      "type": "number",
+      "description": "Shares the scheme has sold futures against: they earn interest-like returns. Percent of the scheme's net assets."
+     },
+     "debt": {
+      "type": "number",
+      "description": "Bonds and government securities, including the bonds of REITs and InvITs. Percent of the scheme's net assets."
+     },
+     "moneyMarket": {
+      "type": "number",
+      "description": "Treasury bills, commercial paper, certificates of deposit. Percent of the scheme's net assets."
+     },
+     "cash": {
+      "type": "number",
+      "description": "TREPS, repo, margins and net receivables. Percent of the scheme's net assets."
+     },
+     "reit": {
+      "type": "number",
+      "description": "Units of REITs and InvITs. Percent of the scheme's net assets."
+     },
+     "gold": {
+      "type": "number",
+      "description": "Gold, or units of gold ETFs. Percent of the scheme's net assets."
+     },
+     "silver": {
+      "type": "number",
+      "description": "Silver, or units of silver ETFs. Percent of the scheme's net assets."
+     },
+     "fundUnits": {
+      "type": "number",
+      "description": "Units of other mutual fund schemes. Percent of the scheme's net assets."
+     },
+     "other": {
+      "type": "number",
+      "description": "Anything else. Percent of the scheme's net assets."
+     }
+    },
+    "required": [
+     "equityIndia",
+     "equityAbroad",
+     "arbitrage",
+     "debt",
+     "moneyMarket",
+     "cash",
+     "reit",
+     "gold",
+     "silver",
+     "fundUnits",
+     "other"
+    ],
+    "description": "What the scheme holds, by kind. The parts add up to \"total\"."
+   },
+   "MarketCap": {
+    "type": "object",
+    "properties": {
+     "large": {
+      "type": "number",
+      "description": "Large cap (AMFI rank 1-100). Percent of the scheme's net assets."
+     },
+     "mid": {
+      "type": "number",
+      "description": "Mid cap (rank 101-250). Percent of the scheme's net assets."
+     },
+     "small": {
+      "type": "number",
+      "description": "Small cap (rank 251 on). Percent of the scheme's net assets."
+     },
+     "others": {
+      "type": "number",
+      "description": "Equity not on AMFI's list, such as a newly listed company. Percent of the scheme's net assets."
+     }
+    },
+    "required": [
+     "large",
+     "mid",
+     "small",
+     "others"
+    ],
+    "description": "Indian equity and REIT / InvIT units by company size, from AMFI's half-yearly list. Hedged stock is left out."
+   },
+   "Geography": {
+    "type": "object",
+    "properties": {
+     "india": {
+      "type": "number",
+      "description": "Held in India. Percent of the scheme's net assets."
+     },
+     "abroad": {
+      "type": "number",
+      "description": "Holdings with a foreign ISIN. Percent of the scheme's net assets."
+     }
+    },
+    "required": [
+     "india",
+     "abroad"
+    ]
+   },
+   "Holding": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "As the fund house writes it.",
+      "examples": [
+       "HDFC Bank Limited"
+      ]
+     },
+     "isin": {
+      "type": "string",
+      "description": "Empty for cash and the like.",
+      "examples": [
+       "INE040A01034"
+      ]
+     },
+     "industry": {
+      "type": "string",
+      "description": "The industry of a stock, or the credit rating of a bond.",
+      "examples": [
+       "Banks"
+      ]
+     },
+     "asset": {
+      "type": "string",
+      "description": "What kind of holding it is.",
+      "enum": [
+       "Equity",
+       "Foreign Equity",
+       "Debt",
+       "Money Market",
+       "Cash",
+       "REIT/InvIT",
+       "Gold",
+       "Silver",
+       "Fund Units",
+       "Derivative",
+       "Other"
+      ]
+     },
+     "weight": {
+      "type": "number",
+      "description": "Percent of net assets. A Derivative line (a future) is listed for completeness and is not part of the 100%."
+     },
+     "cap": {
+      "type": "string",
+      "description": "Only on stocks that are on AMFI's list.",
+      "enum": [
+       "Large",
+       "Mid",
+       "Small"
+      ]
+     },
+     "hedged": {
+      "type": "number",
+      "description": "Only on a stock the scheme has sold futures against: the part of its weight that is hedged."
+     }
+    },
+    "required": [
+     "name",
+     "isin",
+     "industry",
+     "asset",
+     "weight"
+    ]
+   },
+   "FundHouseRef": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Its short name in addresses.",
+      "examples": [
+       "ppfas"
+      ]
+     },
+     "name": {
+      "type": "string",
+      "description": "As AMFI writes it.",
+      "examples": [
+       "PPFAS Mutual Fund"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "name"
+    ]
+   },
+   "SchemeFund": {
+    "type": "object",
+    "properties": {
+     "amfiCode": {
+      "type": "integer",
+      "examples": [
+       122639
+      ]
+     },
+     "name": {
+      "type": "string",
+      "description": "AMFI's name for the fund."
+     },
+     "plan": {
+      "type": "string",
+      "description": "Read from the name. Empty for an ETF.",
+      "enum": [
+       "direct",
+       "regular",
+       ""
+      ]
+     },
+     "isin": {
+      "type": "string",
+      "description": "The fund's own ISIN."
+     }
+    },
+    "required": [
+     "amfiCode"
+    ]
+   },
+   "Scheme": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "The scheme's address under /latest: \"<fund house>/<name>\". It changes if the fund is renamed.",
+      "examples": [
+       "ppfas/parag-parikh-flexi-cap-fund"
+      ]
+     },
+     "name": {
+      "type": "string",
+      "description": "The scheme's name."
+     },
+     "fundHouse": {
+      "$ref": "#/components/schemas/FundHouseRef"
+     },
+     "month": {
+      "type": "string",
+      "description": "The month the portfolio is for.",
+      "examples": [
+       "2026-10"
+      ],
+      "pattern": "^\\d{4}-\\d{2}$"
+     },
+     "category": {
+      "type": "string",
+      "description": "AMFI's category, such as \"Equity Scheme - Flexi Cap Fund\". Empty when not known."
+     },
+     "funds": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/SchemeFund"
+      },
+      "description": "The AMFI funds (plans and options) that are this scheme."
+     },
+     "assets": {
+      "$ref": "#/components/schemas/Assets"
+     },
+     "marketCap": {
+      "$ref": "#/components/schemas/MarketCap"
+     },
+     "geography": {
+      "$ref": "#/components/schemas/Geography"
+     },
+     "stocks": {
+      "type": "integer",
+      "description": "How many stocks the scheme holds (hedged-out positions are not counted)."
+     },
+     "total": {
+      "type": "number",
+      "description": "What the holdings add up to, in percent. Close to 100."
+     },
+     "lookThrough": {
+      "$ref": "#/components/schemas/LookThroughFunds"
+     },
+     "holdings": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/Holding"
+      },
+      "description": "Every holding, biggest weight first."
+     },
+     "source": {
+      "type": "string",
+      "description": "The fund house's file this was read from (or its disclosure page)."
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show when you use the data (CC BY 4.0)."
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "fundHouse",
+     "month",
+     "category",
+     "funds",
+     "assets",
+     "marketCap",
+     "geography",
+     "stocks",
+     "total",
+     "holdings",
+     "source",
+     "credit"
+    ]
+   },
+   "SchemeSummary": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "\"<fund house>/<name>\"."
+     },
+     "name": {
+      "type": "string",
+      "description": "The scheme's name."
+     },
+     "fundHouse": {
+      "type": "string",
+      "description": "The fund house's id."
+     },
+     "month": {
+      "type": "string",
+      "description": "The month the portfolio is for.",
+      "examples": [
+       "2026-10"
+      ],
+      "pattern": "^\\d{4}-\\d{2}$"
+     },
+     "category": {
+      "type": "string",
+      "description": "AMFI's category."
+     },
+     "amfiCodes": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "description": "Its AMFI fund codes."
+     },
+     "assets": {
+      "$ref": "#/components/schemas/Assets"
+     },
+     "marketCap": {
+      "$ref": "#/components/schemas/MarketCap"
+     },
+     "geography": {
+      "$ref": "#/components/schemas/Geography"
+     },
+     "stocks": {
+      "type": "integer",
+      "description": "How many stocks the scheme holds (hedged-out positions are not counted)."
+     },
+     "total": {
+      "type": "number",
+      "description": "What the holdings add up to, in percent. Close to 100."
+     },
+     "lookThrough": {
+      "$ref": "#/components/schemas/LookThrough"
+     },
+     "v": {
+      "type": "string",
+      "description": "A mark that changes only when the file it points to changes. Keep it with your copy; fetch again only when it differs.",
+      "examples": [
+       "7572aa670f"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "fundHouse",
+     "month",
+     "category",
+     "amfiCodes",
+     "assets",
+     "marketCap",
+     "geography",
+     "stocks",
+     "total",
+     "v"
+    ]
+   },
+   "Fund": {
+    "type": "object",
+    "properties": {
+     "amfiCode": {
+      "type": "integer",
+      "examples": [
+       122639
+      ]
+     },
+     "name": {
+      "type": "string",
+      "description": "AMFI's name for the fund."
+     },
+     "plan": {
+      "type": "string",
+      "description": "Read from the name.",
+      "enum": [
+       "direct",
+       "regular",
+       ""
+      ]
+     },
+     "isin": {
+      "type": "string",
+      "description": "The fund's ISIN."
+     },
+     "isinReinvest": {
+      "type": "string",
+      "description": "Its second ISIN, for the reinvestment option, when it has one."
+     },
+     "category": {
+      "type": "string",
+      "description": "AMFI's category."
+     },
+     "navDate": {
+      "type": "string",
+      "description": "The date of AMFI's last NAV for it (YYYY-MM-DD)."
+     },
+     "fundHouse": {
+      "$ref": "#/components/schemas/FundHouseRef"
+     },
+     "scheme": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "description": "\"<fund house>/<name>\"."
+       },
+       "name": {
+        "type": "string",
+        "description": "The scheme's name."
+       },
+       "month": {
+        "type": "string",
+        "description": "The month the portfolio is for.",
+        "examples": [
+         "2026-10"
+        ],
+        "pattern": "^\\d{4}-\\d{2}$"
+       },
+       "v": {
+        "type": "string",
+        "description": "A mark that changes only when the file it points to changes. Keep it with your copy; fetch again only when it differs.",
+        "examples": [
+         "7572aa670f"
+        ]
+       },
+       "path": {
+        "type": "string",
+        "description": "Where the scheme's file is, under /v1.",
+        "examples": [
+         "latest/ppfas/parag-parikh-flexi-cap-fund.json"
+        ]
+       }
+      },
+      "required": [
+       "id",
+       "name",
+       "month",
+       "v",
+       "path"
+      ]
+     },
+     "assets": {
+      "$ref": "#/components/schemas/Assets"
+     },
+     "marketCap": {
+      "$ref": "#/components/schemas/MarketCap"
+     },
+     "geography": {
+      "$ref": "#/components/schemas/Geography"
+     },
+     "stocks": {
+      "type": "integer",
+      "description": "How many stocks the scheme holds (hedged-out positions are not counted)."
+     },
+     "total": {
+      "type": "number",
+      "description": "What the holdings add up to, in percent. Close to 100."
+     },
+     "lookThrough": {
+      "$ref": "#/components/schemas/LookThrough"
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show when you use the data (CC BY 4.0)."
+     }
+    },
+    "required": [
+     "amfiCode",
+     "name",
+     "plan",
+     "isin",
+     "isinReinvest",
+     "category",
+     "navDate",
+     "fundHouse",
+     "scheme",
+     "assets",
+     "marketCap",
+     "geography",
+     "stocks",
+     "total",
+     "credit"
+    ]
+   },
+   "FundHouse": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Its short name in addresses."
+     },
+     "name": {
+      "type": "string",
+      "description": "As AMFI writes it."
+     },
+     "month": {
+      "type": "string",
+      "description": "The month the portfolio is for.",
+      "examples": [
+       "2026-10"
+      ],
+      "pattern": "^\\d{4}-\\d{2}$"
+     },
+     "v": {
+      "type": "string",
+      "description": "A mark that changes only when the file it points to changes. Keep it with your copy; fetch again only when it differs.",
+      "examples": [
+       "7572aa670f"
+      ]
+     },
+     "updated": {
+      "type": "string",
+      "description": "The date this fund house's data last changed (YYYY-MM-DD)."
+     },
+     "schemes": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/SchemeSummary"
+      }
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show when you use the data (CC BY 4.0)."
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "month",
+     "v",
+     "updated",
+     "schemes",
+     "credit"
+    ]
+   },
+   "StockSummary": {
+    "type": "object",
+    "properties": {
+     "isin": {
+      "type": "string",
+      "description": "The stock's ISIN."
+     },
+     "name": {
+      "type": "string",
+      "description": "The company."
+     },
+     "cap": {
+      "type": "string",
+      "description": "Large, Mid or Small from AMFI's list; empty when not on it."
+     },
+     "industry": {
+      "type": "string",
+      "description": "As most fund houses write it."
+     },
+     "schemes": {
+      "type": "integer",
+      "description": "How many schemes hold it."
+     },
+     "fundHouses": {
+      "type": "integer",
+      "description": "Across how many fund houses."
+     },
+     "v": {
+      "type": "string",
+      "description": "A mark that changes only when the file it points to changes. Keep it with your copy; fetch again only when it differs.",
+      "examples": [
+       "7572aa670f"
+      ]
+     }
+    },
+    "required": [
+     "isin",
+     "name",
+     "cap",
+     "industry",
+     "schemes",
+     "fundHouses",
+     "v"
+    ]
+   },
+   "Stock": {
+    "type": "object",
+    "properties": {
+     "isin": {
+      "type": "string",
+      "description": "The stock's ISIN.",
+      "examples": [
+       "INE040A01034"
+      ]
+     },
+     "name": {
+      "type": "string",
+      "description": "The company."
+     },
+     "cap": {
+      "type": "string",
+      "description": "Large, Mid or Small; empty when not on AMFI's list."
+     },
+     "industry": {
+      "type": "string",
+      "description": "As most fund houses write it."
+     },
+     "schemes": {
+      "type": "integer"
+     },
+     "fundHouses": {
+      "type": "integer"
+     },
+     "heldBy": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "scheme": {
+         "type": "string",
+         "description": "The scheme's id."
+        },
+        "name": {
+         "type": "string",
+         "description": "The scheme's name."
+        },
+        "fundHouse": {
+         "type": "string",
+         "description": "The fund house's id."
+        },
+        "month": {
+         "type": "string",
+         "description": "The month the portfolio is for.",
+         "examples": [
+          "2026-10"
+         ],
+         "pattern": "^\\d{4}-\\d{2}$"
+        },
+        "weight": {
+         "type": "number",
+         "description": "Percent of that scheme's net assets."
+        },
+        "hedged": {
+         "type": "number",
+         "description": "The hedged part, when there is one."
+        }
+       },
+       "required": [
+        "scheme",
+        "name",
+        "fundHouse",
+        "month",
+        "weight"
+       ]
+      },
+      "description": "Every scheme that holds it, biggest weight first."
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show when you use the data (CC BY 4.0)."
+     }
+    },
+    "required": [
+     "isin",
+     "name",
+     "cap",
+     "industry",
+     "schemes",
+     "fundHouses",
+     "heldBy",
+     "credit"
+    ]
+   },
+   "Index": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "This project."
+     },
+     "about": {
+      "type": "string",
+      "description": "What it is."
+     },
+     "site": {
+      "type": "string",
+      "description": "Capital Friends."
+     },
+     "docs": {
+      "type": "string",
+      "description": "The README."
+     },
+     "licence": {
+      "type": "string",
+      "description": "CC BY 4.0"
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show when you use the data (CC BY 4.0)."
+     },
+     "version": {
+      "type": "string",
+      "description": "A mark for the whole data set."
+     },
+     "updated": {
+      "type": "string",
+      "description": "The date it last changed (YYYY-MM-DD)."
+     },
+     "counts": {
+      "type": "object",
+      "properties": {
+       "fundHouses": {
+        "type": "integer"
+       },
+       "schemes": {
+        "type": "integer"
+       },
+       "funds": {
+        "type": "integer"
+       },
+       "stocks": {
+        "type": "integer"
+       },
+       "liveFundsCovered": {
+        "type": "number",
+        "description": "Percent of the funds AMFI publishes a NAV for that have holdings here."
+       }
+      },
+      "required": [
+       "fundHouses",
+       "schemes",
+       "funds",
+       "stocks",
+       "liveFundsCovered"
+      ]
+     },
+     "months": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "month": {
+         "type": "string",
+         "description": "The month the portfolio is for.",
+         "examples": [
+          "2026-10"
+         ],
+         "pattern": "^\\d{4}-\\d{2}$"
+        },
+        "fundHouses": {
+         "type": "integer"
+        },
+        "schemes": {
+         "type": "integer"
+        },
+        "schemesPath": {
+         "type": "string",
+         "description": "Under /v1."
+        },
+        "holdingsPath": {
+         "type": "string",
+         "description": "Under /v1."
+        }
+       },
+       "required": [
+        "month",
+        "fundHouses",
+        "schemes",
+        "schemesPath",
+        "holdingsPath"
+       ]
+      },
+      "description": "The months on file, newest first."
+     },
+     "lists": {
+      "type": "object",
+      "properties": {
+       "schemes": {
+        "$ref": "#/components/schemas/ListRef"
+       },
+       "amfiCodes": {
+        "$ref": "#/components/schemas/ListRef"
+       },
+       "stocks": {
+        "$ref": "#/components/schemas/ListRef"
+       },
+       "fundIsins": {
+        "$ref": "#/components/schemas/ListRef"
+       }
+      },
+      "required": [
+       "schemes",
+       "amfiCodes",
+       "stocks",
+       "fundIsins"
+      ],
+      "description": "The lists across all fund houses, each with its mark."
+     },
+     "coverage": {
+      "type": "string",
+      "description": "Where the coverage file is, under /v1."
+     },
+     "fundHouses": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string",
+         "description": "Its short name."
+        },
+        "name": {
+         "type": "string",
+         "description": "As AMFI writes it."
+        },
+        "month": {
+         "type": "string",
+         "description": "The month the portfolio is for.",
+         "examples": [
+          "2026-10"
+         ],
+         "pattern": "^\\d{4}-\\d{2}$"
+        },
+        "schemes": {
+         "type": "integer"
+        },
+        "funds": {
+         "type": "integer",
+         "description": "AMFI fund codes covered."
+        },
+        "v": {
+         "type": "string",
+         "description": "A mark that changes only when the file it points to changes. Keep it with your copy; fetch again only when it differs.",
+         "examples": [
+          "7572aa670f"
+         ]
+        },
+        "updated": {
+         "type": "string",
+         "description": "YYYY-MM-DD"
+        },
+        "path": {
+         "type": "string",
+         "description": "Its own index, under /v1."
+        }
+       },
+       "required": [
+        "id",
+        "name",
+        "month",
+        "schemes",
+        "funds",
+        "v",
+        "updated",
+        "path"
+       ]
+      },
+      "description": "Every fund house, with the month its newest portfolio is for."
+     }
+    },
+    "required": [
+     "name",
+     "about",
+     "site",
+     "docs",
+     "licence",
+     "credit",
+     "version",
+     "updated",
+     "counts",
+     "months",
+     "lists",
+     "coverage",
+     "fundHouses"
+    ]
+   },
+   "ListRef": {
+    "type": "object",
+    "properties": {
+     "path": {
+      "type": "string",
+      "description": "Under /v1."
+     },
+     "v": {
+      "type": "string",
+      "description": "A mark that changes only when the file it points to changes. Keep it with your copy; fetch again only when it differs.",
+      "examples": [
+       "7572aa670f"
+      ]
+     }
+    },
+    "required": [
+     "path",
+     "v"
+    ]
+   },
+   "Coverage": {
+    "type": "object",
+    "properties": {
+     "total": {
+      "type": "object",
+      "properties": {
+       "liveFunds": {
+        "type": "integer"
+       },
+       "withHoldings": {
+        "type": "integer"
+       },
+       "percent": {
+        "type": "number",
+        "description": "Percent covered."
+       }
+      },
+      "required": [
+       "liveFunds",
+       "withHoldings",
+       "percent"
+      ]
+     },
+     "marketCapList": {
+      "type": "string",
+      "description": "Which of AMFI's half-yearly lists is in use.",
+      "examples": [
+       "Jan-Jun 2026"
+      ]
+     },
+     "fundHouses": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string",
+         "description": "Empty for a fund house that has no rule yet."
+        },
+        "name": {
+         "type": "string",
+         "description": "As AMFI writes it."
+        },
+        "month": {
+         "type": "string",
+         "description": "Its newest month, or empty."
+        },
+        "schemes": {
+         "type": "integer"
+        },
+        "liveFunds": {
+         "type": "integer",
+         "description": "Funds AMFI gave a NAV in the last 45 days."
+        },
+        "withHoldings": {
+         "type": "integer"
+        },
+        "percent": {
+         "type": "number",
+         "description": "Percent covered."
+        },
+        "status": {
+         "type": "string",
+         "description": "OK, No data yet, No rule yet, or Not in fund-houses.json yet."
+        },
+        "withoutAmfiCode": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         },
+         "description": "Schemes published without AMFI codes."
+        },
+        "totalOff": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         },
+         "description": "Schemes whose holdings add up to under 98% or over 102%."
+        },
+        "missing": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         },
+         "description": "Live funds of this fund house with no holdings here."
+        }
+       },
+       "required": [
+        "id",
+        "name",
+        "month",
+        "schemes",
+        "liveFunds",
+        "withHoldings",
+        "percent",
+        "status",
+        "withoutAmfiCode",
+        "totalOff",
+        "missing"
+       ]
+      }
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show when you use the data (CC BY 4.0)."
+     }
+    },
+    "required": [
+     "total",
+     "marketCapList",
+     "fundHouses",
+     "credit"
+    ]
+   }
+  }
+ }
+}

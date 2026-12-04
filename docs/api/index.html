@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API explorer · India Mutual Fund Data · Capital Friends</title>
+<meta name="description" content="Try the open India mutual fund holdings API in your browser: every endpoint, every field, with real answers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300897b'/%3E%3Cpath d='M8 22h4V12H8zm6 0h4V8h-4zm6 0h4v-6h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="swagger-ui.css">
+<style>
+/* Swagger UI has a light look only, so this page keeps to it. The band on top is Capital Friends' own. */
+:root { color-scheme: light; --teal: #00796d; --teal-deep: #005f56; --ink: #18222d; --muted: #5c6773; --line: #e3dfd5; --paper: #faf8f4; }
+html { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: inherit; }
+body { margin: 0; background: #fff; color: var(--ink); font: 16px/1.5 Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+.band { background: linear-gradient(120deg, var(--teal-deep), var(--teal)); color: #fff; }
+.band .in, .how .in { max-width: 1460px; margin: 0 auto; padding: 0 max(20px, env(safe-area-inset-right, 0px)) 0 max(20px, env(safe-area-inset-left, 0px)); }
+.band .row { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; padding: 14px 0 0; font-size: 14px; }
+.band b { letter-spacing: .08em; text-transform: uppercase; font-size: 12.5px; }
+.band a { color: #fff; text-underline-offset: 3px; }
+.band nav { display: flex; flex-wrap: wrap; gap: 18px; }
+.band h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.15; letter-spacing: -.02em; margin: 18px 0 6px; }
+.band p { margin: 0; padding: 0 0 22px; max-width: 70ch; opacity: .92; }
+.how { background: var(--paper); border-bottom: 1px solid var(--line); }
+.how ol { margin: 0; padding: 14px 0 14px 20px; display: flex; flex-wrap: wrap; gap: 6px 34px; font-size: 14.5px; color: var(--muted); }
+.how li::marker { color: var(--teal); font-weight: 700; }
+.how strong { color: var(--ink); }
+#ui { min-height: 60vh; }
+#ui .swagger-ui .info { margin: 26px 0 18px; }
+#ui .swagger-ui .info .title { font-size: 26px; }
+#ui .swagger-ui .opblock.opblock-get { border-color: #b8dcd7; background: rgba(0, 137, 123, .05); }
+#ui .swagger-ui .opblock.opblock-get .opblock-summary-method { background: var(--teal); }
+#ui .swagger-ui .opblock.opblock-get .opblock-summary { border-color: #b8dcd7; }
+#ui .swagger-ui .btn.execute { background: var(--teal); border-color: var(--teal); }
+#ui .swagger-ui .opblock.opblock-get .tab-header .tab-item.active h4 span::after { background: var(--teal); }
+.fail { max-width: 70ch; margin: 40px auto; padding: 0 20px; }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <div class="row">
+      <b>Capital Friends · Open data</b>
+      <nav aria-label="Links">
+        <a href="../">Look a fund up</a>
+        <a href="https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme">README</a>
+        <a href="https://capitalfriends.in">capitalfriends.in</a>
+      </nav>
+    </div>
+    <h1>API explorer</h1>
+    <p>What every Indian mutual fund holds, as plain files anyone can read: no key, no sign-up, free to use with credit. Try any of them here and see the real answer.</p>
+  </div>
+</header>
+<div class="how"><div class="in"><ol>
+  <li>Open an endpoint below</li>
+  <li>Press <strong>Try it out</strong>, then <strong>Execute</strong></li>
+  <li>Copy the <strong>Request URL</strong> into your own app or notebook</li>
+</ol></div></div>
+<div id="ui"></div>
+<noscript><p class="fail">This page needs JavaScript. The description of the API is in <a href="../openapi.json">openapi.json</a>, and the files start at <a href="../v1/index.json">v1/index.json</a>.</p></noscript>
+<script src="swagger-ui-bundle.js"></script>
+<script>
+// The description is read from this site, and "Try it out" asks this same site - so a copy of the repo served
+// anywhere else (a fork, your own machine) explores its own files.
+fetch('../openapi.json').then(function (r) { return r.json(); }).then(function (spec) {
+  spec.servers = [{ url: new URL('../v1', location.href).href.replace(/\/$/, '') }];
+  window.ui = SwaggerUIBundle({ spec: spec, dom_id: '#ui', deepLinking: true, docExpansion: 'list', defaultModelsExpandDepth: 0, defaultModelExpandDepth: 2,
+    tryItOutEnabled: true, supportedSubmitMethods: ['get'], validatorUrl: null });
+}).catch(function () {
+  var p = document.createElement('p');
+  p.className = 'fail';
+  p.textContent = 'The description of the API could not be loaded. Please reload the page.';
+  document.getElementById('ui').appendChild(p);
+});
+</script>
+</body>
+</html>

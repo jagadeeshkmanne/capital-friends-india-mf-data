@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Mutual Fund Data · Capital Friends</title>
+<meta name="description" content="What every Indian mutual fund holds, month by month: free, open JSON and CSV files read from the fund houses' own disclosures. By Capital Friends.">
+<meta property="og:title" content="India Mutual Fund Data · Capital Friends">
+<meta property="og:description" content="What every Indian mutual fund holds, month by month. Free, open JSON and CSV. No key, no sign-up.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300897b'/%3E%3Cpath d='M8 22h4V12H8zm6 0h4V8h-4zm6 0h4v-6h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #faf8f4; --surface: #ffffff; --text: #18222d; --muted: #5c6773; --line: #e3dfd5;
+  --accent: #00796d; --accent-ink: #ffffff; --bar: #00897b; --track: #e4f1ef; --chip: #f1eee6;
+  --shadow: 0 1px 2px rgba(24, 34, 45, .06), 0 8px 24px rgba(24, 34, 45, .06);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12161b; --surface: #1c2128; --text: #e8ecef; --muted: #9aa6b2; --line: #2c333c;
+    --accent: #4fd1c2; --accent-ink: #0c1512; --bar: #2bb5a6; --track: #223633; --chip: #262d36;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); }
+header.top { padding: 22px 0 0; }
+.brand { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; font-size: 14px; }
+.brand b { letter-spacing: .08em; text-transform: uppercase; font-size: 12.5px; }
+.brand nav { display: flex; gap: 18px; flex-wrap: wrap; }
+h1 { font-size: clamp(28px, 5.2vw, 44px); line-height: 1.12; letter-spacing: -.02em; margin: 34px 0 10px; text-wrap: balance; }
+.lede { font-size: clamp(16px, 2.2vw, 19px); color: var(--muted); max-width: 62ch; margin: 0 0 22px; }
+h2 { font-size: 20px; margin: 0 0 12px; letter-spacing: -.01em; }
+h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: 0 0 10px; font-weight: 600; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 26px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.tile .v { font-size: clamp(22px, 3.4vw, 30px); font-weight: 650; letter-spacing: -.02em; font-variant-numeric: tabular-nums; line-height: 1.15; }
+.tile .l { font-size: 13px; color: var(--muted); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px; box-shadow: var(--shadow); margin: 0 0 22px; }
+.search label { display: block; font-weight: 600; margin: 0 0 8px; }
+.search .row { display: flex; gap: 10px; flex-wrap: wrap; }
+.search input, .search select { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; min-width: 0; }
+.search input { flex: 2 1 280px; }
+.search select { flex: 1 1 200px; }
+.hint { font-size: 13.5px; color: var(--muted); margin: 8px 0 0; }
+.results { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; }
+.results button { width: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; cursor: pointer; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.results button:hover { border-color: var(--accent); }
+.results small { color: var(--muted); white-space: nowrap; }
+.scheme-head { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; justify-content: space-between; margin: 0 0 4px; }
+.scheme-head h2 { font-size: clamp(20px, 3vw, 26px); margin: 0; text-wrap: balance; }
+.meta { color: var(--muted); font-size: 14.5px; margin: 0 0 16px; }
+.chip { display: inline-block; background: var(--chip); border-radius: 999px; padding: 2px 10px; font-size: 12.5px; margin: 0 6px 4px 0; }
+.splits { display: grid; grid-template-columns: 1.3fr 1fr; gap: 22px 32px; margin: 0 0 20px; }
+.bars { display: grid; gap: 9px; }
+.bar-row { display: grid; grid-template-columns: minmax(96px, 148px) minmax(0, 1fr) 62px; gap: 10px; align-items: center; font-size: 14.5px; border-radius: 6px; }
+.bar-row .track { height: 10px; background: var(--track); border-radius: 0 4px 4px 0; }
+.bar-row .fill { display: block; height: 10px; background: var(--bar); border-radius: 0 4px 4px 0; min-width: 2px; }
+.bar-row:hover .fill, .bar-row:focus .fill { filter: brightness(1.12); }
+.bar-row .num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.side { display: grid; gap: 20px; align-content: start; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+th, td { text-align: left; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; white-space: nowrap; }
+td .sub { display: block; color: var(--muted); font-size: 12.5px; }
+td.rank, th.rank { width: 2.4em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+.btn { display: inline-block; font: inherit; font-weight: 600; background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 10px; padding: 11px 16px; text-decoration: none; cursor: pointer; }
+.btn.ghost { background: none; color: var(--accent); border: 1px solid var(--line); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; align-items: center; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 26px; }
+.btn.big { padding: 13px 20px; font-size: 16.5px; box-shadow: var(--shadow); }
+.btn.big::after { content: " \2192"; }
+.callout { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; background: var(--track); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 0 0 16px; }
+.callout p { margin: 0; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 0 0 6px; }
+.seg button { font: inherit; font-size: 14px; color: inherit; background: none; border: 0; padding: 8px 14px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.note { font-size: 14px; color: var(--muted); margin: 0 0 16px; max-width: 70ch; }
+.cta { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between; border-left: 4px solid var(--accent); }
+.cta p { margin: 0; max-width: 58ch; }
+details summary { cursor: pointer; color: var(--accent); font-weight: 600; margin: 4px 0; }
+pre { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 14px; overflow-x: auto; font: 13.5px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; margin: 0 0 12px; }
+code { font: 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
+footer { color: var(--muted); font-size: 13.5px; padding: 8px 0 44px; }
+footer p { margin: 0 0 8px; max-width: 80ch; }
+#tip { position: fixed; z-index: 10; pointer-events: none; background: var(--text); color: var(--bg); border-radius: 8px; padding: 8px 10px; font-size: 13px; max-width: 260px; box-shadow: var(--shadow); }
+#tip b { display: block; font-size: 15px; font-variant-numeric: tabular-nums; }
+#tip span { opacity: .82; }
+[hidden] { display: none !important; }
+@media (max-width: 720px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .splits, .cols { grid-template-columns: minmax(0, 1fr); }
+  .card { padding: 16px; }
+  .hide-s { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <b>Capital Friends · Open data</b>
+      <nav aria-label="Links">
+        <a href="api/">API explorer</a>
+        <a href="https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme">Guide</a>
+        <a href="https://github.com/jagadeeshkmanne/capital-friends-india-mf-data">GitHub</a>
+        <a href="https://capitalfriends.in">capitalfriends.in</a>
+      </nav>
+    </div>
+    <h1>What every Indian mutual fund holds, month by month</h1>
+    <p class="lede">Free, open files with each scheme's full portfolio, read from the fund houses' own monthly disclosures. No key and no sign-up. Look a fund up below, or use the files in your own app or research.</p>
+    <div class="hero-actions">
+      <a class="btn big" href="api/">Try the API in your browser</a>
+      <a class="btn ghost" href="https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme">Read the guide</a>
+    </div>
+  </header>
+
+  <section class="tiles" aria-label="What is covered">
+    <div class="tile"><div class="v" id="t-houses">–</div><div class="l">fund houses</div></div>
+    <div class="tile"><div class="v" id="t-schemes">–</div><div class="l">schemes</div></div>
+    <div class="tile"><div class="v" id="t-funds">–</div><div class="l">AMFI fund codes</div></div>
+    <div class="tile"><div class="v" id="t-cover">–</div><div class="l">of live funds covered</div></div>
+  </section>
+
+  <section class="card search">
+    <label for="q">Find a fund</label>
+    <div class="row">
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Fund name or AMFI code, e.g. flexi cap or 122639">
+      <select id="house" aria-label="Or pick a fund house"><option value="">Or pick a fund house…</option></select>
+    </div>
+    <p class="hint" id="hint">Type two or three words of the fund's name.</p>
+    <ul class="results" id="results"></ul>
+  </section>
+
+  <section class="card" id="scheme" hidden aria-live="polite"></section>
+
+  <section class="card cta">
+    <p><strong>Want this for your own portfolio?</strong> <a href="https://capitalfriends.in">Capital Friends</a> adds up every fund, stock, deposit and loan your family holds and shows the real split across equity, debt, gold and company sizes, seeing through each fund to what it actually holds. Free and open source, no ads, and your data stays in a Google Sheet in your own Drive.</p>
+    <a class="btn" href="https://capitalfriends.in">Open Capital Friends</a>
+  </section>
+
+  <section class="card">
+    <h2>Use the files</h2>
+    <div class="callout">
+      <p><strong>API explorer.</strong> Every endpoint and every field, with a button to try each one and see the real answer.</p>
+      <a class="btn" href="api/">Open the API explorer</a>
+    </div>
+    <p>Everything on this page comes from plain files that any app, notebook or script can read.</p>
+    <pre id="code"></pre>
+    <p>The <a href="https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#the-files">README</a> lists every file, explains each field and shows how an app can keep a copy up to date by fetching only what changed. For tools such as Postman there is an <a href="openapi.json">OpenAPI file</a>. The data is free to use with credit (CC BY 4.0); the code is MIT.</p>
+  </section>
+
+  <section class="card">
+    <h2>Fund houses</h2>
+    <p class="meta" id="months"></p>
+    <div class="scroll"><table id="houses"><thead><tr><th>Fund house</th><th>Portfolio of</th><th class="n">Schemes</th><th class="n hide-s">AMFI funds</th></tr></thead><tbody></tbody></table></div>
+    <p class="hint">Fund houses publish in the first ten days of a month, so some can be a month ahead of others for a few days. <a href="v1/coverage.json">coverage.json</a> lists what is missing.</p>
+  </section>
+
+  <footer>
+    <p>Holdings are read from each fund house's monthly portfolio disclosure on its own website, as SEBI requires. Fund names, codes and ISINs are from AMFI's daily NAV file, and large, mid and small cap from AMFI's half-yearly list.</p>
+    <p>This is information, not advice, and comes with no promise that it is complete or correct. Check a number against the fund house's own file before acting on it. Not connected to AMFI, SEBI or any fund house.</p>
+    <p>Made by <a href="https://capitalfriends.in">Capital Friends</a> · <a href="https://github.com/jagadeeshkmanne/capital-friends-india-mf-data">source and data on GitHub</a> · <a href="https://github.com/jagadeeshkmanne/capital-friends">the app's source</a> · free to use with credit (CC BY 4.0)</p>
+  </footer>
+</div>
+<div id="tip" hidden></div>
+<noscript><div class="wrap"><p>This page needs JavaScript to look funds up. The files themselves do not: start at <a href="v1/index.json">v1/index.json</a>.</p></div></noscript>
+
+<script>
+(function () {
+  'use strict';
+  var BASE = 'v1/';
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var ASSETS = [
+    ['equityIndia', 'Indian equity', 'Shares of companies listed in India, after taking out the hedged part.'],
+    ['equityAbroad', 'Foreign equity', 'Shares of companies listed outside India.'],
+    ['arbitrage', 'Arbitrage', 'Shares the scheme has sold futures against. They earn interest-like returns, not stock returns.'],
+    ['debt', 'Debt', 'Bonds and government securities.'],
+    ['moneyMarket', 'Money market', 'Treasury bills, commercial paper and certificates of deposit.'],
+    ['cash', 'Cash', 'TREPS, repo, margins and net receivables.'],
+    ['reit', 'REIT / InvIT', 'Units of real estate and infrastructure trusts.'],
+    ['gold', 'Gold', 'Gold, or units of gold ETFs.'],
+    ['silver', 'Silver', 'Silver, or units of silver ETFs.'],
+    ['fundUnits', 'Other funds', 'Units of other mutual fund schemes.'],
+    ['other', 'Other', 'Anything that fits none of the above.']
+  ];
+  var CAPS = [['large', 'Large cap', 'The 100 biggest listed companies, by AMFI\'s list.'], ['mid', 'Mid cap', 'Companies ranked 101 to 250.'], ['small', 'Small cap', 'Companies ranked 251 and below.'], ['others', 'Others', 'Equity that is not on AMFI\'s list, such as a newly listed company.']];
+  var GEO = [['india', 'India', 'Everything held in India, of any kind.'], ['abroad', 'Abroad', 'Holdings with a foreign ISIN.']];
+  var index = null, schemes = null, loading = null, timer = 0;
+  var $ = function (id) { return document.getElementById(id); };
+  // text always goes in as text: names come from fund houses' files
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; return e; }
+  function get(path) { return fetch(BASE + path).then(function (r) { if (!r.ok) throw new Error(r.status === 404 ? 'not found' : 'HTTP ' + r.status); return r.json(); }); }
+  function num(n) { return Number(n).toLocaleString('en-IN'); }
+  function pct(v) { return (Math.round(v * 100) / 100).toFixed(2).replace(/\.?0+$/, '') + '%'; }
+  function monthName(k) { var p = String(k).split('-'); return MONTHS[Number(p[1]) - 1] + ' ' + p[0]; }
+
+  // one tooltip for every bar: the figure first, then what the word means
+  var tip = $('tip');
+  function showTip(row, value, label, note) {
+    tip.textContent = '';
+    tip.appendChild(el('b', '', value));
+    tip.appendChild(el('span', '', label + ' · ' + note));
+    tip.hidden = false;
+    var r = row.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(window.innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + 'px';
+    tip.style.top = (r.top - h - 8 < 8 ? r.bottom + 8 : r.top - h - 8) + 'px';
+  }
+  function hideTip() { tip.hidden = true; }
+  window.addEventListener('scroll', hideTip, { passive: true });
+
+  // Ranked bars on one scale (0 to 100% of the scheme): the length is the share, the figure is at the end of the row.
+  function bars(title, defs, values, ranked) {
+    var box = el('div'), list = el('div', 'bars');
+    box.appendChild(el('h3', '', title));
+    var rows = defs.map(function (d) { return { label: d[1], note: d[2], v: Number(values[d[0]]) || 0 }; }).filter(function (r) { return Math.abs(r.v) >= 0.005; });
+    if (ranked) rows.sort(function (a, b) { return b.v - a.v; });
+    if (!rows.length) { box.appendChild(el('p', 'hint', 'None.')); return box; }
+    rows.forEach(function (r) {
+      var row = el('div', 'bar-row'), track = el('span', 'track'), fill = el('span', 'fill');
+      row.tabIndex = 0;
+      row.setAttribute('role', 'group');
+      row.setAttribute('aria-label', r.label + ' ' + pct(r.v) + '. ' + r.note);
+      fill.style.width = Math.max(0, Math.min(100, r.v)) + '%';
+      track.setAttribute('aria-hidden', 'true');
+      track.appendChild(fill);
+      row.appendChild(el('span', '', r.label));
+      row.appendChild(track);
+      row.appendChild(el('span', 'num', pct(r.v)));
+      var on = function () { showTip(row, pct(r.v), r.label, r.note); };
+      row.addEventListener('pointerenter', on); row.addEventListener('focus', on);
+      row.addEventListener('pointerleave', hideTip); row.addEventListener('blur', hideTip);
+      list.appendChild(row);
+    });
+    box.appendChild(list);
+    return box;
+  }
+
+  function holdingsTable(list, limit) {
+    var wrap = el('div', 'scroll'), t = el('table'), head = el('tr'), body = el('tbody');
+    [['#', 'rank hide-s'], ['Holding', ''], ['Kind', 'hide-s'], ['Weight', 'n']].forEach(function (h) { head.appendChild(el('th', h[1], h[0])); });
+    var th = el('thead'); th.appendChild(head); t.appendChild(th);
+    list.slice(0, limit).forEach(function (h, i) {
+      var tr = el('tr'), name = el('td', '', h.name || '(unnamed)');
+      var sub = [h.industry, h.isin, h.cap ? h.cap + ' cap' : '', h.hedged ? 'hedged ' + pct(h.hedged) : ''].filter(Boolean).join(' · ');
+      if (sub) name.appendChild(el('span', 'sub', sub));
+      tr.appendChild(el('td', 'rank hide-s', String(i + 1)));
+      tr.appendChild(name);
+      tr.appendChild(el('td', 'hide-s', h.asset));
+      tr.appendChild(el('td', 'n', pct(h.weight)));
+      body.appendChild(tr);
+    });
+    t.appendChild(body); wrap.appendChild(t);
+    return wrap;
+  }
+
+  function showScheme(d) {
+    var box = $('scheme'), head = el('div', 'scheme-head'), meta = el('p', 'meta');
+    box.textContent = '';
+    head.appendChild(el('h2', '', d.name));
+    box.appendChild(head);
+    meta.textContent = d.fundHouse.name + ' · portfolio of ' + monthName(d.month) + (d.stocks ? ' · ' + d.stocks + ' stocks' : '') + ' · ' + d.holdings.length + ' holdings';
+    box.appendChild(meta);
+    if (d.category) box.appendChild(el('span', 'chip', d.category));
+    var holder0 = el('div');
+    var draw = function (src) {
+      var splits = el('div', 'splits'), side = el('div', 'side');
+      splits.appendChild(bars('What it holds', ASSETS, src.assets, true));
+      side.appendChild(bars('Company size', CAPS, src.marketCap, false));
+      side.appendChild(bars('Where', GEO, src.geography, false));
+      splits.appendChild(side);
+      holder0.textContent = '';
+      holder0.appendChild(splits);
+    };
+    if (d.lookThrough) {
+      // a fund of funds: its own split says "other funds"; the look-through split goes inside the funds it holds
+      var seg = el('div', 'seg'), inside = el('button', '', 'Inside the funds it holds'), own = el('button', '', 'As reported');
+      seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Which split to show');
+      [inside, own].forEach(function (b) { b.type = 'button'; seg.appendChild(b); });
+      var pickSplit = function (lt) { inside.setAttribute('aria-pressed', String(lt)); own.setAttribute('aria-pressed', String(!lt)); draw(lt ? d.lookThrough : d); };
+      inside.addEventListener('click', function () { pickSplit(true); });
+      own.addEventListener('click', function () { pickSplit(false); });
+      box.appendChild(seg);
+      box.appendChild(el('p', 'note', 'This scheme holds other funds. "Inside the funds it holds" adds up what those funds hold, in proportion' + (d.lookThrough.followed < 99.95 ? ' (' + d.lookThrough.followed + '% of them could be followed; the rest stays under "Other funds").' : '.')));
+      box.appendChild(holder0);
+      pickSplit(true);
+    } else { box.appendChild(holder0); draw(d); }
+    box.appendChild(el('h3', '', 'Holdings'));
+    var real = d.holdings.filter(function (h) { return h.asset !== 'Derivative'; }), shown = 15;
+    var holder = el('div');
+    holder.appendChild(holdingsTable(real, shown));
+    box.appendChild(holder);
+    var actions = el('div', 'actions');
+    if (real.length > shown) {
+      var more = el('button', 'btn ghost', 'Show all ' + real.length);
+      more.type = 'button';
+      more.addEventListener('click', function () { holder.textContent = ''; holder.appendChild(holdingsTable(real, real.length)); more.remove(); });
+      actions.appendChild(more);
+    }
+    var raw = el('a', 'btn ghost', 'This scheme as JSON'); raw.href = BASE + 'latest/' + d.id + '.json'; actions.appendChild(raw);
+    if (/^https?:\/\//.test(d.source || '')) { var src = el('a', '', 'The fund house\'s own file'); src.href = d.source.split('#')[0]; src.rel = 'noopener'; actions.appendChild(src); }
+    box.appendChild(actions);
+    if (d.lookThrough && d.lookThrough.funds.length) {
+      var det0 = el('details'), t0 = el('table'), b0 = el('tbody');
+      det0.appendChild(el('summary', '', 'The ' + d.lookThrough.funds.length + ' fund' + (d.lookThrough.funds.length > 1 ? 's' : '') + ' it holds'));
+      d.lookThrough.funds.forEach(function (f) {
+        var tr = el('tr'), td = el('td');
+        if (f.scheme) { var a = el('a', '', f.name); a.href = '#' + f.scheme; td.appendChild(a); } else td.textContent = f.name + ' (not followed)';
+        tr.appendChild(td); tr.appendChild(el('td', 'n', pct(f.weight))); b0.appendChild(tr);
+      });
+      t0.appendChild(b0); det0.appendChild(t0); box.appendChild(det0);
+    }
+    if (d.funds && d.funds.length) {
+      var det = el('details'), ul = el('table'), tb = el('tbody');
+      det.appendChild(el('summary', '', d.funds.length + ' AMFI fund code' + (d.funds.length > 1 ? 's' : '') + ' in this scheme'));
+      d.funds.forEach(function (f) { var tr = el('tr'); tr.appendChild(el('td', 'n', String(f.amfiCode))); tr.appendChild(el('td', '', f.name || '')); tb.appendChild(tr); });
+      ul.appendChild(tb); det.appendChild(ul); box.appendChild(det);
+    }
+    box.hidden = false;
+    document.title = d.name + ' · India Mutual Fund Data';
+    box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function fail(what, e) {
+    var box = $('scheme');
+    box.textContent = '';
+    box.appendChild(el('h2', '', e.message === 'not found' ? what + ' is not covered yet' : 'Could not load ' + what));
+    box.appendChild(el('p', 'meta', e.message === 'not found' ? 'Either the fund house has not published its portfolio, or its name could not be matched. coverage.json lists what is missing.' : 'Please try again in a moment (' + e.message + ').'));
+    box.hidden = false;
+  }
+
+  // "#122639" opens a fund by its AMFI code; "#ppfas/parag-parikh-flexi-cap-fund" opens a scheme. Either can be shared as a link.
+  function route() {
+    var h = decodeURIComponent(location.hash.replace(/^#/, ''));
+    if (/^\d{4,9}$/.test(h)) get('latest/funds/' + h + '.json').then(function (f) { return get(f.scheme.path); }).then(showScheme).catch(function (e) { fail('Fund ' + h, e); });
+    else if (/^[a-z0-9-]+\/[a-z0-9-]+$/.test(h)) get('latest/' + h + '.json').then(showScheme).catch(function (e) { fail('That scheme', e); });
+  }
+  window.addEventListener('hashchange', route);
+
+  function list(items, note) {
+    var ul = $('results');
+    ul.textContent = '';
+    $('hint').textContent = note;
+    items.forEach(function (s) {
+      var li = el('li'), b = el('button');
+      b.type = 'button';
+      b.appendChild(el('span', '', s.name));
+      b.appendChild(el('small', '', s.right));
+      b.addEventListener('click', function () { location.hash = '#' + s.hash; });
+      li.appendChild(b); ul.appendChild(li);
+    });
+  }
+  function houseName(id) { var h = index && index.fundHouses.filter(function (x) { return x.id === id; })[0]; return h ? h.name.replace(/ Mutual Fund$/i, '') : id; }
+  function search() {
+    var q = $('q').value.trim().toLowerCase();
+    if (!q) { list([], 'Type two or three words of the fund\'s name.'); return; }
+    if (/^\d+$/.test(q)) { list(q.length >= 4 ? [{ name: 'Open the fund with AMFI code ' + q, right: 'AMFI code', hash: q }] : [], q.length >= 4 ? 'Press the line below.' : 'An AMFI code has five or six digits.'); return; }
+    if (!schemes) {
+      $('hint').textContent = 'Loading the list of schemes…';
+      loading = loading || get('latest/schemes.json').then(function (d) { schemes = d.schemes.map(function (s) { return { s: s, t: (s.name + ' ' + houseName(s.fundHouse)).toLowerCase() }; }); });
+      loading.then(search).catch(function (e) { $('hint').textContent = 'The list could not be loaded (' + e.message + ').'; loading = null; });
+      return;
+    }
+    var words = q.split(/\s+/), hit = schemes.filter(function (x) { return words.every(function (w) { return x.t.indexOf(w) >= 0; }); });
+    list(hit.slice(0, 12).map(function (x) { return { name: x.s.name, right: houseName(x.s.fundHouse), hash: x.s.id }; }), hit.length ? (hit.length > 12 ? 'Showing 12 of ' + hit.length + '. Add a word to narrow it down.' : hit.length + ' found.') : 'Nothing found. Try fewer or different words.');
+  }
+  $('q').addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(search, 140); });
+  $('house').addEventListener('change', function () {
+    var id = this.value;
+    if (!id) return;
+    $('q').value = '';
+    get('latest/' + id + '/index.json').then(function (d) {
+      list(d.schemes.map(function (s) { return { name: s.name, right: monthName(s.month), hash: s.id }; }), d.name + ': ' + d.schemes.length + ' schemes.');
+    }).catch(function (e) { $('hint').textContent = 'Could not load that fund house (' + e.message + ').'; });
+  });
+
+  get('index.json').then(function (d) {
+    index = d;
+    $('t-houses').textContent = num(d.counts.fundHouses);
+    $('t-schemes').textContent = num(d.counts.schemes);
+    $('t-funds').textContent = num(d.counts.funds);
+    $('t-cover').textContent = d.counts.liveFundsCovered + '%';
+    $('months').textContent = 'Months on file: ' + d.months.map(function (m) { return monthName(m.month) + ' (' + num(m.schemes) + ' schemes)'; }).join(', ') + '. Last change: ' + d.updated + '.';
+    var body = $('houses').querySelector('tbody'), sel = $('house');
+    d.fundHouses.forEach(function (h) {
+      var tr = el('tr'), td = el('td'), a = el('a', '', h.name);
+      a.href = '#'; a.addEventListener('click', function (ev) { ev.preventDefault(); sel.value = h.id; sel.dispatchEvent(new Event('change')); $('q').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+      td.appendChild(a); tr.appendChild(td);
+      tr.appendChild(el('td', '', monthName(h.month)));
+      tr.appendChild(el('td', 'n', num(h.schemes)));
+      tr.appendChild(el('td', 'n hide-s', num(h.funds)));
+      body.appendChild(tr);
+      var o = el('option', '', h.name.replace(/ Mutual Fund$/i, '')); o.value = h.id; sel.appendChild(o);
+    });
+    var root = new URL(BASE, location.href).href;
+    $('code').textContent = '# a fund by its AMFI code\ncurl ' + root + 'latest/funds/122639.json\n\n# every holding of a scheme\ncurl ' + root + 'latest/ppfas/parag-parikh-flexi-cap-fund.json\n\n# every scheme that holds a stock\ncurl ' + root + 'latest/stocks/INE040A01034.json\n\n# a whole month as one CSV\ncurl -O ' + root + d.months[d.months.length - 1].holdingsPath;
+    route();
+  }).catch(function (e) { $('hint').textContent = 'The data could not be loaded (' + e.message + '). Please reload.'; });
+})();
+</script>
+</body>
+</html>

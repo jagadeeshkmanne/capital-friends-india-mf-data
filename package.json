@@ -1,0 +1,23 @@
+{
+  "name": "capital-friends-india-mf-data",
+  "version": "1.0.0",
+  "description": "Open data: what every Indian mutual fund holds, month by month, read from the fund houses' own disclosures",
+  "license": "MIT",
+  "private": true,
+  "homepage": "https://capitalfriends.in",
+  "repository": "github:jagadeeshkmanne/capital-friends-india-mf-data",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "month": "node src/month.js",
+    "fetch": "node src/month.js --only=fetch",
+    "build": "node src/month.js --only=build",
+    "test": "node test/reader.test.js && node test/parts.test.js && node test/pipeline.test.js && node test/api.test.js",
+    "test:browser": "node test/browser.test.js"
+  },
+  "dependencies": {
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "optionalDependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}

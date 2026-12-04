@@ -1,0 +1,71 @@
+# Fetches the month's files from the fund houses, reads them and publishes the data - on GitHub's own machines.
+# It runs by itself every morning from the 2nd to the 16th (fund houses publish by the 10th; a run with nothing new
+# changes nothing), and from the "Run workflow" button on the Actions page at any time.
+# Some fund house sites refuse requests from data centres: those are picked up by "npm run month" on your own machine.
+name: Monthly data
+
+on:
+  schedule:
+    - cron: '30 3 2-16 * *'   # 09:00 in India
+  workflow_dispatch:
+    inputs:
+      month:
+        description: 'Month as YYYY-MM (empty: last month)'
+        required: false
+        default: ''
+      houses:
+        description: 'Only these fund houses, e.g. hdfc,axis (empty: all)'
+        required: false
+        default: ''
+      refetch:
+        description: 'Download again what is already saved'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-data
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - name: Fetch, read and publish
+        env:
+          MONTH: ${{ inputs.month }}
+          HOUSES: ${{ inputs.houses }}
+          REFETCH: ${{ inputs.refetch }}
+        run: |
+          args=(--headless)
+          if [[ "$MONTH" =~ ^[0-9]{4}-[0-9]{2}$ ]]; then args+=("$MONTH"); fi
+          if [[ "$HOUSES" =~ ^[a-z0-9,-]+$ ]]; then args+=("--house=$HOUSES"); fi
+          if [[ "$REFETCH" == "true" ]]; then args+=(--refetch); fi
+          npm run month -- "${args[@]}"
+      - name: Keep the run's log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: last-run
+          path: |
+            raw/last-run.log
+            raw/**/_browser-*.png
+          if-no-files-found: ignore
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs data
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Update holdings data"
+          git pull --rebase
+          git push
