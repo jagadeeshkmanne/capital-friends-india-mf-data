@@ -67,6 +67,31 @@ eq(list.filter(A.isMutualFund).length, 4, 'a special investment fund (SIF) is no
 const live = A.liveCheck(list);
 eq(list.map(live), [true, true, false, true, true], 'live: a NAV in the 45 days before the newest one');
 eq(['Axis Large Cap Fund - Direct Plan - Growth', 'X Fund - Regular Growth', 'X Regular Savings Fund - Direct', 'Nippon India ETF Gold BeES'].map(A.planOf), ['direct', 'regular', 'direct', ''], 'direct or regular, from the name');
+// AMFI puts the scheme, the plan and the option in one field, separated by ";": only the scheme names the fund house's file
+eq(['JM Arbitrage Fund;Direct Plan;Annual IDCW Option', 'UTI - Credit Risk Fund (Segregated - 06032020);;', 'Quantum Gold ETF', ''].map(A.schemeName),
+  ['JM Arbitrage Fund', 'UTI - Credit Risk Fund (Segregated - 06032020)', 'Quantum Gold ETF', ''], 'the scheme is what comes before the first ";"');
+eq([F.fhNorm_('HDFC Short Term Fund'), F.fhNorm_(A.schemeName('HDFC Short Term Fund;Direct Plan;Normal IDCW')), F.fhNorm_(A.schemeName('HDFC Short Duration Fund'))].filter((v, i, a) => a.indexOf(v) === i).length,
+  1, 'a plan or option of a scheme is that same scheme');
+// a bracket that counts side pockets belongs to the main scheme; one that names a side pocket does not
+eq(F.fhNorm_('Baroda BNP Paribas Short Term Fund (the scheme has 2 segregated portfolios)'), F.fhNorm_('Baroda BNP Paribas Short Term Fund'), 'a count of side pockets is not part of the name');
+eq(F.fhNorm_('Franklin India Credit Risk Fund (No. of segregated portfolios-3)'), F.fhNorm_('Franklin India Credit Risk Fund'), 'nor is "No. of segregated portfolios"');
+assert.notStrictEqual(F.fhNorm_('UTI - Credit Risk Fund (Segregated - 06032020)'), F.fhNorm_('UTI - Credit Risk Fund')); n++;
+assert.notStrictEqual(F.fhNorm_('UTI - Credit Risk Fund (Segregated - 06032020)'), F.fhNorm_('UTI - Credit Risk Fund (Segregated - 07072020)')); n++;
+eq(F.fhNorm_('ICICI Prudential Money Market Fund - Cash Option'), F.fhNorm_('ICICI Prudential Money Market Fund'), 'a scheme\'s cash option is that scheme');
+eq(F.fhNorm_('Franklin India Liquid Fund- Institution'), F.fhNorm_('Franklin India Liquid Fund'), 'and so is its institutional plan');
+
+// matching the saved months again, without downloading: a scheme is found by its pinned name, its own name, or its code
+const R = require('../src/relink');
+const mfR = A.matchModel([{ code: 1, name: 'Sample Flexi Cap Fund;Direct Plan;Growth', house: 'Sample Mutual Fund' }, { code: 2, name: 'Sample Flexi Cap Fund;Regular Plan;IDCW', house: 'Sample Mutual Fund' },
+  { code: 3, name: 'Sample Value Fund;Direct Plan;Growth', house: 'Sample Mutual Fund' }]);
+F.FH_PINS['Sample Mutual Fund'] = { SVF: 'Sample Value Fund' };
+const kept = { id: 'sample/a', key: 'SFCF', name: 'Sample Flexi Cap Fund', amfiCodes: [] }, pinned = { id: 'sample/b', key: 'SVF', name: 'Smpl Val Fd', amfiCodes: [] };
+const twin = { id: 'sample/c', key: 'SFCF2', name: 'Sample Flexi Cap Fund', amfiCodes: [] }, gone = { id: 'sample/d', key: 'X', name: 'Sample Closed Fund', amfiCodes: [9] };
+const ch = R.relinkHouse({ id: 'sample', name: 'Sample Mutual Fund' }, [kept, pinned, twin, gone], mfR);
+eq([kept.amfiCodes, pinned.amfiCodes, twin.amfiCodes, gone.amfiCodes], [[1, 2], [3], [], [9]], 'relink: by name, by pinned name; a second scheme does not take the first\'s funds; a scheme that matches nothing keeps what it had');
+eq(ch.map(c => c.scheme.id + ' by ' + c.by), ['sample/a by Sample Flexi Cap Fund', 'sample/b by Sample Value Fund'], 'relink: what changed and which name found it');
+delete F.FH_PINS['Sample Mutual Fund'];
+
 const named = A.sameHouses([{ house: 'SAMPLE MUTUAL FUND' }, { house: 'By Hand Mutual Fund' }, { house: 'By Hand Asset Management Company Ltd' }, { house: 'Dropdowns' }, { house: 'Brand New Mutual Fund' }]).map(f => f.house);
 eq(named, ['Sample Mutual Fund', 'By Hand Mutual Fund', 'By Hand Mutual Fund', 'Dropdowns Mutual Fund', 'Brand New Mutual Fund'], 'a fund house is known by its name however AMFI writes it; a new one keeps AMFI\'s name');
 eq(A.parseCsv('a,b\n"x, y","say ""hi"""\n1,\n'), [['a', 'b'], ['x, y', 'say "hi"'], ['1', '']], 'csv: quotes and commas');

@@ -1130,11 +1130,15 @@ function fhBreakdown_(hs, mcap) {
 function fhNorm_(s) {
   return String(s || '').toLowerCase().replace(/\bs\s*(?:&|and)\s*p\s+(?=bse\b)/g, '')   // "S&P BSE Sensex" has been "BSE Sensex" since 2024
     .replace(/&/g, ' and ')
-    // a side pocket is its own scheme, also when AMFI writes it in brackets: "UTI - Credit Risk Fund (Segregated - 06032020)"
-    .replace(/\(([^)]*segregated[^)]*)\)/g, ' $1 ').replace(/\([^)]*\)/g, ' ')
+    // A side pocket is its own scheme, also when AMFI writes it in brackets: "UTI - Credit Risk Fund (Segregated - 06032020)".
+    // A bracket that only counts them belongs to the main scheme and goes: "(the scheme has 2 segregated portfolios)",
+    // "(No. of segregated portfolios-3)", "(Existing Number of Segregated Portfolios - 2)".
+    .replace(/\(([^)]*segregated[^)]*)\)/gi, function (all, inside) { return /\b(no\.?|number|has)\b/i.test(inside) ? ' ' : ' ' + inside + ' '; })
+    .replace(/\([^)]*\)/g, ' ')
     .replace(/income\s+distribution\s+cum\s+capital\s+withdrawal/g, ' ').replace(/non[\s-]*cumulative/g, ' ')
     // one scheme sold in several ways is one scheme: "50% IDCW Donation Option" (HDFC's charity fund), "Lock in" / "No Lock in" (Axis Children's Fund)
     .replace(/\b\d+\s*%\s*idcw\s+donation\b/g, ' ').replace(/\b(?:compulsory\s+|no\s+)?lock[\s-]*in\b/g, ' ')
+    .replace(/\bcash\s+option\b/g, ' ')   // "ICICI Prudential Money Market Fund - Cash Option" is that scheme's cash option
     // The debt categories were renamed in 2026, and a fund house's file and AMFI do not switch on the same day. Old and new come
     // out the same: "Short Duration" = "Short Term", "Low Duration" = "Ultra Short to Short Term", "Dynamic Bond" = "Dynamic Term",
     // "Floater" = "Floating Rate" = "Floating Interest Rates".
@@ -1148,7 +1152,7 @@ function fhNorm_(s) {
     // a maturity month is written every way: "November 2026", "NOV 2026", "Sept 2027", "SEP27"
     .replace(/\b(jan)uary\b|\b(feb)ruary\b|\b(mar)ch\b|\b(apr)il\b|\b(jun)e\b|\b(jul)y\b|\b(aug)ust\b|\b(sep)t(?:ember)?\b|\b(oct)ober\b|\b(nov)ember\b|\b(dec)ember\b/g, function (a) { return a.slice(0, 3); })
     .replace(/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[\s-]*(\d\d)\b(?!\d)/g, '$1 20$2')
-    .replace(/\b(direct|regular|plan|option|options|growth|idcw|dividend|div|payout|pay\s*out|reinvestment|re-investment|reinvest|transfer|sweep|bonus|daily|weekly|fortnightly|monthly|quarterly|half\s*yearly|yearly|annual|periodic|cumulative|institutional|retail|super|the|funds?|scheme|mutual|of|and)\b/g, ' ')
+    .replace(/\b(direct|regular|plan|option|options|growth|idcw|dividend|div|payout|pay\s*out|reinvestment|re-investment|reinvest|transfer|sweep|bonus|daily|weekly|fortnightly|monthly|quarterly|half\s*yearly|yearly|annual|periodic|cumulative|institution(?:al)?|retail|super|the|funds?|scheme|mutual|of|and)\b/g, ' ')
     .replace(/[^a-z0-9]+/g, '');
 }
 

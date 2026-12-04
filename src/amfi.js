@@ -120,11 +120,15 @@ function matchModel(funds) {
   const out = { byHouse: {}, houses: {} };
   funds.filter(isMutualFund).forEach(function (f) {
     const k = f.house.toLowerCase();
-    (out.byHouse[k] = out.byHouse[k] || []).push({ code: String(f.code), norm: F.fhNorm_(f.name), name: f.name });
+    (out.byHouse[k] = out.byHouse[k] || []).push({ code: String(f.code), norm: F.fhNorm_(schemeName(f.name)), name: f.name });
     out.houses[f.house] = 1;
   });
   return out;
 }
+
+/** AMFI writes a fund as "<scheme>;<plan>;<option>" in one field: "JM Arbitrage Fund;Direct Plan;Annual IDCW Option".
+ *  The scheme is everything before the first ";" - which is what a fund house's own file names. */
+function schemeName(name) { return String(name || '').split(';')[0].trim(); }
 
 /** "direct" or "regular", read from the fund's name ('' when it says neither, as with an ETF). */
 function planOf(name) { return /\bdirect\b|\bdir\b/i.test(name) ? 'direct' : /\bregular\b|\breg\b/i.test(name) ? 'regular' : ''; }
@@ -167,5 +171,5 @@ function refreshMarketCap(say) {
   } catch (e) { say('Market cap list: ' + e.message + ' - keeping ' + (have ? have.period : 'nothing')); }
 }
 
-module.exports = { parseNavAll: parseNavAll, sameHouses: sameHouses, parseCsv: parseCsv, csvLine: csvLine, readFunds: readFunds, refreshFunds: refreshFunds, matchModel: matchModel,
+module.exports = { parseNavAll: parseNavAll, sameHouses: sameHouses, schemeName: schemeName, parseCsv: parseCsv, csvLine: csvLine, readFunds: readFunds, refreshFunds: refreshFunds, matchModel: matchModel,
   isMutualFund: isMutualFund, planOf: planOf, liveCheck: liveCheck, readMarketCap: readMarketCap, refreshMarketCap: refreshMarketCap, FUNDS_FILE: FUNDS_FILE, MCAP_FILE: MCAP_FILE };

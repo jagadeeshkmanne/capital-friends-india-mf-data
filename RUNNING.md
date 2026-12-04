@@ -26,6 +26,7 @@ npm run month
 - **Fetch** uses the rule for each fund house in [`fund-houses.json`](fund-houses.json): where its files are and how they are named. A site that refuses a plain request is opened in Chrome instead, with the same rule.
 - **Read** is [`src/core.js`](src/core.js). Every fund house lays out its workbook differently, and each difference is handled there with a comment beside it and a check in the tests.
 - **Publish** is made only from what is saved in `docs/v1/<month>/`, so it can be run again at any time, with nothing downloaded.
+- **Before publishing**, every saved month is matched to AMFI's funds again (`src/relink.js`). AMFI renames schemes and adds plans to old ones, so this keeps the older months current without fetching anything. It only ever adds: a scheme that matches nothing keeps the codes it has.
 
 Two safeguards mean a run can never quietly spoil what is already there: data that has not changed is not rewritten at all, and a read that covers clearly fewer funds than what is saved is refused (`--force` takes it anyway).
 
@@ -47,6 +48,7 @@ git add -A && git commit -m "Add Nov 2026 holdings" && git push
 npm run month -- 2026-10              # a month of your choice
 npm run month -- --house=hdfc,axis    # only these fund houses
 npm run month -- --only=build         # read and publish what is in raw/, fetch nothing
+npm run month -- --only=relink        # match the saved months to AMFI's funds again, download nothing
 npm run month -- --refetch            # download again what is already there or already saved
 npm run month -- --no-browser         # skip the sites that need Chrome
 npm run month -- --headless           # let Chrome work out of sight

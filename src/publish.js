@@ -170,10 +170,10 @@ function publish(opt) {
   Object.keys(allHouses).sort().forEach(function (name) {
     const h = houses.filter(function (x) { return x.name.toLowerCase() === name.toLowerCase(); })[0];
     const live = allHouses[name].filter(isLive), groups = {};
-    live.forEach(function (f) { const k = F.fhNorm_(f.name); (groups[k] = groups[k] || []).push(f); });
+    live.forEach(function (f) { const k = F.fhNorm_(A.schemeName(f.name)); (groups[k] = groups[k] || []).push(f); });
     const have = live.filter(function (f) { return !!codeOf[f.code]; }).length;
     const missing = Object.keys(groups).filter(function (k) { return !groups[k].some(function (f) { return !!codeOf[f.code]; }); })
-      .map(function (k) { return commonName(groups[k].map(function (f) { return f.name; })); }).sort();
+      .map(function (k) { return commonName(groups[k].map(function (f) { return A.schemeName(f.name); })); }).sort();
     const list = (h && byHouse[h.id]) || [];
     total.liveFunds += live.length; total.withHoldings += have;
     cover.push({ id: h ? h.id : '', name: name, month: list.length ? list[0].month : '', schemes: list.length, liveFunds: live.length, withHoldings: have,

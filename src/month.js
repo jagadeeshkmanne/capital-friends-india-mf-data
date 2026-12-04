@@ -11,7 +11,9 @@
  *
  *   npm run month -- 2026-10            a month of your choice
  *   npm run month -- --house=hdfc,axis  only these fund houses (ids from fund-houses.json)
- *   npm run month -- --only=fetch       one stage: fetch, read, publish, or build (read + publish)
+ *   npm run month -- --only=fetch       one stage: fetch, read, publish, build (read + publish) or relink
+ *                                       (relink matches the saved months to AMFI's funds again, downloading nothing;
+ *                                        every run does it before publishing anyway)
  *   npm run month -- --refetch          download again what is already there
  *   npm run month -- --no-browser       skip the sites that need Chrome
  *   npm run month -- --force            take a new read even when it covers fewer funds than what is saved
@@ -30,7 +32,7 @@ function parseArgs(argv) {
   argv.forEach(function (a) {
     let m;
     if (/^\d{4}-\d{2}$/.test(a)) o.month = a;
-    else if ((m = a.match(/^--only=(fetch|read|publish|build)$/))) o.only = m[1];
+    else if ((m = a.match(/^--only=(fetch|read|publish|build|relink)$/))) o.only = m[1];
     else if ((m = a.match(/^--house=(.+)$/))) o.house = m[1].split(',').map(function (x) { return x.trim(); }).filter(Boolean);
     else if (a === '--refetch') o.refetch = true;
     else if (a === '--no-browser') o.browser = false;
@@ -127,7 +129,8 @@ async function main() {
   }
   const target = opt.month ? F.fhParseKey_(opt.month) : F.fhPrevMonth_(F.fhMonthOf_(new Date())), key = F.fhKey_(target);
   const prev = F.fhPrevMonth_(target), prevKey = F.fhKey_(prev);
-  const doFetch = !opt.only || opt.only === 'fetch', doRead = !opt.only || opt.only === 'read' || opt.only === 'build', doPublish = !opt.only || opt.only === 'publish' || opt.only === 'build';
+  const doFetch = !opt.only || opt.only === 'fetch', doRead = !opt.only || opt.only === 'read' || opt.only === 'build';
+  const doRelink = opt.only === 'relink', doPublish = !opt.only || opt.only === 'publish' || opt.only === 'build' || doRelink;
   if (opt.verbose) RT.trace = [];
   say('Capital Friends - India mutual fund data: ' + F.fhLabel_(target) + (opt.only ? ' (' + opt.only + ' only)' : ''));
   const months = [key];
@@ -155,6 +158,16 @@ async function main() {
     const ctx = { mf: A.matchModel(funds), caps: A.readMarketCap().caps };
     if (!doFetch && !opt.month && read.housesWithFiles(prevKey).length) months.push(prevKey);
     months.forEach(function (k) { readMonth(k, houses, ctx, opt); });
+  }
+
+  // Before publishing, every saved month is matched to AMFI's funds again. It downloads nothing and takes a second, and it
+  // means a renamed scheme, a new plan of an old scheme, or a fix to the matching reaches the older months too.
+  if (doPublish) {
+    funds = funds || A.readFunds();
+    const quiet = [], r = require('./relink').relink(all, funds, opt.verbose || doRelink ? say : function (s) { quiet.push(s); });
+    if (r.changed) {
+      if (!opt.verbose && !doRelink) { say(''); say('Matched to AMFI\'s funds again: ' + r.changed + ' scheme(s) changed, ' + r.gained + ' fund codes gained, ' + r.lost + ' dropped'); quiet.forEach(function (s) { say(s); }); }
+    } else if (doRelink) say('  every scheme already has the funds it should.');
   }
 
   let result = null;

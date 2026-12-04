@@ -14,7 +14,7 @@ https://jagadeeshkmanne.github.io/capital-friends-india-mf-data/v1/
 
 Plain JSON and CSV files, served by GitHub Pages. No key, no sign-up, no limits, readable from any website. Every scheme's full portfolio, read each month from the fund houses' own disclosures.
 
-As of December 2026: **51 fund houses, 2,154 schemes, 8,581 AMFI fund codes** — 92.7% of the funds AMFI publishes a NAV for. [`coverage.json`](https://jagadeeshkmanne.github.io/capital-friends-india-mf-data/v1/coverage.json) always has the current figures.
+As of December 2026: **52 fund houses, 2,166 schemes, 9,313 AMFI fund codes** — 98.3% of the funds AMFI publishes a NAV for. [`coverage.json`](https://jagadeeshkmanne.github.io/capital-friends-india-mf-data/v1/coverage.json) always has the current figures.
 
 ## Contents
 
@@ -170,9 +170,10 @@ If only one fund house publishes today, only that fund house's files are fetched
 
 ## Coverage and quality
 
-- **Covered:** 51 of the 56 fund houses AMFI lists. Not yet covered: ASK, IL&FS and Lakshya (their files have not been found), Abakkus and AlphaGrep (rule written, no data yet).
+- **Covered:** 52 of the 56 fund houses AMFI lists, and 98.3% of the funds AMFI gives a NAV for. Not covered: ASK, AlphaGrep, Lakshya and IL&FS — about 20 funds whose monthly files have not been found on their sites.
 - **Checked:** a scheme whose holdings do not add up to between 90% and 110% is not published at all. `coverage.json` lists the few that are published but more than 2% off.
-- **Named by AMFI:** a scheme is matched to its AMFI codes by name. One that cannot be matched (mostly segregated portfolios and closed plans) is still published, with no codes, and is listed in `coverage.json`.
+- **Named by AMFI:** a scheme is matched to its AMFI codes by name, across every plan and option of it. One that cannot be matched (mostly segregated portfolios and closed plans) is still published, with no codes, and is listed in `coverage.json`. The months already published are matched again on every run, so a renamed scheme or a new plan is picked up without re-reading anything.
+- **What is left out:** the ~1.7% without holdings is mostly side pockets (which have their own portfolios), Franklin's six wound-up debt schemes, and schemes a fund house left out of its own monthly file.
 - **Funds of funds:** followed into the funds they hold (`lookThrough`). A foreign fund, or one that is not covered, cannot be followed and stays under `fundUnits`; `followed` says how much could be.
 - **Not in the 100%:** options a scheme has bought are left out of its split.
 - **As published:** the numbers are the fund house's own. A mistake in its file is a mistake here.
