@@ -1,0 +1,6 @@
+# what the script downloads and works on: only the finished data under docs/ is kept in git
+raw/
+tmp/
+node_modules/
+*.log
+.DS_Store
