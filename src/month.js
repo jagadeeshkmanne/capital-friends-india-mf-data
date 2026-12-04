@@ -11,9 +11,10 @@
  *
  *   npm run month -- 2026-10            a month of your choice
  *   npm run month -- --house=hdfc,axis  only these fund houses (ids from fund-houses.json)
- *   npm run month -- --only=fetch       one stage: fetch, read, publish, build (read + publish) or relink
- *                                       (relink matches the saved months to AMFI's funds again, downloading nothing;
- *                                        every run does it before publishing anyway)
+ *   npm run month -- --only=fetch       one stage: fetch, read, publish, build (read + publish), relink or recap
+ *                                       (relink matches the saved months to AMFI's funds again and recap corrects
+ *                                        their market cap buckets; both download nothing, and every run does both
+ *                                        before publishing anyway)
  *   npm run month -- --refetch          download again what is already there
  *   npm run month -- --no-browser       skip the sites that need Chrome
  *   npm run month -- --force            take a new read even when it covers fewer funds than what is saved
@@ -32,7 +33,7 @@ function parseArgs(argv) {
   argv.forEach(function (a) {
     let m;
     if (/^\d{4}-\d{2}$/.test(a)) o.month = a;
-    else if ((m = a.match(/^--only=(fetch|read|publish|build|relink)$/))) o.only = m[1];
+    else if ((m = a.match(/^--only=(fetch|read|publish|build|relink|recap)$/))) o.only = m[1];
     else if ((m = a.match(/^--house=(.+)$/))) o.house = m[1].split(',').map(function (x) { return x.trim(); }).filter(Boolean);
     else if (a === '--refetch') o.refetch = true;
     else if (a === '--no-browser') o.browser = false;
@@ -130,7 +131,8 @@ async function main() {
   const target = opt.month ? F.fhParseKey_(opt.month) : F.fhPrevMonth_(F.fhMonthOf_(new Date())), key = F.fhKey_(target);
   const prev = F.fhPrevMonth_(target), prevKey = F.fhKey_(prev);
   const doFetch = !opt.only || opt.only === 'fetch', doRead = !opt.only || opt.only === 'read' || opt.only === 'build';
-  const doRelink = opt.only === 'relink', doPublish = !opt.only || opt.only === 'publish' || opt.only === 'build' || doRelink;
+  const doRelink = opt.only === 'relink', doRecap = opt.only === 'recap';
+  const doPublish = !opt.only || opt.only === 'publish' || opt.only === 'build' || doRelink || doRecap;
   if (opt.verbose) RT.trace = [];
   say('Capital Friends - India mutual fund data: ' + F.fhLabel_(target) + (opt.only ? ' (' + opt.only + ' only)' : ''));
   const months = [key];
@@ -163,6 +165,16 @@ async function main() {
   // Before publishing, every saved month is matched to AMFI's funds again. It downloads nothing and takes a second, and it
   // means a renamed scheme, a new plan of an old scheme, or a fix to the matching reaches the older months too.
   if (doPublish) {
+    // The market cap buckets of the saved months are checked against their own equity first, and corrected from the
+    // holdings saved beside them when they do not match (src/recap.js). Nothing is downloaded, and a month that is
+    // already right is not touched.
+    const names = {};
+    all.forEach(function (h) { names[h.id] = h.name; });
+    const cq = [], c = require('./recap').recap(names, opt.verbose || doRecap ? say : function (s) { cq.push(s); });
+    if (c.fixed || c.skipped) {
+      if (!opt.verbose && !doRecap) { say(''); say('Market cap corrected: ' + c.fixed + ' scheme(s)' + (c.skipped ? ', ' + c.skipped + ' left alone' : '')); cq.forEach(function (s) { say(s); }); }
+    } else if (doRecap) say('  every scheme\'s market cap already adds up to its own equity.');
+
     funds = funds || A.readFunds();
     const quiet = [], r = require('./relink').relink(all, funds, opt.verbose || doRelink ? say : function (s) { quiet.push(s); });
     if (r.changed) {
@@ -191,7 +203,8 @@ async function main() {
   try { fs.mkdirSync(read.RAW, { recursive: true }); fs.writeFileSync(path.join(read.RAW, 'last-run.log'), new Date().toISOString() + '\n' + lines.join('\n') + '\n'); } catch (e) { /* the log is a convenience */ }
 }
 
-main().catch(function (e) {
+// only when run as a command ("npm run month"): requiring this file must not start a run
+if (require.main === module) main().catch(function (e) {
   console.error('\nThe run stopped: ' + (e && e.stack || e));
   try { fs.mkdirSync(read.RAW, { recursive: true }); fs.writeFileSync(path.join(read.RAW, 'last-run.log'), new Date().toISOString() + '\n' + lines.join('\n') + '\nThe run stopped: ' + (e && e.stack || e) + '\n'); } catch (e2) { /* nothing more to do */ }
   if (session && session.close) session.close();

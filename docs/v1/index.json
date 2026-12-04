@@ -5,7 +5,7 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "e05f1fb7df",
+ "version": "af3f467362",
  "updated": "2026-12-04",
  "counts": {
   "fundHouses": 52,
@@ -33,7 +33,7 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "3fb898a7d7"
+   "v": "6c3f3a2a8d"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
@@ -56,7 +56,7 @@
    "month": "2026-10",
    "schemes": 12,
    "funds": 45,
-   "v": "385cc42b95",
+   "v": "6a56e5b2ba",
    "updated": "2026-12-04",
    "path": "latest/360-one/index.json"
   },
@@ -76,7 +76,7 @@
    "month": "2026-10",
    "schemes": 106,
    "funds": 397,
-   "v": "c70d0183b8",
+   "v": "31d7f65c92",
    "updated": "2026-12-04",
    "path": "latest/aditya-birla-sun-life/index.json"
   },
@@ -86,7 +86,7 @@
    "month": "2026-10",
    "schemes": 11,
    "funds": 16,
-   "v": "7e324ac29d",
+   "v": "98bb9e896d",
    "updated": "2026-12-04",
    "path": "latest/angel-one/index.json"
   },
@@ -96,7 +96,7 @@
    "month": "2026-10",
    "schemes": 86,
    "funds": 392,
-   "v": "57926aa2b2",
+   "v": "2db1bd279b",
    "updated": "2026-12-04",
    "path": "latest/axis/index.json"
   },
@@ -106,7 +106,7 @@
    "month": "2026-10",
    "schemes": 25,
    "funds": 108,
-   "v": "c96c5e74ee",
+   "v": "050a3a7b83",
    "updated": "2026-12-04",
    "path": "latest/bajaj-finserv/index.json"
   },
@@ -116,7 +116,7 @@
    "month": "2026-10",
    "schemes": 77,
    "funds": 420,
-   "v": "019c0b6273",
+   "v": "27ca7b6765",
    "updated": "2026-12-04",
    "path": "latest/bandhan/index.json"
   },
@@ -136,7 +136,7 @@
    "month": "2026-10",
    "schemes": 47,
    "funds": 251,
-   "v": "11323292a3",
+   "v": "9108eb1ffd",
    "updated": "2026-12-04",
    "path": "latest/baroda-bnp-paribas/index.json"
   },
@@ -186,7 +186,7 @@
    "month": "2026-10",
    "schemes": 91,
    "funds": 357,
-   "v": "90b13858ea",
+   "v": "c97b52ac2d",
    "updated": "2026-12-04",
    "path": "latest/dsp/index.json"
   },
@@ -196,7 +196,7 @@
    "month": "2026-10",
    "schemes": 76,
    "funds": 299,
-   "v": "59cf44b402",
+   "v": "f133e595a5",
    "updated": "2026-12-04",
    "path": "latest/edelweiss/index.json"
   },
@@ -206,7 +206,7 @@
    "month": "2026-10",
    "schemes": 42,
    "funds": 216,
-   "v": "8c6cf00278",
+   "v": "6b5606f1ad",
    "updated": "2026-12-04",
    "path": "latest/franklin-templeton/index.json"
   },
@@ -216,7 +216,7 @@
    "month": "2026-10",
    "schemes": 62,
    "funds": 217,
-   "v": "9fd26dbbc1",
+   "v": "afe2e31a06",
    "updated": "2026-12-04",
    "path": "latest/groww/index.json"
   },
@@ -226,7 +226,7 @@
    "month": "2026-10",
    "schemes": 112,
    "funds": 363,
-   "v": "1e3f0d021f",
+   "v": "b7b6f5949e",
    "updated": "2026-12-04",
    "path": "latest/hdfc/index.json"
   },
@@ -236,7 +236,7 @@
    "month": "2026-10",
    "schemes": 7,
    "funds": 30,
-   "v": "62913d9da7",
+   "v": "a8fad82bd3",
    "updated": "2026-12-04",
    "path": "latest/helios/index.json"
   },
@@ -246,7 +246,7 @@
    "month": "2026-10",
    "schemes": 45,
    "funds": 232,
-   "v": "fec8f24b34",
+   "v": "15ce545687",
    "updated": "2026-12-04",
    "path": "latest/hsbc/index.json"
   },
@@ -256,7 +256,7 @@
    "month": "2026-10",
    "schemes": 150,
    "funds": 714,
-   "v": "b0759e92c7",
+   "v": "3c01e4bf87",
    "updated": "2026-12-04",
    "path": "latest/icici-prudential/index.json"
   },
@@ -266,7 +266,7 @@
    "month": "2026-10",
    "schemes": 49,
    "funds": 245,
-   "v": "21c7dfe98e",
+   "v": "36c4cd7eb1",
    "updated": "2026-12-04",
    "path": "latest/invesco/index.json"
   },
@@ -286,7 +286,7 @@
    "month": "2026-10",
    "schemes": 17,
    "funds": 35,
-   "v": "e79734133f",
+   "v": "ca4d41c049",
    "updated": "2026-12-04",
    "path": "latest/jio-blackrock/index.json"
   },
@@ -296,7 +296,7 @@
    "month": "2026-10",
    "schemes": 17,
    "funds": 155,
-   "v": "5d18a2cd11",
+   "v": "cd6276af3f",
    "updated": "2026-12-04",
    "path": "latest/jm-financial/index.json"
   },
@@ -306,7 +306,7 @@
    "month": "2026-10",
    "schemes": 121,
    "funds": 444,
-   "v": "3972a89563",
+   "v": "a6b6d194c2",
    "updated": "2026-12-04",
    "path": "latest/kotak-mahindra/index.json"
   },
@@ -326,7 +326,7 @@
    "month": "2026-10",
    "schemes": 27,
    "funds": 122,
-   "v": "d68f490c98",
+   "v": "ce550869be",
    "updated": "2026-12-04",
    "path": "latest/mahindra-manulife/index.json"
   },
@@ -336,7 +336,7 @@
    "month": "2026-10",
    "schemes": 100,
    "funds": 284,
-   "v": "914fd3b151",
+   "v": "6692b124d6",
    "updated": "2026-12-04",
    "path": "latest/mirae-asset/index.json"
   },
@@ -356,7 +356,7 @@
    "month": "2026-10",
    "schemes": 92,
    "funds": 222,
-   "v": "a81c34d390",
+   "v": "919d064e9a",
    "updated": "2026-12-04",
    "path": "latest/motilal-oswal/index.json"
   },
@@ -366,7 +366,7 @@
    "month": "2026-10",
    "schemes": 18,
    "funds": 72,
-   "v": "de674cf187",
+   "v": "16679cd17e",
    "updated": "2026-12-04",
    "path": "latest/navi/index.json"
   },
@@ -376,7 +376,7 @@
    "month": "2026-10",
    "schemes": 109,
    "funds": 612,
-   "v": "68ebf494c1",
+   "v": "9a875faf49",
    "updated": "2026-12-04",
    "path": "latest/nippon-india/index.json"
   },
@@ -406,7 +406,7 @@
    "month": "2026-10",
    "schemes": 26,
    "funds": 199,
-   "v": "7b581473a8",
+   "v": "024264a8d1",
    "updated": "2026-12-04",
    "path": "latest/pgim-india/index.json"
   },
@@ -416,7 +416,7 @@
    "month": "2026-10",
    "schemes": 7,
    "funds": 28,
-   "v": "513f8447ae",
+   "v": "83c93bae8e",
    "updated": "2026-12-04",
    "path": "latest/ppfas/index.json"
   },
@@ -426,7 +426,7 @@
    "month": "2026-10",
    "schemes": 34,
    "funds": 145,
-   "v": "713d4a2c29",
+   "v": "c18fe34c3e",
    "updated": "2026-12-04",
    "path": "latest/quant/index.json"
   },
@@ -436,7 +436,7 @@
    "month": "2026-10",
    "schemes": 14,
    "funds": 43,
-   "v": "43b64a7f71",
+   "v": "3b5b345c5f",
    "updated": "2026-12-04",
    "path": "latest/quantum/index.json"
   },
@@ -456,7 +456,7 @@
    "month": "2026-10",
    "schemes": 118,
    "funds": 462,
-   "v": "62fa28fb10",
+   "v": "44b2ed4b0f",
    "updated": "2026-12-04",
    "path": "latest/sbi/index.json"
   },
@@ -476,7 +476,7 @@
    "month": "2026-10",
    "schemes": 40,
    "funds": 269,
-   "v": "ad035ca8e8",
+   "v": "d0af402e28",
    "updated": "2026-12-04",
    "path": "latest/sundaram/index.json"
   },
@@ -486,7 +486,7 @@
    "month": "2026-10",
    "schemes": 68,
    "funds": 365,
-   "v": "71eab6f8db",
+   "v": "6d1a366b1f",
    "updated": "2026-12-04",
    "path": "latest/tata/index.json"
   },
@@ -536,7 +536,7 @@
    "month": "2026-10",
    "schemes": 85,
    "funds": 411,
-   "v": "988323c72e",
+   "v": "859a0e5b51",
    "updated": "2026-12-04",
    "path": "latest/uti/index.json"
   },
@@ -546,7 +546,7 @@
    "month": "2026-11",
    "schemes": 12,
    "funds": 49,
-   "v": "2829eb6827",
+   "v": "044e68a2da",
    "updated": "2026-12-04",
    "path": "latest/wealth-company/index.json"
   },
@@ -556,7 +556,7 @@
    "month": "2026-10",
    "schemes": 23,
    "funds": 82,
-   "v": "0c928f5824",
+   "v": "b1bcd471cd",
    "updated": "2026-12-04",
    "path": "latest/whiteoak-capital/index.json"
   },
@@ -566,7 +566,7 @@
    "month": "2026-10",
    "schemes": 24,
    "funds": 24,
-   "v": "fcde50d8bf",
+   "v": "36ea0489a2",
    "updated": "2026-12-04",
    "path": "latest/zerodha-case/index.json"
   }

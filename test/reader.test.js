@@ -65,7 +65,9 @@ const b = F.fhBreakdown_(p.rows, mcap);
 near(b.eqIn, 19.77, 'equity india net of the hedge'); near(b.arb, 3, 'arbitrage'); near(b.eqAb, 7, 'abroad equity');
 near(b.debt, 15, 'debt'); near(b.mm, 15, 'money market'); near(b.reit, 2, 'reit'); near(b.gold, 3, 'gold'); near(b.cash, 35.23, 'cash');
 near(b.total, 100, 'total'); near(b.abroad, 7, 'abroad'); near(b.india, 93, 'india');
-near(b.large, 19.67, 'large'); near(b.mid, 2, 'mid (the REIT)'); near(b.small, 0.1, 'small'); near(b.capNA, 0, 'the hedged stock is not in the cap split');
+near(b.large, 19.67, 'large'); near(b.mid, 0, 'mid (the REIT is Real Estate, not one of the scheme\'s stocks)');
+near(b.small, 0.1, 'small'); near(b.capNA, 7, 'the foreign stock, which AMFI\'s list does not cover (the hedged stock is in no bucket at all)');
+near(b.large + b.mid + b.small + b.capNA, b.eqIn + b.eqAb, 'the cap buckets add up to the scheme\'s equity');
 eq(b.stocks, 6, 'stocks (the fully hedged one is not counted)');
 
 // 4. other layouts: percent strings, % to NAV, inline strings, x: prefixes, no r attributes

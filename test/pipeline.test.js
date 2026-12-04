@@ -45,7 +45,8 @@ eq(got.schemes.map(s => [s.id, s.amfiCodes]), [['sample/parag-parikh-flexi-cap-f
 eq(got.unmatched, ['Sample New Fund'], 'read: the unmatched one is reported');
 const sc = got.schemes[0];
 eq([sc.assets.equityIndia, sc.assets.equityAbroad, sc.assets.arbitrage, sc.assets.debt, sc.assets.moneyMarket, sc.assets.cash, sc.assets.reit, sc.assets.gold], [19.77, 7, 3, 15, 15, 35.23, 2, 3], 'read: the split');
-eq(sc.marketCap, { large: 8.12, mid: 6.55, small: 0.1, others: 5 }, 'read: large / mid / small from the market cap list, the rest under others');
+eq(sc.marketCap, { large: 8.12, mid: 6.55, small: 0.1, others: 12 }, 'read: large / mid / small from the market cap list, the rest under others (the 7% abroad included: AMFI\'s list is Indian companies)');
+ok(Math.abs(sc.marketCap.large + sc.marketCap.mid + sc.marketCap.small + sc.marketCap.others - (sc.assets.equityIndia + sc.assets.equityAbroad)) < 0.011, 'read: the cap buckets add up to the scheme\'s equity, with no REIT among them');
 eq([sc.geography, sc.stocks, sc.total], [{ india: 93, abroad: 7 }, 6, 100], 'read: India and abroad, stocks, total');
 eq(sc.holdings[0], { name: 'TREPS', isin: '', industry: '', asset: 'Cash', weight: 30.23 }, 'read: biggest holding first');
 eq(sc.holdings.find(h => h.isin === 'INE040A01034'), { name: 'HDFC Bank Limited', isin: 'INE040A01034', industry: 'Banks', asset: 'Equity', weight: 8.12, cap: 'Large' }, 'read: a stock');

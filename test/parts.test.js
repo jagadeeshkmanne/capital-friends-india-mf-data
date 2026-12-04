@@ -136,4 +136,27 @@ throws(() => H.load(bad), /used twice/, 'the same id twice is refused');
 H.load();
 
 S.stop();
+
+// ── recap: correcting the market cap of a saved month (src/recap.js) ──
+{
+  const R = require('../src/recap');
+  // a hybrid whose buckets were counted the old way: a mid-cap REIT inside them, its foreign stock outside
+  const sc = {
+    id: 'x/y', assets: { equityIndia: 50, equityAbroad: 10, reit: 5 },
+    marketCap: { large: 30, mid: 20, small: 5, others: 0 },
+    holdings: [
+      { asset: 'Equity', cap: 'Large', weight: 30 }, { asset: 'Equity', cap: 'Mid', weight: 15 },
+      { asset: 'Equity', cap: 'Small', weight: 5 }, { asset: 'REIT/InvIT', cap: 'Mid', weight: 5 },
+      { asset: 'Foreign Equity', weight: 10 },
+    ],
+  };
+  const r = R.recapScheme(sc);
+  eq(r.to, { large: 30, mid: 15, small: 5, others: 10 }, 'recap: the REIT comes out of mid, the foreign stock goes into others');
+  sc.marketCap = r.to;
+  eq(R.recapScheme(sc), null, 'recap: a scheme whose buckets add up to its equity is left alone (safe to run again)');
+  // a scheme that cannot be made to add up is not touched at all
+  const odd = { id: 'x/z', assets: { equityIndia: 90, equityAbroad: 0 }, marketCap: { large: 10, mid: 0, small: 0, others: 0 }, holdings: [] };
+  ok(R.recapScheme(odd).skip, 'recap: a scheme whose figures do not add up afterwards is reported, not changed');
+}
+
 console.log('all ' + n + ' checks passed');

@@ -717,7 +717,7 @@
      },
      "others": {
       "type": "number",
-      "description": "Equity not on AMFI's list, such as a newly listed company. Percent of the scheme's net assets."
+      "description": "Equity AMFI's list does not place in large, mid or small: a company that listed after the list was drawn up, an unlisted holding, and every foreign stock, since the list covers Indian companies only. Percent of the scheme's net assets."
      }
     },
     "required": [
@@ -726,7 +726,7 @@
      "small",
      "others"
     ],
-    "description": "Indian equity and REIT / InvIT units by company size, from AMFI's half-yearly list. Hedged stock is left out."
+    "description": "The scheme's stocks by company size, from AMFI's half-yearly list. The four add up to the scheme's own equity (assets.equityIndia + assets.equityAbroad), so they are the split of its stocks and nothing else: a REIT or InvIT is counted under assets.reit instead, and hedged stock is left out."
    },
    "Geography": {
     "type": "object",

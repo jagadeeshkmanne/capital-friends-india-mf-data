@@ -1107,11 +1107,21 @@ function fhBreakdown_(hs, mcap) {
     if (h.asset === 'Equity') { b.eqIn += net; b.arb += h.hedged || 0; } else b[FH_ASSET_KEY[h.asset] || 'other'] += h.w;
     b.total += h.w;
     if ((h.asset === 'Equity' && net > 0.0001) || h.asset === 'Foreign Equity') b.stocks++;
-    if (h.asset === 'Equity' || h.asset === 'REIT/InvIT') {
-      var cap = mcap[h.isin] || '', v = h.asset === 'Equity' ? net : h.w;
+    // The market cap buckets are the split of the scheme's stocks, so they add up to its equity and nothing else.
+    if (h.asset === 'Equity') {
+      var cap = mcap[h.isin] || '';
       if (cap) h.cap = cap;
-      if (cap === 'Large') b.large += v; else if (cap === 'Mid') b.mid += v; else if (cap === 'Small') b.small += v;
-      else if (h.asset === 'Equity') b.capNA += v;
+      if (cap === 'Large') b.large += net; else if (cap === 'Mid') b.mid += net; else if (cap === 'Small') b.small += net;
+      else b.capNA += net;
+    } else if (h.asset === 'REIT/InvIT') {
+      // A REIT is on AMFI's list like any listed company, and the holdings file says so, but it is counted as
+      // Real Estate above: putting it in a bucket as well would count it twice and overstate the buckets.
+      var rcap = mcap[h.isin] || '';
+      if (rcap) h.cap = rcap;
+    } else if (h.asset === 'Foreign Equity') {
+      // AMFI's list is Indian companies only, so a foreign stock is equity it has not placed. Without this a fund
+      // holding nothing but US stocks would have no market cap split at all.
+      b.capNA += h.w;
     }
     if (h.isin && !/^IN/.test(h.isin)) b.abroad += h.w;
   });

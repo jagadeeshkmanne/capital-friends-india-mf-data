@@ -26,7 +26,7 @@ npm run month
 - **Fetch** uses the rule for each fund house in [`fund-houses.json`](fund-houses.json): where its files are and how they are named. A site that refuses a plain request is opened in Chrome instead, with the same rule.
 - **Read** is [`src/core.js`](src/core.js). Every fund house lays out its workbook differently, and each difference is handled there with a comment beside it and a check in the tests.
 - **Publish** is made only from what is saved in `docs/v1/<month>/`, so it can be run again at any time, with nothing downloaded.
-- **Before publishing**, every saved month is matched to AMFI's funds again (`src/relink.js`). AMFI renames schemes and adds plans to old ones, so this keeps the older months current without fetching anything. It only ever adds: a scheme that matches nothing keeps the codes it has.
+- **Before publishing**, two things are checked over the months already saved, both without fetching anything. Every month is matched to AMFI's funds again (`src/relink.js`), because AMFI renames schemes and adds plans to old ones; it only ever adds, so a scheme that matches nothing keeps the codes it has. And every scheme's market cap buckets are checked against its own equity and corrected from the holdings saved beside them when they do not match (`src/recap.js`); a scheme that already adds up is left alone.
 
 Two safeguards mean a run can never quietly spoil what is already there: data that has not changed is not rewritten at all, and a read that covers clearly fewer funds than what is saved is refused (`--force` takes it anyway).
 
@@ -49,6 +49,7 @@ npm run month -- 2026-10              # a month of your choice
 npm run month -- --house=hdfc,axis    # only these fund houses
 npm run month -- --only=build         # read and publish what is in raw/, fetch nothing
 npm run month -- --only=relink        # match the saved months to AMFI's funds again, download nothing
+npm run month -- --only=recap         # correct the saved months' market cap buckets, download nothing
 npm run month -- --refetch            # download again what is already there or already saved
 npm run month -- --no-browser         # skip the sites that need Chrome
 npm run month -- --headless           # let Chrome work out of sight
@@ -119,6 +120,7 @@ If it still fails, the run leaves a picture of what the browser saw in `raw/<mon
 | `src/read.js` | Stage 2: the files in a folder into a fund house's schemes |
 | `src/archive.js` | How a month is saved and read back, and the rule for replacing a fund house's data |
 | `src/publish.js` | Stage 3: every file people read, their marks, and the look-through split of a fund of funds |
+| `src/relink.js`, `src/recap.js` | The saved months matched to AMFI's funds again, and their market cap buckets corrected |
 | `src/amfi.js` | AMFI's fund list and market cap list |
 | `src/houses.js`, `src/paths.js` | The rules file, and where everything lives |
 
