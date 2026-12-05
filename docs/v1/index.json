@@ -5,20 +5,20 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "af3f467362",
- "updated": "2026-12-04",
+ "version": "6a889096ad",
+ "updated": "2026-12-05",
  "counts": {
   "fundHouses": 52,
-  "schemes": 2166,
-  "funds": 9313,
-  "stocks": 2203,
-  "liveFundsCovered": 98.3
+  "schemes": 2070,
+  "funds": 8948,
+  "stocks": 2183,
+  "liveFundsCovered": 94.3
  },
  "months": [
   {
    "month": "2026-11",
-   "fundHouses": 2,
-   "schemes": 13,
+   "fundHouses": 5,
+   "schemes": 50,
    "schemesPath": "2026-11/schemes.json",
    "holdingsPath": "2026-11/holdings.csv.gz"
   },
@@ -33,19 +33,19 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "6c3f3a2a8d"
+   "v": "ec5ecb65c7"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
-   "v": "0cb5dbb5bf"
+   "v": "e60517ec5c"
   },
   "stocks": {
    "path": "latest/stocks.json",
-   "v": "5e7c23c005"
+   "v": "167df204ff"
   },
   "fundIsins": {
    "path": "latest/fund-isins.json",
-   "v": "9a44af822f"
+   "v": "2e9cb79d5d"
   }
  },
  "coverage": "coverage.json",
@@ -76,8 +76,8 @@
    "month": "2026-10",
    "schemes": 106,
    "funds": 397,
-   "v": "31d7f65c92",
-   "updated": "2026-12-04",
+   "v": "120a27ed35",
+   "updated": "2026-12-05",
    "path": "latest/aditya-birla-sun-life/index.json"
   },
   {
@@ -113,11 +113,11 @@
   {
    "id": "bandhan",
    "name": "Bandhan Mutual Fund",
-   "month": "2026-10",
-   "schemes": 77,
-   "funds": 420,
-   "v": "27ca7b6765",
-   "updated": "2026-12-04",
+   "month": "2026-11",
+   "schemes": 25,
+   "funds": 226,
+   "v": "a6e3ad8589",
+   "updated": "2026-12-05",
    "path": "latest/bandhan/index.json"
   },
   {
@@ -216,8 +216,8 @@
    "month": "2026-10",
    "schemes": 62,
    "funds": 217,
-   "v": "afe2e31a06",
-   "updated": "2026-12-04",
+   "v": "0787d9e023",
+   "updated": "2026-12-05",
    "path": "latest/groww/index.json"
   },
   {
@@ -256,8 +256,8 @@
    "month": "2026-10",
    "schemes": 150,
    "funds": 714,
-   "v": "3c01e4bf87",
-   "updated": "2026-12-04",
+   "v": "66c6bc3e44",
+   "updated": "2026-12-05",
    "path": "latest/icici-prudential/index.json"
   },
   {
@@ -313,11 +313,11 @@
   {
    "id": "lic",
    "name": "LIC Mutual Fund",
-   "month": "2026-10",
-   "schemes": 43,
-   "funds": 220,
-   "v": "5ac716cd34",
-   "updated": "2026-12-04",
+   "month": "2026-11",
+   "schemes": 11,
+   "funds": 75,
+   "v": "4a6a96d426",
+   "updated": "2026-12-05",
    "path": "latest/lic/index.json"
   },
   {
@@ -443,11 +443,11 @@
   {
    "id": "samco",
    "name": "Samco Mutual Fund",
-   "month": "2026-10",
-   "schemes": 13,
-   "funds": 29,
-   "v": "386b3eeffa",
-   "updated": "2026-12-04",
+   "month": "2026-11",
+   "schemes": 1,
+   "funds": 3,
+   "v": "f738d9be29",
+   "updated": "2026-12-05",
    "path": "latest/samco/index.json"
   },
   {
@@ -476,8 +476,8 @@
    "month": "2026-10",
    "schemes": 40,
    "funds": 269,
-   "v": "d0af402e28",
-   "updated": "2026-12-04",
+   "v": "1061ca522f",
+   "updated": "2026-12-05",
    "path": "latest/sundaram/index.json"
   },
   {
@@ -556,8 +556,8 @@
    "month": "2026-10",
    "schemes": 23,
    "funds": 82,
-   "v": "b1bcd471cd",
-   "updated": "2026-12-04",
+   "v": "e901932e19",
+   "updated": "2026-12-05",
    "path": "latest/whiteoak-capital/index.json"
   },
   {
