@@ -5,8 +5,8 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "6a889096ad",
- "updated": "2026-12-05",
+ "version": "830aab2f3f",
+ "updated": "2026-12-07",
  "counts": {
   "fundHouses": 52,
   "schemes": 2070,
@@ -17,8 +17,8 @@
  "months": [
   {
    "month": "2026-11",
-   "fundHouses": 5,
-   "schemes": 50,
+   "fundHouses": 6,
+   "schemes": 51,
    "schemesPath": "2026-11/schemes.json",
    "holdingsPath": "2026-11/holdings.csv.gz"
   },
@@ -33,7 +33,7 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "ec5ecb65c7"
+   "v": "cea2a2e2e5"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
@@ -136,8 +136,8 @@
    "month": "2026-10",
    "schemes": 47,
    "funds": 251,
-   "v": "9108eb1ffd",
-   "updated": "2026-12-04",
+   "v": "58f3f13051",
+   "updated": "2026-12-07",
    "path": "latest/baroda-bnp-paribas/index.json"
   },
   {
@@ -343,11 +343,11 @@
   {
    "id": "monarch",
    "name": "Monarch Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 1,
    "funds": 4,
-   "v": "aac5b1b79d",
-   "updated": "2026-12-04",
+   "v": "64cba1d77f",
+   "updated": "2026-12-07",
    "path": "latest/monarch/index.json"
   },
   {

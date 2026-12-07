@@ -131,12 +131,12 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 100532,Franklin India Corporate Bond Fund;;,Franklin Templeton Mutual Fund,Income/Debt Oriented Schemes - Corporate Bond Fund,INF090I01DC5,,2015-06-08
 100535,Franklin India Retirement Fund;Regular Plan;IDCW,Franklin Templeton Mutual Fund,Solution Oriented Scheme - Retirement Fund,INF090I01528,INF090I01536,2026-12-04
 100536,Franklin India Retirement Fund;Regular Plan;Growth,Franklin Templeton Mutual Fund,Solution Oriented Scheme - Retirement Fund,INF090I01510,,2026-12-04
-100537,Franklin India Liquid Fund;Regular Plan;Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BL0,INF090I01BI6,2026-12-04
-100538,Franklin India Liquid Fund;Regular Plan;Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BB1,,2026-12-04
-100541,Franklin India Liquid Fund;Regular Plan;Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,,INF090I01BA3,2026-12-04
-100546,Franklin India Liquid Fund;Regular Plan;Super Institutional Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BG0,,2026-12-04
-100547,Franklin India Liquid Fund;Regular Plan;Super Institutional Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,,INF090I01BF2,2026-12-04
-100548,Franklin India Liquid Fund;Regular Plan;Super Institutional Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BM8,INF090I01BH8,2026-12-04
+100537,Franklin India Liquid Fund;Regular Plan;Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BL0,INF090I01BI6,2026-12-06
+100538,Franklin India Liquid Fund;Regular Plan;Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BB1,,2026-12-06
+100541,Franklin India Liquid Fund;Regular Plan;Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,,INF090I01BA3,2026-12-06
+100546,Franklin India Liquid Fund;Regular Plan;Super Institutional Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BG0,,2026-12-06
+100547,Franklin India Liquid Fund;Regular Plan;Super Institutional Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,,INF090I01BF2,2026-12-06
+100548,Franklin India Liquid Fund;Regular Plan;Super Institutional Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BM8,INF090I01BH8,2026-12-06
 100549,Franklin India Aggressive Hybrid Fund;Regular Plan;IDCW,Franklin Templeton Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF090I01825,INF090I01833,2026-12-04
 100550,Franklin India Aggressive Hybrid Fund;Regular Plan;Growth,Franklin Templeton Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF090I01817,,2026-12-04
 100593,Canara Robeco ELSS - Tax Saver Fund;Regular Plan;IDCW (Payout),Canara Robeco Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF760K01084,INF760K01092,2026-12-04
@@ -201,29 +201,29 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 100823,UTI Nifty 50 Index Fund;Regular Plan;IDCW,UTI Mutual Fund,Other Scheme - Index Funds,INF789F01JL6,INF789F01JM4,2026-12-04
 100833,Kotak Liquid Fund;Regular Plan;Daily Reinvestment of Income Distribution cum capital withdrawal option,Kotak Mahindra Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF174K01NL3,2026-12-06
 100835,Kotak Liquid Fund;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF174K01NI9,,2026-12-06
-100837,Nippon India Liquid Fund;Regular Plan;Retail Plan - Growth Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UL3,,2026-12-04
-100838,Nippon India Liquid Fund;Regular Plan;RETAIL Plan - WEEKLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,INF204K01UK5,2026-12-04
-100842,Nippon India Liquid Fund;Regular Plan;RETAIL Plan - DAILY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,INF204K01UJ7,2026-12-04
-100843,Nippon India Liquid Fund;Regular Plan;RETAIL plan - MONTHLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UT6,INF204K01UU4,2026-12-04
-100844,Nippon India Liquid Fund;Regular Plan;RETAIL Plan - QUARTERLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UV2,INF204K01UW0,2026-12-04
+100837,Nippon India Liquid Fund;Regular Plan;Retail Plan - Growth Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UL3,,2026-12-06
+100838,Nippon India Liquid Fund;Regular Plan;RETAIL Plan - WEEKLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,INF204K01UK5,2026-12-06
+100842,Nippon India Liquid Fund;Regular Plan;RETAIL Plan - DAILY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,INF204K01UJ7,2026-12-06
+100843,Nippon India Liquid Fund;Regular Plan;RETAIL plan - MONTHLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UT6,INF204K01UU4,2026-12-06
+100844,Nippon India Liquid Fund;Regular Plan;RETAIL Plan - QUARTERLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UV2,INF204K01UW0,2026-12-06
 100845,Nippon India Liquid Fund;Regular Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,,2018-05-20
 100848,Nippon India Liquid Fund;Regular Plan;Weekly Dividend Reinvestment Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,,2018-05-20
 100849,Nippon India Liquid Fund;Regular Plan;Daily Dividend Reinvestment Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,,2018-05-20
-100851,Nippon India Liquid Fund;Regular Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UN9,,2026-12-04
-100852,Nippon India Liquid Fund;Regular Plan;DAILY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,INF204K01UM1,2026-12-04
-100853,Nippon India Liquid Fund;Regular Plan;WEEKLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204KC1FM8,INF204K01US8,2026-12-04
-100855,Nippon India Liquid Fund;Regular Plan;MONTHLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UO7,INF204K01UP4,2026-12-04
+100851,Nippon India Liquid Fund;Regular Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UN9,,2026-12-06
+100852,Nippon India Liquid Fund;Regular Plan;DAILY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,INF204K01UM1,2026-12-06
+100853,Nippon India Liquid Fund;Regular Plan;WEEKLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204KC1FM8,INF204K01US8,2026-12-06
+100855,Nippon India Liquid Fund;Regular Plan;MONTHLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UO7,INF204K01UP4,2026-12-06
 100856,Nippon India Corporate Bond Fund;Regular Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Corporate Bond Fund,INF204K01EF9,,2026-12-04
 100857,Nippon India Corporate Bond Fund;Regular Plan;MONTHLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Corporate Bond Fund,INF204K01EJ1,INF204K01EK9,2026-12-04
 100858,Nippon India Corporate Bond Fund;Regular Plan;QUARTERLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Corporate Bond Fund,INF204K01EL7,INF204K01EM5,2026-12-04
 100859,Nippon India Corporate Bond Fund;Regular Plan;Bonus Option,Nippon India Mutual Fund,Debt Scheme - Corporate Bond Fund,INF204KA12N8,,2026-12-04
 100864,LIC MF ELSS Tax Saver Fund;Regular Plan;IDCW,LIC Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF767K01931,INF767K01949,2026-12-04
 100865,LIC MF ELSS Tax Saver Fund;Regular Plan;Growth,LIC Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF767K01956,,2026-12-04
-100868,HDFC Liquid Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1HK0,,2026-12-05
+100868,HDFC Liquid Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1HK0,,2026-12-06
 100872,HDFC Liquid Fund;;,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179K01KQ7,,2012-12-17
-100874,HDFC Liquid Fund;Regular Plan;IDCW Plan Weekly,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1ID3,,2026-12-04
-100875,HDFC Liquid Fund;Regular Plan;IDCW Daily,HDFC Mutual Fund,Debt Scheme - Liquid Fund,,INF179KB1IC5,2026-12-04
-100876,HDFC Liquid Fund;Regular Plan;IDCW Monthly,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1HM6,INF179KB1HL8,2026-12-04
+100874,HDFC Liquid Fund;Regular Plan;IDCW Plan Weekly,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1ID3,,2026-12-06
+100875,HDFC Liquid Fund;Regular Plan;IDCW Daily,HDFC Mutual Fund,Debt Scheme - Liquid Fund,,INF179KB1IC5,2026-12-06
+100876,HDFC Liquid Fund;Regular Plan;IDCW Monthly,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1HM6,INF179KB1HL8,2026-12-06
 100878,HDFC Liquid Fund;;,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179K01KP9,,2015-04-14
 100881,HDFC Liquid Fund;;,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179K01KS3,,2012-05-14
 100899,HDFC Children's Fund;;,HDFC Mutual Fund,Solution Oriented Scheme - Children’s Fund,,,2017-10-18
@@ -278,7 +278,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 101199,LIC MF BSE Sensex Index Fund;Regular Plan;Growth,LIC Mutual Fund,Other Scheme - Index Funds,INF767K01139,,2026-12-04
 101200,LIC MF Nifty 50 Index Fund;Regular Plan;IDCW,LIC Mutual Fund,Other Scheme - Index Funds,INF767K01154,INF767K01147,2026-12-04
 101201,LIC MF Nifty 50 Index Fund;Regular Plan;Growth,LIC Mutual Fund,Other Scheme - Index Funds,INF767K01162,,2026-12-04
-101206,SBI OVERNIGHT FUND;Regular Plan;Growth,SBI Mutual Fund,Debt Scheme - Overnight Fund,INF200K01LQ9,,2026-12-05
+101206,SBI OVERNIGHT FUND;Regular Plan;Growth,SBI Mutual Fund,Debt Scheme - Overnight Fund,INF200K01LQ9,,2026-12-06
 101209,Taurus Large Cap Fund;Regular Plan;Growth,Taurus Mutual Fund,Equity Scheme - Large Cap Fund,INF044D01773,,2026-12-04
 101221,ICICI Prudential Money Market Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Money Market Fund,INF109K01TW3,,2020-04-24
 101222,Tata Aggressive Hybrid Fund;Regular Plan;Periodic Payout of IDCW Option,Tata Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF277K01DB6,INF277K01295,2026-12-04
@@ -446,8 +446,8 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 101993,HDFC Money Market Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Money Market Fund,INF179KB1HR5,,2026-12-04
 101994,HDFC Money Market Fund;Regular Plan;Daily IDCW Option,HDFC Mutual Fund,Debt Scheme - Money Market Fund,,INF179KB1IG6,2026-12-04
 101995,HDFC Money Market Fund;Regular Plan;Weekly IDCW Option,HDFC Mutual Fund,Debt Scheme - Money Market Fund,INF179KB1IH4,INF179KB1II2,2026-12-04
-101996,HDFC Overnight Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Overnight Fund,INF179KB1HS3,,2026-12-05
-101997,HDFC Overnight Fund;Regular Plan;IDCW Option (Daily),HDFC Mutual Fund,Debt Scheme - Overnight Fund,,INF179KB1IF8,2026-12-04
+101996,HDFC Overnight Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Overnight Fund,INF179KB1HS3,,2026-12-06
+101997,HDFC Overnight Fund;Regular Plan;IDCW Option (Daily),HDFC Mutual Fund,Debt Scheme - Overnight Fund,,INF179KB1IF8,2026-12-06
 102000,HDFC Large Cap Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Equity Scheme - Large Cap Fund,INF179K01BE2,,2026-12-04
 102001,HDFC Large Cap Fund;Regular Plan;IDCW Option,HDFC Mutual Fund,Equity Scheme - Large Cap Fund,INF179K01BC6,INF179K01BD4,2026-12-04
 102007,UTI - Liquid Fund;Regular Plan;Discontinued Periodic Dividend,UTI Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF789F1AE86,INF789F1AE94,2026-12-06
@@ -514,8 +514,8 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 102434,DSP India T.I.G.E.R. Fund;Regular Plan;Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,INF740K01151,,2026-12-04
 102435,DSP India T.I.G.E.R. Fund;Regular Plan;IDCW,DSP Mutual Fund,Equity Schemes - Thematic Fund,INF740K01136,INF740K01144,2026-12-04
 102441,Franklin India Liquid Fund- Institution;Regular Plan;Institutional Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BD7,,2020-07-08
-102442,Franklin India Liquid Fund- Institution;Regular Plan;Institutional Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BJ4,INF090I01BE5,2026-12-04
-102443,Franklin India Liquid Fund- Institution;Regular Plan;Institutional Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,,INF090I01BC9,2026-12-04
+102442,Franklin India Liquid Fund- Institution;Regular Plan;Institutional Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01BJ4,INF090I01BE5,2026-12-06
+102443,Franklin India Liquid Fund- Institution;Regular Plan;Institutional Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,,INF090I01BC9,2026-12-06
 102448,DSP Conservative Hybrid Fund;Regular Plan;Growth,DSP Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,INF740K01441,,2026-12-04
 102450,DSP Conservative Hybrid Fund;Regular Plan;Monthly IDCW,DSP Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,INF740K01458,INF740K01466,2026-12-04
 102451,DSP Conservative Hybrid Fund;Regular Plan;Quarterly IDCW,DSP Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,INF740K01474,INF740K01482,2026-12-04
@@ -611,7 +611,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 103114,SBI MNC FUND;Regular Plan;IDCW,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF200K01255,INF200K01263,2026-12-04
 103130,HDFC Multi Asset Allocation Fund;Regular Plan;IDCW Option,HDFC Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF179K01AN5,INF179K01AO3,2026-12-04
 103131,HDFC Multi Asset Allocation Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF179K01AP0,,2026-12-04
-103140,SBI OVERNIGHT FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Overnight Fund,INF200K01LO4,INF200K01LP1,2026-12-05
+103140,SBI OVERNIGHT FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Overnight Fund,INF200K01LO4,INF200K01LP1,2026-12-06
 103145,SBI COMMA FUND;Regular Plan;Growth,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF200K01339,,2026-12-04
 103146,SBI COMMA FUND;Regular Plan;IDCW,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF200K01313,INF200K01321,2026-12-04
 103149,ICICI Prudential Infrastructure Fund;Regular Plan;Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01AV5,,2026-12-04
@@ -637,10 +637,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 103197,Nippon India ELSS Tax Saver Fund;Regular Plan;IDCW Option,Nippon India Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF204K01GL2,INF204K01GM0,2026-12-04
 103215,SBI FLEXICAP FUND;Regular Plan;Growth,SBI Mutual Fund,Equity Scheme - Flexi Cap Fund,INF200K01222,,2026-12-04
 103216,SBI FLEXICAP FUND;Regular Plan;IDCW,SBI Mutual Fund,Equity Scheme - Flexi Cap Fund,INF200K01230,INF200K01248,2026-12-04
-103225,Quant Liquid Fund;Regular Plan;Growth Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01317,,2026-12-04
-103226,Quant Liquid Fund;Regular Plan;Daily IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,,INF966L01275,2026-12-04
-103227,Quant Liquid Fund;Regular Plan;Weekly IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01499,INF966L01283,2026-12-04
-103228,Quant Liquid Fund;Regular Plan;Monthly IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01291,INF966L01309,2026-12-04
+103225,Quant Liquid Fund;Regular Plan;Growth Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01317,,2026-12-06
+103226,Quant Liquid Fund;Regular Plan;Daily IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,,INF966L01275,2026-12-06
+103227,Quant Liquid Fund;Regular Plan;Weekly IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01499,INF966L01283,2026-12-06
+103228,Quant Liquid Fund;Regular Plan;Monthly IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01291,INF966L01309,2026-12-06
 103233,Kotak Large & Mid Cap Fund;Regular Plan;IDCW,Kotak Mahindra Mutual Fund,Equity Schemes - Large & Mid Cap Fund,INF174K01203,INF174K01195,2026-12-04
 103234,Kotak Large & Mid Cap Fund;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Equity Schemes - Large & Mid Cap Fund,INF174K01187,,2026-12-04
 103308,Aditya Birla Sun Life Focused Fund;Regular Plan;IDCW,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Focused Fund,INF209K01454,INF209K01CS5,2026-12-04
@@ -649,10 +649,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 103313,ICICI Prudential Exports & Services Fund;Regular Plan;IDCW,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01FL5,INF109K01BA7,2026-12-04
 103338,Kotak ELSS Tax Saver Fund;Regular Plan;Payout of Income Distribution cum capital withdrawal option,Kotak Mahindra Mutual Fund,Equity Scheme - ELSS,INF174K01385,,2026-12-04
 103339,Kotak ELSS Tax Saver Fund;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Equity Scheme - ELSS,INF174K01369,,2026-12-04
-103340,ICICI Prudential Liquid Fund -;Regular Plan;Growth,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VQ1,,2026-12-04
+103340,ICICI Prudential Liquid Fund -;Regular Plan;Growth,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VQ1,,2026-12-06
 103341,ICICI Prudential Liquid Fund -;;,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VR9,,2022-09-16
-103342,ICICI Prudential Liquid Fund -;Regular Plan;Weekly IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VS7,,2026-12-04
-103343,ICICI Prudential Liquid Fund -;Regular Plan;Daily IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VP3,,2026-12-04
+103342,ICICI Prudential Liquid Fund -;Regular Plan;Weekly IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VS7,,2026-12-06
+103343,ICICI Prudential Liquid Fund -;Regular Plan;Daily IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VP3,,2026-12-06
 103344,ICICI Prudential Liquid Fund -;;,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VH0,,2020-04-24
 103347,DSP Liquid Fund;Regular Plan;Growth,DSP Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF740K01FK9,,2026-12-06
 103348,DSP Liquid Fund;Regular Plan;Weekly IDCW,DSP Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF740K01FM5,INF740K01FL7,2026-12-06
@@ -703,12 +703,12 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 104458,SBI Arbitrage Fund;Regular Plan;IDCW,SBI Mutual Fund,Hybrid Schemes - Arbitrage Fund,INF200K01131,INF200K01149,2026-12-04
 104481,DSP Midcap Fund;Regular Plan;Growth,DSP Mutual Fund,Equity Scheme - Mid Cap Fund,INF740K01128,,2026-12-04
 104482,DSP Midcap Fund;Regular Plan;IDCW,DSP Mutual Fund,Equity Scheme - Mid Cap Fund,INF740K01102,INF740K01110,2026-12-04
-104484,Invesco India Liquid Fund;Regular Plan;Daily IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF205K01HN3,2026-12-05
-104485,Invesco India Liquid Fund;Regular Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205KA1BD7,INF205K01HO1,2026-12-05
-104486,Invesco India Liquid Fund;Regular Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01HM5,,2026-12-05
-104488,Invesco India Liquid Fund;Regular Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01HG7,,2026-12-05
-104489,Invesco India Liquid Fund;Regular Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF205K01HH5,2026-12-05
-104492,Invesco India Liquid Fund;Regular Plan;Monthly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01HQ6,INF205K01HP8,2026-12-05
+104484,Invesco India Liquid Fund;Regular Plan;Daily IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF205K01HN3,2026-12-06
+104485,Invesco India Liquid Fund;Regular Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205KA1BD7,INF205K01HO1,2026-12-06
+104486,Invesco India Liquid Fund;Regular Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01HM5,,2026-12-06
+104488,Invesco India Liquid Fund;Regular Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01HG7,,2026-12-06
+104489,Invesco India Liquid Fund;Regular Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF205K01HH5,2026-12-06
+104492,Invesco India Liquid Fund;Regular Plan;Monthly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01HQ6,INF205K01HP8,2026-12-06
 104513,Quant Large & Mid Cap Fund;Regular Plan;Growth Option,quant Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF966L01341,,2026-12-04
 104514,Quant Large & Mid Cap Fund;Regular Plan;IDCW Option,quant Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF966L01325,INF966L01333,2026-12-04
 104523,SBI ESG Exclusionary Strategy Fund;Regular Plan;Growth,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF200K01214,,2026-12-04
@@ -745,12 +745,12 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 105190,Invesco India Short Term Fund;Regular Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,,INF205K01UV9,2026-12-04
 105191,Invesco India Short Term Fund;Regular Plan;Monthly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF205K01UO4,INF205K01UP1,2026-12-04
 105192,Invesco India Short Term Fund;Regular Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,,INF205K01UU1,2026-12-04
-105274,SBI LIQUID FUND;Regular Plan;Growth,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01LU1,,2026-12-05
-105275,SBI LIQUID FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,,INF200K01LR7,2026-12-05
-105280,SBI LIQUID FUND;Regular Plan;Growth,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01MA1,,2026-12-05
-105281,SBI LIQUID FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,,INF200K01LX5,2026-12-05
-105282,SBI LIQUID FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01MB9,INF200K01MC7,2026-12-05
-105283,SBI LIQUID FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01LY3,INF200K01LZ0,2026-12-05
+105274,SBI LIQUID FUND;Regular Plan;Growth,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01LU1,,2026-12-06
+105275,SBI LIQUID FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,,INF200K01LR7,2026-12-06
+105280,SBI LIQUID FUND;Regular Plan;Growth,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01MA1,,2026-12-06
+105281,SBI LIQUID FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,,INF200K01LX5,2026-12-06
+105282,SBI LIQUID FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01MB9,INF200K01MC7,2026-12-06
+105283,SBI LIQUID FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01LY3,INF200K01LZ0,2026-12-06
 105417,Taurus Infrastructure Fund;Regular Plan;Growth,Taurus Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF044D01906,,2026-12-04
 105418,Taurus Infrastructure Fund;Regular Plan;Income Distribution cum Capital Withdrawal,Taurus Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF044D01872,INF044D01880,2026-12-04
 105459,Invesco India Contra Fund;Regular Plan;IDCW,Invesco Mutual Fund,Equity Schemes - Contra Fund,INF205K01205,INF205K01197,2026-12-04
@@ -869,8 +869,8 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 106365,UTI - FIIF Quarterly Interval Plan III;;,UTI Mutual Fund,Income,INF789F01GI8,INF789F01GJ6,2022-05-11
 106366,UTI - FIIF Quarterly Interval Plan III;;,UTI Mutual Fund,Income,INF789F01GK4,,2022-05-11
 106367,UTI - FIIF Quarterly Interval Plan III;;,UTI Mutual Fund,Income,INF789F01GL2,INF789F01GM0,2020-12-10
-106369,Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Other Scheme - FoF Overseas,INF903J01EY9,INF903J01EZ6,2026-12-03
-106370,Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;GROWTH,Sundaram Mutual Fund,Other Scheme - FoF Overseas,INF903J01EX1,,2026-12-03
+106369,Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Other Scheme - FoF Overseas,INF903J01EY9,INF903J01EZ6,2026-12-04
+106370,Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;GROWTH,Sundaram Mutual Fund,Other Scheme - FoF Overseas,INF903J01EX1,,2026-12-04
 106383,UTI Short Term Fund;Regular Plan;Discontinued Dividend Sub Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF789F01AH3,INF789F01AI1,2026-12-04
 106384,UTI Short Term Fund;Regular Plan;Discontinued Growth Sub Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF789F01AJ9,,2026-12-04
 106425,UTI - India Consumer Fund;Regular Plan;Growth,UTI Mutual Fund,Equity Schemes - Thematic Fund,INF789F01CE6,,2026-12-04
@@ -1005,10 +1005,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 108646,Bandhan 10 year Constant Maturity Gilt Fund;Regular Plan;Quarterly IDCW,Bandhan Mutual Fund,Income/Debt Oriented Schemes - 10-year Constant Maturity Gilt Fund,INF194K01FF9,INF194K01FE2,2026-12-04
 108650,Bandhan Money Market Fund;Regular Plan;Daily IDCW,Bandhan Mutual Fund,Debt Scheme - Money Market Fund,INF194K01LL5,INF194K01LK7,2026-12-04
 108675,BANDHAN Dynamic Term Fund;Regular Plan;Annual IDCW,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,INF194K01QL4,INF194K01QK6,2026-12-04
-108690,BANDHAN LIQUID Fund;Regular Plan;Growth,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01VX9,,2026-12-05
-108691,BANDHAN LIQUID Fund;Regular Plan;Weekly IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01WI8,INF194K01WH0,2026-12-05
-108692,BANDHAN LIQUID Fund;Regular Plan;Daily IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01VZ4,INF194K01VY7,2026-12-05
-108693,BANDHAN LIQUID Fund;Regular Plan;Monthly IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01WF4,INF194K01WE7,2026-12-05
+108690,BANDHAN LIQUID Fund;Regular Plan;Growth,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01VX9,,2026-12-06
+108691,BANDHAN LIQUID Fund;Regular Plan;Weekly IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01WI8,INF194K01WH0,2026-12-06
+108692,BANDHAN LIQUID Fund;Regular Plan;Daily IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01VZ4,INF194K01VY7,2026-12-06
+108693,BANDHAN LIQUID Fund;Regular Plan;Monthly IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01WF4,INF194K01WE7,2026-12-06
 108694,BANDHAN LIQUID Fund;;,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01VP5,INF194K01VO8,2008-10-02
 108701,Bandhan Money Market Fund;Regular Plan;Weekly IDCW,Bandhan Mutual Fund,Debt Scheme - Money Market Fund,INF194K01LR2,INF194K01LQ4,2026-12-04
 108713,Bandhan Short Term Fund;Regular Plan;Fortnightly IDCW,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF194K01HK5,INF194K01HJ7,2026-12-04
@@ -1157,10 +1157,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 111639,Edelweiss ELSS Tax Saver Fund;Regular Plan;IDCW,Edelweiss Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF754K01525,INF754K01541,2026-12-04
 111640,Taurus Flexi Cap Fund;Regular Plan;Income Distribution cum Capital Withdrawal,Taurus Mutual Fund,Equity Scheme - Flexi Cap Fund,INF044D01955,INF044D01963,2026-12-04
 111642,Taurus Mid Cap Fund;Regular Plan;Income Distribution cum Capital Withdrawal,Taurus Mutual Fund,Equity Scheme - Mid Cap Fund,INF044D01781,INF044D01799,2026-12-04
-111644,Mirae Asset Liquid Fund;Regular Plan;Weekly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01PC4,INF769K01812,2026-12-05
-111645,Mirae Asset Liquid Fund;Regular Plan;Monthly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01838,INF769K01820,2026-12-05
-111646,Mirae Asset Liquid Fund;Regular Plan;Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01788,,2026-12-05
-111647,Mirae Asset Liquid Fund;Regular Plan;Daily IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF769K01804,2026-12-05
+111644,Mirae Asset Liquid Fund;Regular Plan;Weekly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01PC4,INF769K01812,2026-12-06
+111645,Mirae Asset Liquid Fund;Regular Plan;Monthly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01838,INF769K01820,2026-12-06
+111646,Mirae Asset Liquid Fund;Regular Plan;Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01788,,2026-12-06
+111647,Mirae Asset Liquid Fund;Regular Plan;Daily IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF769K01804,2026-12-06
 111675,LIC MF Ultra Short to Short Term fund;Regular Plan;Weekly IDCW,LIC Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF767K01AP2,INF767K01AQ0,2026-12-04
 111676,LIC MF Ultra Short to Short Term fund;Regular Plan;Daily IDCW,LIC Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF767K01AK3,INF767K01AL1,2026-12-04
 111704,BARODA BNP PARIBAS LIQUID FUND;Regular Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF955L01484,,2026-12-06
@@ -1269,10 +1269,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 112153,Canara Robeco Consumption Fund;Regular Plan;IDCW (Payout/Reinvestment),Canara Robeco Mutual Fund,Equity Schemes - Thematic Fund,INF760K01225,INF760K01233,2026-12-04
 112171,Invesco India PSU Equity Fund;Regular Plan;Growth,Invesco Mutual Fund,Equity Schemes - Thematic Fund,INF205K01338,,2026-12-04
 112173,Invesco India PSU Equity Fund;Regular Plan;IDCW,Invesco Mutual Fund,Equity Schemes - Thematic Fund,INF205K01353,INF205K01346,2026-12-04
-112210,Axis Liquid Fund;Regular Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01412,,2026-12-04
-112211,Axis Liquid Fund;Regular Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF846K01420,2026-12-04
-112212,Axis Liquid Fund;Regular Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01438,INF846K01446,2026-12-04
-112213,Axis Liquid Fund;Regular Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01453,INF846K01461,2026-12-04
+112210,Axis Liquid Fund;Regular Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01412,,2026-12-06
+112211,Axis Liquid Fund;Regular Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF846K01420,2026-12-06
+112212,Axis Liquid Fund;Regular Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01438,INF846K01446,2026-12-06
+112213,Axis Liquid Fund;Regular Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01453,INF846K01461,2026-12-06
 112214,Axis Ultra Short to Short Term Fund;Regular Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF846K01537,,2026-12-04
 112215,Axis Ultra Short to Short Term Fund;Regular Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,,INF846K01545,2026-12-04
 112216,Axis Ultra Short to Short Term Fund;Regular Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF846K01552,INF846K01560,2026-12-04
@@ -1291,7 +1291,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 112330,Bandhan Multi-Asset Passive FOF;Regular Plan;IDCW,Bandhan Mutual Fund,Other Scheme - FoF Domestic,INF194K01AC7,INF194K01AD5,2026-12-04
 112331,Bandhan Aggressive Hybrid Passive FOF;Regular Plan;IDCW,Bandhan Mutual Fund,Other Scheme - FoF Domestic,INF194K01961,INF194K01979,2026-12-04
 112332,Bandhan Aggressive Hybrid Passive FOF;Regular Plan;Growth,Bandhan Mutual Fund,Other Scheme - FoF Domestic,INF194K01953,,2026-12-04
-112340,Nippon India Liquid Fund;Regular Plan;QUARTERLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UQ2,INF204K01UR0,2026-12-04
+112340,Nippon India Liquid Fund;Regular Plan;QUARTERLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01UQ2,INF204K01UR0,2026-12-06
 112341,Nippon India Money Market Fund;Regular Plan;QUARTERLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Money Market Fund,INF204K01VD8,INF204K01VE6,2026-12-04
 112342,ICICI Prudential Banking and PSU Debt Fund;Regular Plan;Growth,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF109K01RT3,,2026-12-04
 112343,ICICI Prudential Banking and PSU Debt Fund;Regular Plan;Daily IDCW,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF109K01WS5,INF109K01RV9,2022-09-16
@@ -1310,14 +1310,14 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 112369,Axis Short Term Fund;Regular Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF846K01677,INF846K01685,2026-12-04
 112378,Canara Robeco Conservative Hybrid Fund;Regular Plan;QUARTERLY IDCW (Payout/Reinvestment),Canara Robeco Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,INF760K01AP7,INF760K01AQ5,2026-12-04
 112635,UTI - Money Market Fund;Regular Plan;Weekly IDCW,UTI Mutual Fund,Debt Scheme - Money Market Fund,INF789F01PY6,INF789F01PZ3,2026-12-04
-112636,Navi Liquid Fund;Regular Plan;Growth Option,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GL9,,2026-12-05
-112645,Navi Liquid Fund;Regular Plan;Daily IDCW,Navi Mutual Fund,Debt Scheme - Liquid Fund,,INF959L01GM7,2026-12-05
-112646,Navi Liquid Fund;Regular Plan;Weekly IDCW,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GP0,INF959L01GQ8,2026-12-05
-112647,Navi Liquid Fund;Regular Plan;Monthly IDCW,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GN5,INF959L01GO3,2026-12-05
-112712,Axis Liquid Fund;;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF846K01362,2026-12-04
-112713,Axis Liquid Fund;;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01354,,2026-12-04
-112714,Axis Liquid Fund;;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01396,INF846K01404,2026-12-04
-112715,Axis Liquid Fund;;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01370,INF846K01388,2026-12-04
+112636,Navi Liquid Fund;Regular Plan;Growth Option,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GL9,,2026-12-06
+112645,Navi Liquid Fund;Regular Plan;Daily IDCW,Navi Mutual Fund,Debt Scheme - Liquid Fund,,INF959L01GM7,2026-12-06
+112646,Navi Liquid Fund;Regular Plan;Weekly IDCW,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GP0,INF959L01GQ8,2026-12-06
+112647,Navi Liquid Fund;Regular Plan;Monthly IDCW,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GN5,INF959L01GO3,2026-12-06
+112712,Axis Liquid Fund;;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF846K01362,2026-12-06
+112713,Axis Liquid Fund;;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01354,,2026-12-06
+112714,Axis Liquid Fund;;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01396,INF846K01404,2026-12-06
+112715,Axis Liquid Fund;;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01370,INF846K01388,2026-12-06
 112717,Axis Ultra Short to Short Term Fund;Regular Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF846K01479,,2026-12-04
 112718,Axis Ultra Short to Short Term Fund;Regular Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF846K01511,INF846K01529,2026-12-04
 112719,Axis Ultra Short to Short Term Fund;Regular Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF846K01495,INF846K01503,2026-12-04
@@ -1410,7 +1410,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 114241,ICICI Prudential Credit Risk Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Credit Risk Fund,INF109K01GX8,INF109K01GY6,2022-09-16
 114251,Nippon India Liquid Fund;Regular Plan;Monthly Dividend Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,,2018-05-20
 114252,Nippon India Liquid Fund;Regular Plan;Quarterly Dividend Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,,2018-05-20
-114297,SBI OVERNIGHT FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Overnight Fund,,INF200K01LN6,2026-12-05
+114297,SBI OVERNIGHT FUND;Regular Plan;IDCW,SBI Mutual Fund,Debt Scheme - Overnight Fund,,INF200K01LN6,2026-12-06
 114348,SBI Money Market Fund;Regular Plan;IDCW,SBI Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,,INF200KA1K20,2026-12-04
 114359,Invesco India Ultra Short Term Fund;Regular Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF205K01TM0,,2026-12-04
 114360,Invesco India Ultra Short Term Fund;Regular Plan;Quarterly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF205K01TP3,INF205K01TQ1,2026-12-04
@@ -1465,8 +1465,8 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 115458,Invesco India Ultra Short to Short Term Fund;Regular Plan;Discretionary IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF205K01IG5,INF205K01IF7,2026-12-04
 115464,Tata Ultra Short to Short Term Fund;Regular Plan;Periodic Payout of IDCW Option,Tata Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF277K01MC5,INF277K01ME1,2026-12-04
 115483,UTI Ultra Short to Short Term Fund;Regular Plan;Quarterly IDCW,UTI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF789F01OW3,INF789F01OX1,2026-12-04
-115489,BANDHAN LIQUID Fund;Regular Plan;Periodic IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01WC1,INF194K01WB3,2026-12-05
-115505,ICICI Prudential Liquid Fund -;Regular Plan;IDCW Others,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VU3,INF109K01VT5,2026-12-04
+115489,BANDHAN LIQUID Fund;Regular Plan;Periodic IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01WC1,INF194K01WB3,2026-12-06
+115505,ICICI Prudential Liquid Fund -;Regular Plan;IDCW Others,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01VU3,INF109K01VT5,2026-12-06
 115510,ICICI Prudential Floating Interest Rates Fund;Regular Plan;IDCW Others,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,INF109K01WQ9,INF109K01WP1,2026-12-04
 115511,ICICI Prudential Ultra Short to Short Term Fund;Regular Plan;IDCW Others,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF109K01WO4,INF109K01WN6,2026-12-04
 115512,Aditya Birla Sun Life Nifty 50 ETF;;,Aditya Birla Sun Life Mutual Fund,Exchange Traded Funds (ETFs) - Equity ETF,INF209KB19D1,,2026-12-04
@@ -1486,11 +1486,11 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 115942,Tata Retirement Savings Fund-Progressive Plan;Regular Plan;Growth Option,Tata Mutual Fund,Solution Oriented Scheme - Retirement Fund,INF277K01FG0,,2026-12-04
 115943,Tata Retirement Savings Fund-Moderate Plan;Regular Plan;Growth Option,Tata Mutual Fund,Solution Oriented Scheme - Retirement Fund,INF277K01FH8,,2026-12-04
 115944,Tata Retirement Savings Fund-Conservative Plan;Regular Plan;Growth Option,Tata Mutual Fund,Solution Oriented Scheme - Retirement Fund,INF277K01FI6,,2026-12-04
-115991,Groww Liquid Fund;Regular Plan;Growth,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01014,,2026-12-05
-115992,Groww Liquid Fund;Regular Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF666M01022,2026-12-05
-115993,Groww Liquid Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01089,INF666M01030,2026-12-05
-115994,Groww Liquid Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01063,INF666M01048,2026-12-05
-115995,Groww Liquid Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01071,INF666M01055,2026-12-05
+115991,Groww Liquid Fund;Regular Plan;Growth,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01014,,2026-12-06
+115992,Groww Liquid Fund;Regular Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF666M01022,2026-12-06
+115993,Groww Liquid Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01089,INF666M01030,2026-12-06
+115994,Groww Liquid Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01063,INF666M01048,2026-12-06
+115995,Groww Liquid Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01071,INF666M01055,2026-12-06
 116020,BANDHAN ULTRA SHORT TO SHORT TERM FUND;Regular Plan;Periodic IDCW,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF194K01I29,INF194K01I37,2026-12-04
 116051,Union ELSS Tax Saver Fund (Formerly Union Tax Saver (ELSS) Fund;Regular Plan;Growth Option,Union Mutual Fund,Equity Scheme - ELSS,INF582M01302,,2026-12-04
 116052,Union ELSS Tax Saver Fund (Formerly Union Tax Saver (ELSS) Fund;Regular Plan;IDCW Option,Union Mutual Fund,Equity Scheme - ELSS,INF582M01328,INF582M01310,2026-12-04
@@ -1660,11 +1660,11 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 118321,Canara Robeco Short Term Fund;Direct Plan;MONTHLY IDCW (Payout/Reinvestment),Canara Robeco Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF760K01DV9,INF760K01DW7,2026-12-04
 118322,Canara Robeco Short Term Fund;Direct Plan;QUARTERLY IDCW (Payout/Reinvestment),Canara Robeco Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF760K01DY3,INF760K01DZ0,2026-12-04
 118326,Sundaram Banking and PSU Debt Fund (Formerly Known as Sundaram Banking and PSU Fund);Regular Plan;Bonus,Sundaram Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF903J01LY4,,2025-06-27
-118363,BANDHAN LIQUID Fund;Direct Plan;Periodic IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01J02,INF194K01I94,2026-12-05
-118364,BANDHAN LIQUID Fund;Direct Plan;Growth,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01I60,,2026-12-05
-118365,BANDHAN LIQUID Fund;Direct Plan;Monthly IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01J36,INF194K01J28,2026-12-05
-118366,BANDHAN LIQUID Fund;Direct Plan;Daily IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,,INF194K01I78,2026-12-05
-118367,BANDHAN LIQUID Fund;Direct Plan;Weekly IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KB1JT8,INF194K01J51,2026-12-05
+118363,BANDHAN LIQUID Fund;Direct Plan;Periodic IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01J02,INF194K01I94,2026-12-06
+118364,BANDHAN LIQUID Fund;Direct Plan;Growth,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01I60,,2026-12-06
+118365,BANDHAN LIQUID Fund;Direct Plan;Monthly IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194K01J36,INF194K01J28,2026-12-06
+118366,BANDHAN LIQUID Fund;Direct Plan;Daily IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,,INF194K01I78,2026-12-06
+118367,BANDHAN LIQUID Fund;Direct Plan;Weekly IDCW,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KB1JT8,INF194K01J51,2026-12-06
 118368,BANDHAN ULTRA SHORT TO SHORT TERM FUND;Direct Plan;Daily IDCW,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,,INF194K01J85,2026-12-04
 118369,BANDHAN ULTRA SHORT TO SHORT TERM FUND;Direct Plan;Quarterly IDCW,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF194K01K58,INF194K01K66,2026-12-04
 118370,BANDHAN ULTRA SHORT TO SHORT TERM FUND;Direct Plan;Periodic IDCW,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF194K01K82,INF194K01K90,2026-12-04
@@ -1801,9 +1801,9 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 118574,Franklin India Conservative Hybrid Fund;Direct Plan;Growth,Franklin Templeton Mutual Fund,Hybrid Scheme - Conservative Hybrid Fund,INF090I01GF1,,2026-12-04
 118575,Franklin India Conservative Hybrid Fund;Direct Plan;Monthly IDCW,Franklin Templeton Mutual Fund,Hybrid Scheme - Conservative Hybrid Fund,INF090I01GG9,INF090I01GH7,2026-12-04
 118576,Franklin India Conservative Hybrid Fund;Direct Plan;Quarterly IDCW,Franklin Templeton Mutual Fund,Hybrid Scheme - Conservative Hybrid Fund,INF090I01GI5,INF090I01GJ3,2026-12-04
-118577,Franklin India Liquid Fund;Direct Plan;Super Institutional Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01JV2,,2026-12-04
-118578,Franklin India Liquid Fund;Direct Plan;Super Institutional Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01JW0,,2026-12-04
-118579,Franklin India Liquid Fund;Direct Plan;Super Institutional Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01JX8,INF090I01JY6,2026-12-04
+118577,Franklin India Liquid Fund;Direct Plan;Super Institutional Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01JV2,,2026-12-06
+118578,Franklin India Liquid Fund;Direct Plan;Super Institutional Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01JW0,,2026-12-06
+118579,Franklin India Liquid Fund;Direct Plan;Super Institutional Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01JX8,INF090I01JY6,2026-12-06
 118580,Franklin India NSE Nifty 50 Index Fund;Direct Plan;IDCW,Franklin Templeton Mutual Fund,Other Scheme - Index Funds,INF090I01GQ8,INF090I01GR6,2026-12-04
 118581,Franklin India NSE Nifty 50 Index Fund;Direct Plan;Growth,Franklin Templeton Mutual Fund,Other Scheme - Index Funds,INF090I01GS4,,2026-12-04
 118585,Nippon India Arbitrage Fund;Direct Plan;Growth Option,Nippon India Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF204K01XZ7,,2026-12-04
@@ -1853,11 +1853,11 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 118691,Nippon India Interval Fund-Quarterly Interval Fund Serie-II;Direct Plan;Growth Option,Nippon India Mutual Fund,Income,INF204K01F61,,2026-12-04
 118692,Nippon India Focused Fund;Direct Plan;Growth Option,Nippon India Mutual Fund,Equity Scheme - Focused Fund,INF204K01F95,,2026-12-04
 118693,Nippon India Focused Fund;Direct Plan;IDCW Option,Nippon India Mutual Fund,Equity Scheme - Focused Fund,INF204K01F79,INF204K01F87,2026-12-04
-118695,Nippon India Liquid Fund;Direct Plan;DAILY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,INF204K01ZG2,2026-12-04
-118696,Nippon India Liquid Fund;Direct Plan;MONTHLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01ZI8,INF204K01ZJ6,2026-12-04
-118698,Nippon India Liquid Fund;Direct Plan;QUARTERLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01ZK4,INF204K01ZL2,2026-12-04
-118700,Nippon India Liquid Fund;Direct Plan;WEEKLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204KC1FN6,INF204K01ZM0,2026-12-04
-118701,Nippon India Liquid Fund;Direct Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01ZH0,,2026-12-04
+118695,Nippon India Liquid Fund;Direct Plan;DAILY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,,INF204K01ZG2,2026-12-06
+118696,Nippon India Liquid Fund;Direct Plan;MONTHLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01ZI8,INF204K01ZJ6,2026-12-06
+118698,Nippon India Liquid Fund;Direct Plan;QUARTERLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01ZK4,INF204K01ZL2,2026-12-06
+118700,Nippon India Liquid Fund;Direct Plan;WEEKLY IDCW OPTION,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204KC1FN6,INF204K01ZM0,2026-12-06
+118701,Nippon India Liquid Fund;Direct Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Liquid Fund,INF204K01ZH0,,2026-12-06
 118702,Nippon India Ultra Short to Short Term Fund;Direct Plan;Bonus Option,Nippon India Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF204K01G03,,2026-12-04
 118703,Nippon India Ultra Short to Short Term Fund;Direct Plan;DAILY IDCW Option,Nippon India Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,,INF204K01ZV1,2026-12-04
 118704,Nippon India Ultra Short to Short Term Fund;Direct Plan;MONTHLY IDCW Option,Nippon India Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF204K01ZX7,INF204K01ZY5,2026-12-04
@@ -1933,10 +1933,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 118842,Mirae Asset Ultra Short to Short Term Fund;Direct Plan;Quarterly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF769K01BQ4,INF769K01BU6,2026-12-04
 118843,Mirae Asset Ultra Short to Short Term Fund;Direct Plan;Daily IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,,INF769K01BR2,2026-12-04
 118844,Mirae Asset Ultra Short to Short Term Fund;Direct Plan;Weekly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,,INF769K01BS0,2026-12-04
-118859,Mirae Asset Liquid Fund;Direct Plan;Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01CM1,,2026-12-05
-118860,Mirae Asset Liquid Fund;Direct Plan;Monthly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01CN9,INF769K01CQ2,2026-12-05
-118861,Mirae Asset Liquid Fund;Direct Plan;Daily IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF769K01CO7,2026-12-05
-118862,Mirae Asset Liquid Fund;Direct Plan;Weekly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01PD2,INF769K01CP4,2026-12-05
+118859,Mirae Asset Liquid Fund;Direct Plan;Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01CM1,,2026-12-06
+118860,Mirae Asset Liquid Fund;Direct Plan;Monthly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01CN9,INF769K01CQ2,2026-12-06
+118861,Mirae Asset Liquid Fund;Direct Plan;Daily IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF769K01CO7,2026-12-06
+118862,Mirae Asset Liquid Fund;Direct Plan;Weekly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF769K01PD2,INF769K01CP4,2026-12-06
 118866,Taurus ELSS Tax Saver Fund;Direct Plan;Growth,Taurus Mutual Fund,Equity Scheme - ELSS,INF044D01CG6,INF044D01AA3,2026-12-04
 118867,Taurus ELSS Tax Saver Fund;Direct Plan;Income Distribution cum Capital Withdrawal,Taurus Mutual Fund,Equity Scheme - ELSS,INF044D01CH4,INF044D01CI2,2026-12-04
 118868,Taurus Banking & Financial Services Fund;Direct Plan;Growth,Taurus Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF044D01CN2,,2026-12-04
@@ -2033,10 +2033,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 119085,DSP Credit Risk Fund;Direct Plan;Quarterly IDCW,DSP Mutual Fund,Debt Scheme - Credit Risk Fund,INF740K01OX4,INF740K01OY2,2026-12-04
 119086,DSP Credit Risk Fund;Direct Plan;Weekly IDCW,DSP Mutual Fund,Debt Scheme - Credit Risk Fund,INF740KA1NY0,INF740KA1NZ7,2026-12-04
 119087,DSP Credit Risk Fund;Direct Plan;Daily IDCW,DSP Mutual Fund,Debt Scheme - Credit Risk Fund,,INF740KA1NX2,2026-12-04
-119088,HDFC Liquid Fund;Direct Plan;IDCW Weekly,HDFC Mutual Fund,Debt Scheme - Liquid Fund,,,2026-12-04
-119089,HDFC Liquid Fund;Direct Plan;IDCW Daily,HDFC Mutual Fund,Debt Scheme - Liquid Fund,,INF179KB1HV7,2026-12-04
-119090,HDFC Liquid Fund;Direct Plan;IDCW Monthly,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1HO2,INF179KB1HQ7,2026-12-04
-119091,HDFC Liquid Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1HP9,,2026-12-05
+119088,HDFC Liquid Fund;Direct Plan;IDCW Weekly,HDFC Mutual Fund,Debt Scheme - Liquid Fund,,,2026-12-06
+119089,HDFC Liquid Fund;Direct Plan;IDCW Daily,HDFC Mutual Fund,Debt Scheme - Liquid Fund,,INF179KB1HV7,2026-12-06
+119090,HDFC Liquid Fund;Direct Plan;IDCW Monthly,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1HO2,INF179KB1HQ7,2026-12-06
+119091,HDFC Liquid Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Liquid Fund,INF179KB1HP9,,2026-12-06
 119092,HDFC Money Market Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Money Market Fund,INF179KB1HU9,,2026-12-04
 119093,HDFC Money Market Fund;Direct Plan;Daily IDCW Option,HDFC Mutual Fund,Debt Scheme - Money Market Fund,,INF179KB1HZ8,2026-12-04
 119094,HDFC Money Market Fund;Direct Plan;Weekly IDCW Option,HDFC Mutual Fund,Debt Scheme - Money Market Fund,INF179KB1IA9,INF179KB1IB7,2026-12-04
@@ -2050,8 +2050,8 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 119106,DSP Money Market Fund;Direct Plan;Growth,DSP Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,INF740K01NU2,,2026-12-04
 119107,DSP Money Market Fund;Direct Plan;Monthly IDCW,DSP Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,INF740K01NT4,INF740K01NW8,2026-12-04
 119108,DSP Money Market Fund;Direct Plan;IDCW,DSP Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,INF740K01NV0,INF740K01NX6,2026-12-04
-119109,HDFC Overnight Fund;Direct Plan;IDCW Option,HDFC Mutual Fund,Debt Scheme - Overnight Fund,,INF179KB1HY1,2026-12-04
-119110,HDFC Overnight Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Overnight Fund,INF179KB1HT1,,2026-12-05
+119109,HDFC Overnight Fund;Direct Plan;IDCW Option,HDFC Mutual Fund,Debt Scheme - Overnight Fund,,INF179KB1HY1,2026-12-06
+119110,HDFC Overnight Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Overnight Fund,INF179KB1HT1,,2026-12-06
 119115,HDFC Gilt Fund;Direct Plan;IDCW Option,HDFC Mutual Fund,Debt Scheme - Gilt Fund,INF179K01VR2,INF179K01VT8,2026-12-04
 119116,HDFC Gilt Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Debt Scheme - Gilt Fund,INF179K01VS0,,2026-12-04
 119118,HDFC Conservative Hybrid Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,INF179K01XE6,,2026-12-04
@@ -2069,17 +2069,17 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 119132,HDFC Gold ETF Fund of Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Other Scheme - FoF Domestic,INF179K01VX0,,2026-12-04
 119133,Groww Large Cap Fund;Direct Plan;Growth,Groww Mutual Fund,Equity Schemes - Large Cap Fund,INF666M01600,,2026-12-04
 119134,Groww Large Cap Fund;Direct Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Equity Schemes - Large Cap Fund,INF666M01626,INF666M01618,2026-12-04
-119135,Groww Liquid Fund;Direct Plan;Growth,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01451,,2026-12-05
-119136,Groww Liquid Fund;Direct Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF666M01469,2026-12-05
-119137,Groww Liquid Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01527,INF666M01477,2026-12-05
-119138,Groww Liquid Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01501,INF666M01485,2026-12-05
-119139,Groww Liquid Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01519,INF666M01493,2026-12-05
+119135,Groww Liquid Fund;Direct Plan;Growth,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01451,,2026-12-06
+119136,Groww Liquid Fund;Direct Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF666M01469,2026-12-06
+119137,Groww Liquid Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01527,INF666M01477,2026-12-06
+119138,Groww Liquid Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01501,INF666M01485,2026-12-06
+119139,Groww Liquid Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF666M01519,INF666M01493,2026-12-06
 119159,Tata Large Cap Fund;Direct Plan;Payout of IDCW Option,Tata Mutual Fund,Equity Scheme - Large Cap Fund,INF277K01QX2,INF277K01QY0,2026-12-04
 119160,Tata Large Cap Fund;Direct Plan;Growth Option,Tata Mutual Fund,Equity Scheme - Large Cap Fund,INF277K01QZ7,,2026-12-04
-119161,Navi Liquid Fund;Direct Plan;Monthly IDCW - Payout,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GG9,INF959L01GH7,2026-12-05
-119162,Navi Liquid Fund;Direct Plan;Weekly IDCW - Payout,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GI5,INF959L01GJ3,2026-12-05
-119163,Navi Liquid Fund;Direct Plan;Daily IDCW - ReInvestment,Navi Mutual Fund,Debt Scheme - Liquid Fund,,INF959L01GK1,2026-12-05
-119164,Navi Liquid Fund;;,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GF1,,2026-12-05
+119161,Navi Liquid Fund;Direct Plan;Monthly IDCW - Payout,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GG9,INF959L01GH7,2026-12-06
+119162,Navi Liquid Fund;Direct Plan;Weekly IDCW - Payout,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GI5,INF959L01GJ3,2026-12-06
+119163,Navi Liquid Fund;Direct Plan;Daily IDCW - ReInvestment,Navi Mutual Fund,Debt Scheme - Liquid Fund,,INF959L01GK1,2026-12-06
+119164,Navi Liquid Fund;;,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01GF1,,2026-12-06
 119171,Tata Ethical Fund;Direct Plan;Payout of IDCW Option,Tata Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF277K01NE9,INF277K01NF6,2026-12-04
 119172,Tata Ethical Fund;Direct Plan;Growth Option,Tata Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF277K01NG4,,2026-12-04
 119177,Tata Mid Cap Fund;Direct Plan;IDCW Option,Tata Mutual Fund,Equity Scheme - Mid Cap Fund,INF277K01PW6,INF277K01PX4,2026-12-04
@@ -2242,8 +2242,8 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 119596,Sundaram Financial Services Opportunities Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF903J01MZ9,INF903J01NA0,2026-12-04
 119597,Sundaram Financial Services Opportunities Fund;Direct Plan;GROWTH,Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF903J01NB8,,2026-12-04
 119598,SBI Large Cap Fund;Direct Plan;Growth,SBI Mutual Fund,Equity Scheme - Large Cap Fund,INF200K01QX4,,2026-12-04
-119601,Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Other Scheme - FoF Overseas,INF903J01NZ7,INF903J01OA8,2026-12-03
-119602,Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;GROWTH,Sundaram Mutual Fund,Other Scheme - FoF Overseas,INF903J01OB6,,2026-12-03
+119601,Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Other Scheme - FoF Overseas,INF903J01NZ7,INF903J01OA8,2026-12-04
+119602,Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;GROWTH,Sundaram Mutual Fund,Other Scheme - FoF Overseas,INF903J01OB6,,2026-12-04
 119604,SBI AGGRESSIVE HYBRID FUND;Direct Plan;IDCW,SBI Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF200K01RW4,INF200K01RX2,2026-12-04
 119605,Aditya Birla Sun Life Gilt Fund;Direct Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,INF209K01XP7,,2026-12-04
 119606,Aditya Birla Sun Life Gilt Fund;Direct Plan;Quarterly IDCW,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,INF209KA1LC4,INF209K01XR3,2026-12-04
@@ -2345,10 +2345,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 119792,SBI CREDIT RISK FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Credit Risk Fund,,INF200K01SS0,2026-12-04
 119793,SBI CREDIT RISK FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Credit Risk Fund,INF200K01ST8,INF200K01SU6,2026-12-04
 119798,SBI CREDIT RISK FUND;Direct Plan;Growth,SBI Mutual Fund,Debt Scheme - Credit Risk Fund,INF200K01SV4,,2026-12-04
-119799,SBI LIQUID FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01UU2,INF200K01UV0,2026-12-05
-119800,SBI LIQUID FUND;Direct Plan;Growth,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01UT4,,2026-12-05
-119804,SBI LIQUID FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01UR8,INF200K01US6,2026-12-05
-119805,SBI LIQUID FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,,INF200K01UQ0,2026-12-05
+119799,SBI LIQUID FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01UU2,INF200K01UV0,2026-12-06
+119800,SBI LIQUID FUND;Direct Plan;Growth,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01UT4,,2026-12-06
+119804,SBI LIQUID FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,INF200K01UR8,INF200K01US6,2026-12-06
+119805,SBI LIQUID FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Liquid Fund,,INF200K01UQ0,2026-12-06
 119810,SBI Ultra Short to Short Term Fund;Direct Plan;IDCW,SBI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,,INF200K01VJ3,2026-12-04
 119811,SBI Ultra Short to Short Term Fund;Direct Plan;IDCW,SBI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF200K01VK1,INF200K01VL9,2026-12-04
 119812,SBI Ultra Short to Short Term Fund;Direct Plan;Growth,SBI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF200K01VM7,,2026-12-04
@@ -2368,9 +2368,9 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 119827,SBI NIFTY INDEX FUND;Direct Plan;Growth,SBI Mutual Fund,Other Scheme - Index Funds,INF200K01TE8,,2026-12-04
 119828,SBI ULTRA SHORT TERM FUND;Direct Plan;Growth,SBI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF200K01TF5,,2026-12-04
 119829,SBI ULTRA SHORT TERM FUND;Direct Plan;IDCW,SBI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF200K01TH1,INF200K01TI9,2026-12-04
-119831,SBI OVERNIGHT FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Overnight Fund,,INF200K01TJ7,2026-12-05
-119832,SBI OVERNIGHT FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Overnight Fund,INF200K01TL3,INF200K01TM1,2026-12-05
-119833,SBI OVERNIGHT FUND;Direct Plan;Growth,SBI Mutual Fund,Debt Scheme - Overnight Fund,INF200K01TK5,,2026-12-05
+119831,SBI OVERNIGHT FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Overnight Fund,,INF200K01TJ7,2026-12-06
+119832,SBI OVERNIGHT FUND;Direct Plan;IDCW,SBI Mutual Fund,Debt Scheme - Overnight Fund,INF200K01TL3,INF200K01TM1,2026-12-06
+119833,SBI OVERNIGHT FUND;Direct Plan;Growth,SBI Mutual Fund,Debt Scheme - Overnight Fund,INF200K01TK5,,2026-12-06
 119834,SBI FOCUSED FUND;Direct Plan;IDCW,SBI Mutual Fund,Equity Scheme - Focused Fund,INF200K01RH5,INF200K01RI3,2026-12-04
 119835,SBI CONTRA FUND;Direct Plan;Growth,SBI Mutual Fund,Equity Scheme - Contra Fund,INF200K01RA0,,2026-12-04
 119836,SBI CONSERVATIVE HYBRID FUND;Direct Plan;IDCW,SBI Mutual Fund,Hybrid Scheme - Conservative Hybrid Fund,INF200K01TV2,INF200K01TW0,2026-12-04
@@ -2432,12 +2432,12 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 120185,ICICI Prudential US Bluechip Equity Fund;Direct Plan;IDCW,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01Z55,INF109K01Z63,2026-12-04
 120186,ICICI Prudential US Bluechip Equity Fund;Direct Plan;Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01Z71,,2026-12-04
 120187,ICICI Prudential Liquid Fund -;;,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01Q56,INF109K01Q64,2022-09-16
-120188,ICICI Prudential Liquid Fund -;Direct Plan;Daily IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,,INF109K01Q15,2026-12-04
+120188,ICICI Prudential Liquid Fund -;Direct Plan;Daily IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,,INF109K01Q15,2026-12-06
 120189,ICICI Prudential Liquid Fund -;;,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01R06,,2022-09-16
-120190,ICICI Prudential Liquid Fund -;Direct Plan;Weekly IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01Q98,,2026-12-04
-120191,ICICI Prudential Liquid Fund -;Direct Plan;IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01Q31,INF109K01Q23,2026-12-04
+120190,ICICI Prudential Liquid Fund -;Direct Plan;Weekly IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01Q98,,2026-12-06
+120191,ICICI Prudential Liquid Fund -;Direct Plan;IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01Q31,INF109K01Q23,2026-12-06
 120196,ICICI Prudential Liquid Fund -;;,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01Q72,INF109K01Q80,2022-09-16
-120197,ICICI Prudential Liquid Fund -;Direct Plan;Growth,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01Q49,,2026-12-04
+120197,ICICI Prudential Liquid Fund -;Direct Plan;Growth,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01Q49,,2026-12-06
 120198,ICICI Prudential Liquid Fund -;;,ICICI Prudential Mutual Fund,Debt Scheme - Liquid Fund,INF109K01P99,INF109K01Q07,2022-09-16
 120209,ICICI Prudential Money Market Fund;Direct Plan;Daily IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Money Market Fund,,INF109K01R22,2026-12-04
 120210,ICICI Prudential Money Market Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Money Market Fund,INF109K01R55,,2022-09-16
@@ -2517,10 +2517,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 120381,ICICI Prudential Mid Cap Fund;Direct Plan;Growth,ICICI Prudential Mutual Fund,Equity Schemes - Mid Cap Fund,INF109K011N7,,2026-12-04
 120384,Invesco India Financial Services Fund;Direct Plan;IDCW,Invesco Mutual Fund,Equity Schemes - Sectoral Fund,INF205K01KW8,INF205K01KX6,2026-12-04
 120385,Invesco India Financial Services Fund;Direct Plan;Growth,Invesco Mutual Fund,Equity Schemes - Sectoral Fund,INF205K01KY4,,2026-12-04
-120388,Axis Liquid Fund;Direct Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF846K01DA0,2026-12-04
-120389,Axis Liquid Fund;Direct Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01CX4,,2026-12-04
-120390,Axis Liquid Fund;Direct Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01DB8,INF846K01DC6,2026-12-04
-120391,Axis Liquid Fund;Direct Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01CY2,INF846K01CZ9,2026-12-04
+120388,Axis Liquid Fund;Direct Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF846K01DA0,2026-12-06
+120389,Axis Liquid Fund;Direct Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01CX4,,2026-12-06
+120390,Axis Liquid Fund;Direct Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01DB8,INF846K01DC6,2026-12-06
+120391,Axis Liquid Fund;Direct Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01CY2,INF846K01CZ9,2026-12-06
 120392,Invesco India Large Cap Fund;Direct Plan;Growth,Invesco Mutual Fund,Equity Schemes - Large Cap Fund,INF205K01LB0,,2026-12-04
 120393,Invesco India Large Cap Fund;Direct Plan;IDCW,Invesco Mutual Fund,Equity Schemes - Large Cap Fund,INF205K01KZ1,INF205K01LA2,2026-12-04
 120394,Invesco India PSU Equity Fund;Direct Plan;IDCW,Invesco Mutual Fund,Equity Schemes - Thematic Fund,INF205K01NE0,INF205K01NF7,2026-12-04
@@ -2633,10 +2633,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 120524,Axis Multi Asset Allocation Fund;Direct Plan;Growth Option Option,Axis Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF846K01EV4,,2026-12-04
 120530,Invesco India Gold ETF Fund of Fund;Direct Plan;IDCW,Invesco Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF205K01NH3,INF205K01NI1,2026-12-04
 120531,Invesco India Gold ETF Fund of Fund;Direct Plan;Growth,Invesco Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF205K01NJ9,,2026-12-04
-120534,Invesco India Liquid Fund;Direct Plan;Daily IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF205K01ME2,2026-12-05
-120535,Invesco India Liquid Fund;Direct Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205KA1BE5,INF205K01MI3,2026-12-05
-120536,Invesco India Liquid Fund;Direct Plan;Monthly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01MG7,INF205K01MH5,2026-12-05
-120537,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01MF9,,2026-12-05
+120534,Invesco India Liquid Fund;Direct Plan;Daily IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF205K01ME2,2026-12-06
+120535,Invesco India Liquid Fund;Direct Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205KA1BE5,INF205K01MI3,2026-12-06
+120536,Invesco India Liquid Fund;Direct Plan;Monthly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01MG7,INF205K01MH5,2026-12-06
+120537,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01MF9,,2026-12-06
 120538,Aditya Birla Sun Life Digital India Fund;Direct Plan;IDCW Payout,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01P49,INF209K01VE5,2026-12-04
 120539,Aditya Birla Sun Life Digital India Fund;Direct Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01VF2,,2026-12-04
 120541,Invesco India Ultra Short Term Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF205K01TH0,,2026-12-04
@@ -2866,10 +2866,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 120833,Quant Infrastructure Fund;Direct Plan;Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01721,,2026-12-04
 120834,Quant Focused Fund;Direct Plan;Growth Option,quant Mutual Fund,Equity Scheme - Focused Fund,INF966L01853,,2026-12-04
 120835,Quant Focused Fund;Direct Plan;IDCW Option,quant Mutual Fund,Equity Scheme - Focused Fund,INF966L01838,INF966L01846,2026-12-04
-120836,Quant Liquid Fund;Direct Plan;Daily IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,,INF966L01770,2026-12-04
-120837,Quant Liquid Fund;Direct Plan;Growth Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01820,,2026-12-04
-120838,Quant Liquid Fund;Direct Plan;Monthly IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01796,INF966L01812,2026-12-04
-120839,Quant Liquid Fund;Direct Plan;Weekly IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01788,INF966L01804,2026-12-04
+120836,Quant Liquid Fund;Direct Plan;Daily IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,,INF966L01770,2026-12-06
+120837,Quant Liquid Fund;Direct Plan;Growth Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01820,,2026-12-06
+120838,Quant Liquid Fund;Direct Plan;Monthly IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01796,INF966L01812,2026-12-06
+120839,Quant Liquid Fund;Direct Plan;Weekly IDCW Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01788,INF966L01804,2026-12-06
 120840,Quant Mid Cap Fund;Direct Plan;IDCW Option,quant Mutual Fund,Equity Scheme - Mid Cap Fund,INF966L01861,INF966L01879,2026-12-04
 120841,Quant Mid Cap Fund;Direct Plan;Growth Option,quant Mutual Fund,Equity Scheme - Mid Cap Fund,INF966L01887,,2026-12-04
 120842,Quant Flexi Cap Fund;Direct Plan;IDCW Option,quant Mutual Fund,Equity Scheme - Flexi Cap Fund,INF966L01895,INF966L01903,2026-12-04
@@ -3409,7 +3409,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 125256,Reliance Fixed Horizon Fund - XXV - Series 1;;,Nippon India Mutual Fund,Income,INF204KA17H9,,2015-07-02
 125257,Reliance Fixed Horizon Fund - XXV - Series 1;;,Nippon India Mutual Fund,Income,INF204KA18H7,,2017-07-24
 125258,Reliance Fixed Horizon Fund - XXV - Series 1;;,Nippon India Mutual Fund,Income,INF204KA19H5,,2015-07-02
-125259,360 ONE Liquid Fund;Regular Plan;GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF579M01506,,2026-12-04
+125259,360 ONE Liquid Fund;Regular Plan;GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF579M01506,,2026-12-06
 125260,ICICI Prudential Multiple Yield Fund - Series 5 - 1100 Days - Plan B;;,ICICI Prudential Mutual Fund,Income,INF109KA1HC3,,2016-12-07
 125261,ICICI Prudential Multiple Yield Fund - Series 5 - 1100 Days - Plan B;;,ICICI Prudential Mutual Fund,Income,INF109KA1HD1,,2016-12-07
 125262,ICICI Prudential Multiple Yield Fund - Series 5 - 1100 Days - Plan B;;,ICICI Prudential Mutual Fund,Income,INF109KA1HE9,,2016-12-07
@@ -3439,11 +3439,11 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 125318,ICICI Prudential Fixed Maturity Plan - Series 71 - 366 Days Plan C;;,ICICI Prudential Mutual Fund,Income,INF109KA10H5,,2016-11-29
 125319,ICICI Prudential Fixed Maturity Plan - Series 71 - 366 Days Plan C;;,ICICI Prudential Mutual Fund,Income,INF109KA11H3,,2016-11-29
 125320,ICICI Prudential Fixed Maturity Plan - Series 71 - 366 Days Plan C;;,ICICI Prudential Mutual Fund,Income,INF109KA18G0,,2016-11-29
-125337,360 ONE Liquid Fund;Regular Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF579M01514,INF579M01571,2026-12-04
-125342,360 ONE Liquid Fund;Regular Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF579M01563,2026-12-04
-125343,360 ONE Liquid Fund;Direct Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF579M01639,INF579M01696,2026-12-04
-125345,360 ONE Liquid Fund;Direct Plan;GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF579M01621,,2026-12-04
-125349,360 ONE Liquid Fund;Direct Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF579M01688,2026-12-04
+125337,360 ONE Liquid Fund;Regular Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF579M01514,INF579M01571,2026-12-06
+125342,360 ONE Liquid Fund;Regular Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF579M01563,2026-12-06
+125343,360 ONE Liquid Fund;Direct Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF579M01639,INF579M01696,2026-12-06
+125345,360 ONE Liquid Fund;Direct Plan;GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF579M01621,,2026-12-06
+125349,360 ONE Liquid Fund;Direct Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,INF579M01688,2026-12-06
 125350,Axis Small Cap Fund;Regular Plan;Growth Option,Axis Mutual Fund,Equity Schemes - Small Cap Fund,INF846K01K01,,2026-12-04
 125351,Axis Small Cap Fund;Direct Plan;IDCW Option,Axis Mutual Fund,Equity Schemes - Small Cap Fund,INF846K01K43,INF846K01K50,2026-12-04
 125352,Axis Small Cap Fund;Regular Plan;IDCW Option,Axis Mutual Fund,Equity Schemes - Small Cap Fund,INF846K01K19,INF846K01K27,2026-12-04
@@ -4567,14 +4567,14 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 131896,Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Regular Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01AH5,,2026-12-04
 131897,Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Direct Plan;IDCW,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01DQ0,INF084M01DR8,2026-12-04
 131898,Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Direct Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01DP2,,2026-12-04
-132003,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;IDCW Re-investment,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01BA8,INF084M01BB6,2026-12-03
-132005,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01AZ7,,2026-12-03
-132009,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Direct Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EH7,,2026-12-03
-132010,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;;,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EI5,INF084M01EJ3,2026-12-03
-132138,Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01AT0,,2026-12-03
-132139,Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;IDCW Re-investment,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01AU8,INF084M01AV6,2026-12-03
-132140,Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EB0,,2026-12-03
-132141,Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;IDCW,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EC8,INF084M01ED6,2026-12-03
+132003,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;IDCW Re-investment,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01BA8,INF084M01BB6,2026-12-04
+132005,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01AZ7,,2026-12-04
+132009,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Direct Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EH7,,2026-12-04
+132010,Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;;,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EI5,INF084M01EJ3,2026-12-04
+132138,Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01AT0,,2026-12-04
+132139,Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;IDCW Re-investment,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01AU8,INF084M01AV6,2026-12-04
+132140,Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EB0,,2026-12-04
+132141,Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;IDCW,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EC8,INF084M01ED6,2026-12-04
 132174,Aditya Birla Sun Life Aggressive Hybrid Omni FOF;Regular Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01077,,2026-12-04
 132175,Aditya Birla Sun Life Aggressive Hybrid Omni FOF;Regular Plan;IDCW,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01085,INF084M01093,2026-12-04
 132178,Aditya Birla Sun Life Conservative Hybrid Active FOF;Regular Plan;GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01044,,2026-12-04
@@ -5801,11 +5801,11 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 139376,Reliance Fixed Horizon Fund XXXI- Series 1;;,Nippon India Mutual Fund,Income,INF204KB1569,,2019-06-24
 139378,Reliance Fixed Horizon Fund XXXI- Series 1;;,Nippon India Mutual Fund,Income,INF204KB1593,,2019-06-24
 139379,Reliance Fixed Horizon Fund XXXI- Series 1;;,Nippon India Mutual Fund,Income,INF204KB1585,,2019-06-24
-139386,Navi Liquid Fund;Regular Plan;Unclaimed Redemption and Dividend Plan less than 3 years,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01CN4,,2026-12-05
-139387,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,,2026-12-05
-139388,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,,2026-12-05
-139389,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,,2026-12-05
-139390,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,,2026-12-05
+139386,Navi Liquid Fund;Regular Plan;Unclaimed Redemption and Dividend Plan less than 3 years,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01CN4,,2026-12-06
+139387,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,,2026-12-06
+139388,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,,2026-12-06
+139389,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,,2026-12-06
+139390,Invesco India Liquid Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,,2026-12-06
 139393,UTI - FTIF Series XXIV - XIV (1831 Days);;,UTI Mutual Fund,Income,INF789FC1AD8,,2021-06-07
 139395,UTI - FTIF Series XXIV - XIV (1831 Days);;,UTI Mutual Fund,Income,INF789FC1AG1,,2021-06-07
 139397,UTI - FTIF Series XXIV - XIV (1831 Days);;,UTI Mutual Fund,Income,INF789FC1972,,2021-06-07
@@ -5875,10 +5875,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 139579,Kotak FMP Series 196;;,Kotak Mahindra Mutual Fund,Income,INF174K014H3,,2019-07-29
 139580,Kotak FMP Series 196;;,Kotak Mahindra Mutual Fund,Income,INF174K013H5,,2019-07-29
 139581,Aditya Birla Sun Life BSE Sensex ETF;;,Aditya Birla Sun Life Mutual Fund,Exchange Traded Funds (ETFs) - Equity ETF,INF209KB10E8,,2026-12-04
-139582,BANDHAN LIQUID Fund;;Unclaimed IDCW Less than 3 years,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KA14C0,,2026-12-05
-139583,BANDHAN LIQUID Fund;;Unclaimed IDCW More than 3 years,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KA15C7,,2026-12-05
-139584,BANDHAN LIQUID Fund;;Unclaimed Redemption Less than 3 years,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KA12C4,,2026-12-05
-139585,BANDHAN LIQUID Fund;;Unclaimed Redemption More than 3 years,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KA13C2,,2026-12-05
+139582,BANDHAN LIQUID Fund;;Unclaimed IDCW Less than 3 years,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KA14C0,,2026-12-06
+139583,BANDHAN LIQUID Fund;;Unclaimed IDCW More than 3 years,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KA15C7,,2026-12-06
+139584,BANDHAN LIQUID Fund;;Unclaimed Redemption Less than 3 years,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KA12C4,,2026-12-06
+139585,BANDHAN LIQUID Fund;;Unclaimed Redemption More than 3 years,Bandhan Mutual Fund,Debt Scheme - Liquid Fund,INF194KA13C2,,2026-12-06
 139590,ICICI Prudential Multiple Yield Fund - Series 11 - Plan A 1427 Days;;,ICICI Prudential Mutual Fund,Income,INF109KB1YE3,,2020-07-01
 139591,ICICI Prudential Multiple Yield Fund - Series 11 - Plan A 1427 Days;;,ICICI Prudential Mutual Fund,Income,INF109KB1YF0,,2020-07-01
 139592,ICICI Prudential Multiple Yield Fund - Series 11 - Plan A 1427 Days;;,ICICI Prudential Mutual Fund,Income,INF109KB1YC7,,2020-07-01
@@ -5958,10 +5958,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 139870,Motilal Oswal Balanced Advantage Fund;Regular Plan;Growth,Motilal Oswal Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF247L01585,,2026-12-04
 139871,Motilal Oswal Balanced Advantage Fund;Regular Plan;Reinvestment/Payout,Motilal Oswal Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF247L01593,INF247L01619,2026-12-04
 139872,Motilal Oswal Balanced Advantage Fund;Direct Plan;Growth,Motilal Oswal Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF247L01635,,2026-12-04
-139889,Franklin India Liquid Fund;Regular Plan;Unclaimed Redemption Plan - Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01LO3,,2026-12-04
-139890,Franklin India Liquid Fund;Regular Plan;Unclaimed IDCW Plan - Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01LP0,,2026-12-04
-139891,Franklin India Liquid Fund;Regular Plan;Unclaimed Redemption Investor Education Plan - Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01LQ8,,2026-12-04
-139892,Franklin India Liquid Fund;Regular Plan;Unclaimed IDCW Investor Education Plan - Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01LR6,,2026-12-04
+139889,Franklin India Liquid Fund;Regular Plan;Unclaimed Redemption Plan - Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01LO3,,2026-12-06
+139890,Franklin India Liquid Fund;Regular Plan;Unclaimed IDCW Plan - Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01LP0,,2026-12-06
+139891,Franklin India Liquid Fund;Regular Plan;Unclaimed Redemption Investor Education Plan - Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01LQ8,,2026-12-06
+139892,Franklin India Liquid Fund;Regular Plan;Unclaimed IDCW Investor Education Plan - Growth,Franklin Templeton Mutual Fund,Debt Scheme - Liquid Fund,INF090I01LR6,,2026-12-06
 139941,ICICI Prudential Fixed Maturity Plan - Series 79 - 1404 Days Plan T;;,ICICI Prudential Mutual Fund,Income,INF109KB1C88,,2020-07-27
 139943,ICICI Prudential Fixed Maturity Plan - Series 79 - 1404 Days Plan T;;,ICICI Prudential Mutual Fund,Income,INF109KB1C62,,2020-07-27
 139944,ICICI Prudential Fixed Maturity Plan - Series 79 - 1404 Days Plan T;;,ICICI Prudential Mutual Fund,Income,INF109KB1C70,,2020-07-27
@@ -6009,7 +6009,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 140068,UTI - Capital Protection Oriented Scheme - Series VIII-IV (1996 Days);;,UTI Mutual Fund,Income,INF789FC1FA3,,2022-04-28
 140084,Nippon India ETF Nifty 50 BeES;Direct Plan;,Nippon India Mutual Fund,Other Scheme - Other  ETFs,INF204KB14I2,,2026-12-04
 140085,Nippon India ETF Nifty Next 50 Junior BeES;Direct Plan;,Nippon India Mutual Fund,Other Scheme - Other  ETFs,INF732E01045,,2026-12-04
-140086,Nippon India ETF Nifty 1D Rate Liquid BeES;Direct Plan;,Nippon India Mutual Fund,Other Scheme - Other  ETFs,INF732E01037,,2026-12-04
+140086,Nippon India ETF Nifty 1D Rate Liquid BeES;Direct Plan;,Nippon India Mutual Fund,Other Scheme - Other  ETFs,INF732E01037,,2026-12-06
 140087,Nippon India ETF Nifty Bank BeES;Direct Plan;,Nippon India Mutual Fund,Other Scheme - Other  ETFs,INF204KB15I9,,2026-12-04
 140088,Nippon India ETF Gold BeES;Direct Plan;,Nippon India Mutual Fund,Exchange Traded Funds (ETFs) - Gold ETF,INF204KB17I5,,2026-12-04
 140089,Nippon India ETF Nifty PSU Bank BeES;Direct Plan;,Nippon India Mutual Fund,Other Scheme - Other  ETFs,INF204KB16I7,,2026-12-04
@@ -6174,7 +6174,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 140434,ICICI Prudential Value Fund - Series 10;;,ICICI Prudential Mutual Fund,Growth,INF109KB1L95,,2020-01-13
 140435,ICICI Prudential Value Fund - Series 10;;,ICICI Prudential Mutual Fund,Growth,INF109KB1L87,,2020-01-13
 140436,ICICI Prudential Value Fund - Series 10;;,ICICI Prudential Mutual Fund,Growth,INF109KB1M11,,2020-01-13
-140437,Navi Liquid Fund;Direct Plan;Unclaimed Redemption and Dividend Plan less than 3 years,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01CO2,,2026-12-05
+140437,Navi Liquid Fund;Direct Plan;Unclaimed Redemption and Dividend Plan less than 3 years,Navi Mutual Fund,Debt Scheme - Liquid Fund,INF959L01CO2,,2026-12-06
 140438,Nippon India Dual Advantage Fixed Tenure Fund X- Plan E;Direct Plan;Growth Option,Nippon India Mutual Fund,Income,INF204KB1GP0,,2020-01-28
 140439,Nippon India Dual Advantage Fixed Tenure Fund X- Plan E;Direct Plan;IDCW Option,Nippon India Mutual Fund,Income,INF204KB1GO3,,2020-01-28
 140440,Nippon India Dual Advantage Fixed Tenure Fund X- Plan E;Regular Plan;Growth Option,Nippon India Mutual Fund,Income,INF204KB1GR6,,2020-01-28
@@ -7991,7 +7991,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 144944,ICICI Prudential Fixed Maturity Plan - Series 84 - 1103 Days Plan C;;,ICICI Prudential Mutual Fund,Income,INF109KC1KQ5,,2021-10-04
 144945,ICICI Prudential Fixed Maturity Plan - Series 84 - 1103 Days Plan C;;,ICICI Prudential Mutual Fund,Income,INF109KC1KS1,,2021-10-04
 144946,ICICI Prudential Fixed Maturity Plan - Series 84 - 1103 Days Plan C;;,ICICI Prudential Mutual Fund,Income,INF109KC1KO0,,2021-10-04
-144947,ICICI Prudential BSE Liquid Rate ETF - IDCW;Regular Plan;IDCW,ICICI Prudential Mutual Fund,Other Scheme - Other  ETFs,INF109KC1KT9,,2026-12-04
+144947,ICICI Prudential BSE Liquid Rate ETF - IDCW;Regular Plan;IDCW,ICICI Prudential Mutual Fund,Other Scheme - Other  ETFs,INF109KC1KT9,,2026-12-06
 144948,UTI - Fixed Term Income Fund Series XXX-IV (1125 Days);;,UTI Mutual Fund,Income,INF789F1AAM2,,2021-10-26
 144949,UTI - Fixed Term Income Fund Series XXX-IV (1125 Days);;,UTI Mutual Fund,Income,INF789F1AAO8,,2021-10-26
 144950,UTI - Fixed Term Income Fund Series XXX-IV (1125 Days);;,UTI Mutual Fund,Income,INF789F1AAP5,,2021-10-26
@@ -8253,11 +8253,11 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 145525,Nippon India Fixed Horizon Fund - XXXIX- Series 15;;,Nippon India Mutual Fund,Income,INF204KB1N50,,2022-04-29
 145527,Nippon India Fixed Horizon Fund - XXXIX- Series 15;;,Nippon India Mutual Fund,Income,INF204KB1N43,,2022-04-29
 145528,Nippon India Fixed Horizon Fund - XXXIX- Series 15;;,Nippon India Mutual Fund,Income,INF204KB1N68,,2022-04-29
-145535,ICICI Prudential Overnight Fund;Regular Plan;Growth,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC17E3,,2026-12-04
-145536,ICICI Prudential Overnight Fund;Direct Plan;Growth,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC11G1,,2026-12-04
-145537,ICICI Prudential Overnight Fund;Direct Plan;Daily IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,,INF109KC12G9,2026-12-04
-145538,ICICI Prudential Overnight Fund;Regular Plan;Weekly IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC12F1,INF109KC11F3,2026-12-04
-145539,ICICI Prudential Overnight Fund;Direct Plan;Weekly IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC16G0,INF109KC15G2,2026-12-04
+145535,ICICI Prudential Overnight Fund;Regular Plan;Growth,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC17E3,,2026-12-06
+145536,ICICI Prudential Overnight Fund;Direct Plan;Growth,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC11G1,,2026-12-06
+145537,ICICI Prudential Overnight Fund;Direct Plan;Daily IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,,INF109KC12G9,2026-12-06
+145538,ICICI Prudential Overnight Fund;Regular Plan;Weekly IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC12F1,INF109KC11F3,2026-12-06
+145539,ICICI Prudential Overnight Fund;Direct Plan;Weekly IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC16G0,INF109KC15G2,2026-12-06
 145540,ICICI Prudential Overnight Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC14F7,INF109KC13F9,2022-09-16
 145541,ICICI Prudential Overnight Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC18G6,INF109KC17G8,2022-09-16
 145542,ICICI Prudential Overnight Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC13G7,INF109KC14G5,2022-09-16
@@ -8265,7 +8265,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 145544,ICICI Prudential Overnight Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC19G4,INF109KC10H1,2022-09-16
 145545,ICICI Prudential Overnight Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC11H9,INF109KC12H7,2022-09-16
 145546,ICICI Prudential Overnight Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC19F6,INF109KC10G3,2022-09-16
-145547,ICICI Prudential Overnight Fund;Regular Plan;Daily IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,,INF109KC18E1,2026-12-04
+145547,ICICI Prudential Overnight Fund;Regular Plan;Daily IDCW,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,,INF109KC18E1,2026-12-06
 145548,ICICI Prudential Overnight Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC19E9,INF109KC10F5,2022-09-16
 145549,ICICI Prudential Overnight Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC17F0,INF109KC18F8,2022-09-16
 145550,ICICI Prudential Overnight Fund;;,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC13H5,INF109KC14H3,2022-09-16
@@ -8398,20 +8398,20 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 145799,HDFC FMP 1218D December 2018 (1);;,HDFC Mutual Fund,Income,INF179KB14Y3,,2022-04-12
 145800,HDFC FMP 1218D December 2018 (1);;,HDFC Mutual Fund,Income,INF179KB16Y8,,2022-04-12
 145801,Tata Nifty 50 Exchange Traded Fund;;,Tata Mutual Fund,Other Scheme - Other  ETFs,INF277K015R5,,2026-12-04
-145810,Nippon India Overnight Fund;Direct Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1R31,,2026-12-04
-145811,Nippon India Overnight Fund;Regular Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1Q65,,2026-12-04
-145812,Nippon India Overnight Fund;Direct Plan;DAILY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,,INF204KB1R49,2026-12-04
+145810,Nippon India Overnight Fund;Direct Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1R31,,2026-12-06
+145811,Nippon India Overnight Fund;Regular Plan;Growth Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1Q65,,2026-12-06
+145812,Nippon India Overnight Fund;Direct Plan;DAILY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,,INF204KB1R49,2026-12-06
 145819,Shriram ELSS Tax Saver Fund;Direct Plan;Growth,Shriram Mutual Fund,Equity Scheme - ELSS,INF680P01158,,2026-12-04
 145820,Shriram ELSS Tax Saver Fund;Regular Plan;Growth,Shriram Mutual Fund,Equity Scheme - ELSS,INF680P01133,,2026-12-04
 145821,Shriram ELSS Tax Saver Fund;Regular Plan;IDCW,Shriram Mutual Fund,Equity Scheme - ELSS,INF680P01141,,2026-12-04
 145822,Shriram ELSS Tax Saver Fund;Direct Plan;IDCW,Shriram Mutual Fund,Equity Scheme - ELSS,INF680P01166,,2026-12-04
-145823,Nippon India Overnight Fund;Direct Plan;WEEKLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,,INF204KB1R56,2026-12-04
-145824,Nippon India Overnight Fund;Direct Plan;MONTHLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1R64,INF204KB1R72,2026-12-04
-145825,Nippon India Overnight Fund;Direct Plan;QUARTERLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1R80,INF204KB1R98,2026-12-04
-145826,Nippon India Overnight Fund;Regular Plan;WEEKLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,,INF204KB1Q81,2026-12-04
-145827,Nippon India Overnight Fund;Regular Plan;MONTHLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1Q99,INF204KB1R07,2026-12-04
-145830,Nippon India Overnight Fund;Regular Plan;DAILY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,,INF204KB1Q73,2026-12-04
-145833,Nippon India Overnight Fund;Regular Plan;QUARTERLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1R15,INF204KB1R23,2026-12-04
+145823,Nippon India Overnight Fund;Direct Plan;WEEKLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,,INF204KB1R56,2026-12-06
+145824,Nippon India Overnight Fund;Direct Plan;MONTHLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1R64,INF204KB1R72,2026-12-06
+145825,Nippon India Overnight Fund;Direct Plan;QUARTERLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1R80,INF204KB1R98,2026-12-06
+145826,Nippon India Overnight Fund;Regular Plan;WEEKLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,,INF204KB1Q81,2026-12-06
+145827,Nippon India Overnight Fund;Regular Plan;MONTHLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1Q99,INF204KB1R07,2026-12-06
+145830,Nippon India Overnight Fund;Regular Plan;DAILY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,,INF204KB1Q73,2026-12-06
+145833,Nippon India Overnight Fund;Regular Plan;QUARTERLY IDCW Option,Nippon India Mutual Fund,Debt Scheme - Overnight Fund,INF204KB1R15,INF204KB1R23,2026-12-06
 145834,Motilal Oswal Liquid Fund;;,Motilal Oswal Mutual Fund,Debt Scheme - Liquid Fund,INF247L01734,,2026-12-06
 145835,UTI - Fixed Term Income Fund Series XXX-XIV (1209 Days);;,UTI Mutual Fund,Income,INF789F1AFB4,,2022-04-19
 145836,UTI - Fixed Term Income Fund Series XXX-XIV (1209 Days);;,UTI Mutual Fund,Income,INF789F1AEW3,,2022-04-19
@@ -8583,16 +8583,16 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 146170,Nippon India Fixed Horizon Fund - XXXX - Series 14;;,Nippon India Mutual Fund,Income,INF204KB1V50,,2019-09-20
 146171,Nippon India Fixed Horizon Fund - XXXX - Series 14;;,Nippon India Mutual Fund,Income,INF204KB1V35,,2022-05-02
 146172,Nippon India Fixed Horizon Fund - XXXX - Series 14;;,Nippon India Mutual Fund,Income,INF204KB1V43,,2022-05-02
-146183,BANDHAN Overnight Fund;Direct Plan;Monthly IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1496,INF194KB1504,2026-12-05
-146184,BANDHAN Overnight Fund;Direct Plan;Periodic IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1520,INF194KB1538,2026-12-05
-146185,BANDHAN Overnight Fund;Regular Plan;Monthly IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1363,INF194KB1371,2026-12-05
-146186,BANDHAN Overnight Fund;Regular Plan;Periodic IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1397,INF194KB1405,2026-12-05
-146187,BANDHAN Overnight Fund;Regular Plan;Growth,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1314,,2026-12-05
-146188,BANDHAN Overnight Fund;Regular Plan;Daily IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1330,INF194KB1348,2026-12-05
-146189,BANDHAN Overnight Fund;Regular Plan;Weekly IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1421,INF194KB1439,2026-12-05
-146190,BANDHAN Overnight Fund;Direct Plan;Daily IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1462,INF194KB1470,2026-12-05
-146191,BANDHAN Overnight Fund;Direct Plan;Growth,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1447,,2026-12-05
-146192,BANDHAN Overnight Fund;Direct Plan;Weekly IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1553,INF194KB1561,2026-12-05
+146183,BANDHAN Overnight Fund;Direct Plan;Monthly IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1496,INF194KB1504,2026-12-06
+146184,BANDHAN Overnight Fund;Direct Plan;Periodic IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1520,INF194KB1538,2026-12-06
+146185,BANDHAN Overnight Fund;Regular Plan;Monthly IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1363,INF194KB1371,2026-12-06
+146186,BANDHAN Overnight Fund;Regular Plan;Periodic IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1397,INF194KB1405,2026-12-06
+146187,BANDHAN Overnight Fund;Regular Plan;Growth,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1314,,2026-12-06
+146188,BANDHAN Overnight Fund;Regular Plan;Daily IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1330,INF194KB1348,2026-12-06
+146189,BANDHAN Overnight Fund;Regular Plan;Weekly IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1421,INF194KB1439,2026-12-06
+146190,BANDHAN Overnight Fund;Direct Plan;Daily IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1462,INF194KB1470,2026-12-06
+146191,BANDHAN Overnight Fund;Direct Plan;Growth,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1447,,2026-12-06
+146192,BANDHAN Overnight Fund;Direct Plan;Weekly IDCW,Bandhan Mutual Fund,Debt Scheme - Overnight Fund,INF194KB1553,INF194KB1561,2026-12-06
 146193,Edelweiss Small Cap Fund;Regular Plan;Growth,Edelweiss Mutual Fund,Equity Scheme - Small Cap Fund,INF754K01JJ4,,2026-12-04
 146194,Edelweiss Small Cap Fund;Regular Plan;IDCW,Edelweiss Mutual Fund,Equity Scheme - Small Cap Fund,INF754K01JK2,INF754K01JL0,2026-12-04
 146196,Edelweiss Small Cap Fund;Direct Plan;Growth,Edelweiss Mutual Fund,Equity Scheme - Small Cap Fund,INF754K01JN6,,2026-12-04
@@ -8792,14 +8792,14 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 146671,Nippon India Fixed Horizon Fund - XLI - Series 1;Direct Plan;IDCW Option,Nippon India Mutual Fund,Income,INF204KB1Z07,,2022-04-29
 146672,Nippon India Fixed Horizon Fund - XLI - Series 1;Direct Plan;Growth Option,Nippon India Mutual Fund,Income,INF204KB1Y99,,2022-04-29
 146673,Nippon India Fixed Horizon Fund - XLI - Series 1;Regular Plan;Growth Option,Nippon India Mutual Fund,Income,INF204KB1Y73,,2022-04-29
-146675,Axis Overnight Fund;Direct Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01N65,,2026-12-04
-146676,Axis Overnight Fund;Direct Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01N40,INF846K01N57,2026-12-04
-146677,Axis Overnight Fund;Direct Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01N73,INF846K01N81,2026-12-04
-146678,Axis Overnight Fund;Regular Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01O23,,2026-12-04
-146679,Axis Overnight Fund;Direct Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF846K01N99,2026-12-04
-146680,Axis Overnight Fund;Regular Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01O07,INF846K01O15,2026-12-04
-146681,Axis Overnight Fund;Regular Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01O31,INF846K01O49,2026-12-04
-146682,Axis Overnight Fund;Regular Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF846K01O56,2026-12-04
+146675,Axis Overnight Fund;Direct Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01N65,,2026-12-06
+146676,Axis Overnight Fund;Direct Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01N40,INF846K01N57,2026-12-06
+146677,Axis Overnight Fund;Direct Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01N73,INF846K01N81,2026-12-06
+146678,Axis Overnight Fund;Regular Plan;Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01O23,,2026-12-06
+146679,Axis Overnight Fund;Direct Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF846K01N99,2026-12-06
+146680,Axis Overnight Fund;Regular Plan;Weekly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01O07,INF846K01O15,2026-12-06
+146681,Axis Overnight Fund;Regular Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF846K01O31,INF846K01O49,2026-12-06
+146682,Axis Overnight Fund;Regular Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF846K01O56,2026-12-06
 146695,BANDHAN FIXED TERM PLAN SERIES - 179 (3652 DAYS);Regular Plan;Growth,Bandhan Mutual Fund,Income,INF194KB1736,,2026-12-04
 146699,BANDHAN FIXED TERM PLAN SERIES - 179 (3652 DAYS);Direct Plan;Half Yearly IDCW,Bandhan Mutual Fund,Income,INF194KB1793,,2026-12-04
 146701,BANDHAN FIXED TERM PLAN SERIES - 179 (3652 DAYS);Direct Plan;Growth,Bandhan Mutual Fund,Income,INF194KB1777,,2026-12-04
@@ -8911,13 +8911,13 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 146954,Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HD2,,2024-09-13
 146955,Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HK7,,2024-09-13
 146956,Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HL5,,2024-09-13
-146957,Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,,INF903JA1HM3,2026-12-05
+146957,Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,,INF903JA1HM3,2026-12-06
 146958,Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HE0,,2024-09-13
-146959,Sundaram Overnight Fund;Regular Plan;GROWTH,Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1GZ7,,2026-12-05
-146960,Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HA8,,2026-12-05
-146961,Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,,INF903JA1HF7,2026-12-05
-146962,Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HH3,,2026-12-05
-146963,Sundaram Overnight Fund;Direct Plan;GROWTH,Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HG5,,2026-12-05
+146959,Sundaram Overnight Fund;Regular Plan;GROWTH,Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1GZ7,,2026-12-06
+146960,Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HA8,,2026-12-06
+146961,Sundaram Overnight Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,,INF903JA1HF7,2026-12-06
+146962,Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HH3,,2026-12-06
+146963,Sundaram Overnight Fund;Direct Plan;GROWTH,Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HG5,,2026-12-06
 146964,Sundaram Overnight Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Overnight Fund,INF903JA1HJ9,,2024-09-13
 146973,SBI Fixed Maturity Plan (FMP) - Series 1 (3668 Days);Regular Plan;IDCW,SBI Mutual Fund,Income,INF200KA1C95,,2026-12-04
 146974,SBI Fixed Maturity Plan (FMP) - Series 1 (3668 Days);Direct Plan;Growth,SBI Mutual Fund,Income,INF200KA1D03,,2026-12-04
@@ -9001,12 +9001,12 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 147204,Mirae Asset Focused Fund;Regular Plan;IDCW,Mirae Asset Mutual Fund,Equity Schemes - Focused Fund,INF769K01ER6,INF769K01EV8,2026-12-04
 147205,Mirae Asset Focused Fund;Direct Plan;IDCW,Mirae Asset Mutual Fund,Equity Schemes - Focused Fund,INF769K01ET2,INF769K01EW6,2026-12-04
 147206,Mirae Asset Focused Fund;Direct Plan;Growth,Mirae Asset Mutual Fund,Equity Schemes - Focused Fund,INF769K01EU0,,2026-12-04
-147211,Franklin India Overnight Fund;Direct Plan;Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,INF090I01SR1,INF090I01SQ3,2026-12-04
-147212,Franklin India Overnight Fund;Direct Plan;Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,INF090I01ST7,2026-12-04
-147213,Franklin India Overnight Fund;Regular Plan;Growth,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,INF090I01SO8,,2026-12-04
-147214,Franklin India Overnight Fund;Direct Plan;Growth,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,INF090I01SS9,,2026-12-04
-147215,Franklin India Overnight Fund;Regular Plan;Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,INF090I01SM2,2026-12-04
-147216,Franklin India Overnight Fund;Regular Plan;Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,INF090I01SN0,INF090I01SP5,2026-12-04
+147211,Franklin India Overnight Fund;Direct Plan;Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,INF090I01SR1,INF090I01SQ3,2026-12-06
+147212,Franklin India Overnight Fund;Direct Plan;Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,INF090I01ST7,2026-12-06
+147213,Franklin India Overnight Fund;Regular Plan;Growth,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,INF090I01SO8,,2026-12-06
+147214,Franklin India Overnight Fund;Direct Plan;Growth,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,INF090I01SS9,,2026-12-06
+147215,Franklin India Overnight Fund;Regular Plan;Daily IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,INF090I01SM2,2026-12-06
+147216,Franklin India Overnight Fund;Regular Plan;Weekly IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,INF090I01SN0,INF090I01SP5,2026-12-06
 147233,HDFC FMP 1100D April 2019 (1);;,HDFC Mutual Fund,Income,INF179KC1916,,2022-05-11
 147234,HDFC FMP 1100D April 2019 (1);;,HDFC Mutual Fund,Income,INF179KC1957,,2022-05-11
 147235,HDFC FMP 1100D April 2019 (1);;,HDFC Mutual Fund,Income,INF179KC1940,,2022-05-11
@@ -9117,16 +9117,16 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 147447,Mahindra Manulife Aggressive Hybrid Fund;Regular Plan;Growth,Mahindra Manulife Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF174V01754,,2026-12-04
 147448,Mahindra Manulife Aggressive Hybrid Fund;Direct Plan;Monthly IDCW,Mahindra Manulife Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF174V01804,INF174V01796,2026-12-04
 147449,Mahindra Manulife Aggressive Hybrid Fund;Regular Plan;Monthly IDCW,Mahindra Manulife Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF174V01770,INF174V01762,2026-12-04
-147450,Groww Overnight Fund;Direct Plan;Growth,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GL8,,2026-12-05
-147451,Groww Overnight Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GN4,INF666M01GO2,2026-12-05
-147452,Groww Overnight Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GP9,INF666M01GQ7,2026-12-05
-147453,Groww Overnight Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GR5,INF666M01GS3,2026-12-05
-147454,Groww Overnight Fund;Regular Plan;Growth,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GT1,,2026-12-05
-147455,Groww Overnight Fund;Regular Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF666M01GU9,2026-12-05
-147456,Groww Overnight Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GV7,INF666M01GW5,2026-12-05
-147457,Groww Overnight Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GX3,INF666M01GY1,2026-12-05
-147458,Groww Overnight Fund;Direct Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF666M01GM6,2026-12-05
-147459,Groww Overnight Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GZ8,INF666M01HA9,2026-12-05
+147450,Groww Overnight Fund;Direct Plan;Growth,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GL8,,2026-12-06
+147451,Groww Overnight Fund;Direct Plan;Weekly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GN4,INF666M01GO2,2026-12-06
+147452,Groww Overnight Fund;Direct Plan;Fortnightly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GP9,INF666M01GQ7,2026-12-06
+147453,Groww Overnight Fund;Direct Plan;Monthly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GR5,INF666M01GS3,2026-12-06
+147454,Groww Overnight Fund;Regular Plan;Growth,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GT1,,2026-12-06
+147455,Groww Overnight Fund;Regular Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF666M01GU9,2026-12-06
+147456,Groww Overnight Fund;Regular Plan;Weekly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GV7,INF666M01GW5,2026-12-06
+147457,Groww Overnight Fund;Regular Plan;Fortnightly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GX3,INF666M01GY1,2026-12-06
+147458,Groww Overnight Fund;Direct Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF666M01GM6,2026-12-06
+147459,Groww Overnight Fund;Regular Plan;Monthly - Income Distribution cum capital withdrawal,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF666M01GZ8,INF666M01HA9,2026-12-06
 147460,Nippon India Fixed Horizon Fund - XLI - Series 12;Regular Plan;IDCW Option,Nippon India Mutual Fund,Income,INF204KB12D7,,2022-08-01
 147461,Nippon India Fixed Horizon Fund - XLI - Series 12;Direct Plan;IDCW Option,Nippon India Mutual Fund,Income,INF204KB14D3,,2022-08-01
 147462,Nippon India Fixed Horizon Fund - XLI - Series 12;Regular Plan;Growth Option,Nippon India Mutual Fund,Income,INF204KB11D9,,2022-08-01
@@ -9280,10 +9280,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 147716,ITI Overnight Fund;Regular Plan;Fortnightly IDCW Option,ITI Mutual Fund,Debt Scheme - Overnight Fund,INF00XX01531,INF00XX01507,2026-12-06
 147717,ITI Overnight Fund;Direct Plan;Monthly IDCW Option,ITI Mutual Fund,Debt Scheme - Overnight Fund,INF00XX01630,INF00XX01606,2026-12-06
 147718,ITI Overnight Fund;Regular Plan;Monthly IDCW Option,ITI Mutual Fund,Debt Scheme - Overnight Fund,INF00XX01549,INF00XX01515,2026-12-06
-147724,Kotak Pioneer Fund;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1EW8,,2026-12-03
-147725,Kotak Pioneer Fund;Direct Plan;Reinvestment of Income Distribution cum capital withdrawal option,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1EX6,INF174KA1EY4,2026-12-03
-147727,Kotak Pioneer Fund;Direct Plan;Growth,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1EZ1,,2026-12-03
-147728,Kotak Pioneer Fund;Regular Plan;Reinvestment of Income Distribution cum capital withdrawal option,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1EU2,INF174KA1EV0,2026-12-03
+147724,Kotak Pioneer Fund;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1EW8,,2026-12-04
+147725,Kotak Pioneer Fund;Direct Plan;Reinvestment of Income Distribution cum capital withdrawal option,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1EX6,INF174KA1EY4,2026-12-04
+147727,Kotak Pioneer Fund;Direct Plan;Growth,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1EZ1,,2026-12-04
+147728,Kotak Pioneer Fund;Regular Plan;Reinvestment of Income Distribution cum capital withdrawal option,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1EU2,INF174KA1EV0,2026-12-04
 147729,Mahindra Manulife Ultra Short Term Fund;Regular Plan;Daily IDCW,Mahindra Manulife Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,,INF174V01861,2026-12-04
 147730,Mahindra Manulife Ultra Short Term Fund;Regular Plan;Weekly IDCW,Mahindra Manulife Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,,INF174V01879,2026-12-04
 147731,Mahindra Manulife Ultra Short Term Fund;Direct Plan;Growth,Mahindra Manulife Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF174V01887,,2026-12-04
@@ -9291,14 +9291,14 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 147733,Mahindra Manulife Ultra Short Term Fund;Direct Plan;Daily IDCW,Mahindra Manulife Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,,INF174V01895,2026-12-04
 147734,Mahindra Manulife Ultra Short Term Fund;Regular Plan;Growth,Mahindra Manulife Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF174V01853,,2026-12-04
 147735,ADITYA BIRLA SUN LIFE NIFTY BANK ETF;;,Aditya Birla Sun Life Mutual Fund,Exchange Traded Funds (ETFs) - Equity ETF,INF209KB17D5,,2026-12-04
-147736,Mirae Asset Overnight Fund;Direct Plan;Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF769K01FG6,,2026-12-05
-147737,Mirae Asset Overnight Fund;Direct Plan;Daily IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF769K01FJ0,2026-12-05
-147738,Mirae Asset Overnight Fund;Direct Plan;Monthly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF769K01FF8,INF769K01FI2,2026-12-05
-147739,Mirae Asset Overnight Fund;Regular Plan;Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF769K01FE1,,2026-12-05
-147740,Mirae Asset Overnight Fund;Direct Plan;Weekly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF769K01FK8,2026-12-05
-147741,Mirae Asset Overnight Fund;Regular Plan;Weekly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF769K01FM4,2026-12-05
-147742,Mirae Asset Overnight Fund;Regular Plan;Monthly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF769K01FD3,INF769K01FH4,2026-12-05
-147743,Mirae Asset Overnight Fund;Regular Plan;Daily IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF769K01FL6,2026-12-05
+147736,Mirae Asset Overnight Fund;Direct Plan;Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF769K01FG6,,2026-12-06
+147737,Mirae Asset Overnight Fund;Direct Plan;Daily IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF769K01FJ0,2026-12-06
+147738,Mirae Asset Overnight Fund;Direct Plan;Monthly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF769K01FF8,INF769K01FI2,2026-12-06
+147739,Mirae Asset Overnight Fund;Regular Plan;Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF769K01FE1,,2026-12-06
+147740,Mirae Asset Overnight Fund;Direct Plan;Weekly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF769K01FK8,2026-12-06
+147741,Mirae Asset Overnight Fund;Regular Plan;Weekly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF769K01FM4,2026-12-06
+147742,Mirae Asset Overnight Fund;Regular Plan;Monthly IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF769K01FD3,INF769K01FH4,2026-12-06
+147743,Mirae Asset Overnight Fund;Regular Plan;Daily IDCW,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF769K01FL6,2026-12-06
 147748,Union Large & Midcap Fund;Regular Plan;Growth Option,Union Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF582M01GD4,,2026-12-04
 147749,Union Large & Midcap Fund;Regular Plan;IDCW Option,Union Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF582M01GG7,INF582M01GF9,2026-12-04
 147750,Union Large & Midcap Fund;Direct Plan;Growth Option,Union Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF582M01GA0,,2026-12-04
@@ -9368,14 +9368,14 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 147867,Tata Quant Fund;Regular Plan;Growth Option,Tata Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF277K016Y9,,2025-04-01
 147868,Tata Quant Fund;Regular Plan;Payout of Income Distribution cum capital withdrawal option,Tata Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF277K018Y5,,2025-04-01
 147869,Tata Quant Fund;Direct Plan;Payout of Income Distribution cum capital withdrawal option,Tata Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF277K015Y1,,2025-04-01
-147878,Invesco India Overnight Fund;Regular Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF205KA1114,,2026-12-05
-147879,Invesco India Overnight Fund;Regular Plan;Monthly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF205KA1106,INF205KA1098,2026-12-05
-147880,Invesco India Overnight Fund;Regular Plan;Daily IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF205KA1072,2026-12-05
-147881,Invesco India Overnight Fund;Regular Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF205KA1080,2026-12-05
-147883,Invesco India Overnight Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF205KA1163,,2026-12-05
-147884,Invesco India Overnight Fund;Direct Plan;Daily IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF205KA1122,2026-12-05
+147878,Invesco India Overnight Fund;Regular Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF205KA1114,,2026-12-06
+147879,Invesco India Overnight Fund;Regular Plan;Monthly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF205KA1106,INF205KA1098,2026-12-06
+147880,Invesco India Overnight Fund;Regular Plan;Daily IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF205KA1072,2026-12-06
+147881,Invesco India Overnight Fund;Regular Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF205KA1080,2026-12-06
+147883,Invesco India Overnight Fund;Direct Plan;Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF205KA1163,,2026-12-06
+147884,Invesco India Overnight Fund;Direct Plan;Daily IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF205KA1122,2026-12-06
 147885,Invesco India Overnight Fund;Direct Plan;Weekly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,INF205KA1130,2025-04-22
-147886,Invesco India Overnight Fund;Direct Plan;Monthly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF205KA1155,INF205KA1148,2026-12-05
+147886,Invesco India Overnight Fund;Direct Plan;Monthly IDCW,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF205KA1155,INF205KA1148,2026-12-06
 147888,Axis Income Plus Arbitrage Omni FOF;Regular Plan;IDCW Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846K01W07,INF846K01W15,2026-12-04
 147889,Axis Income Plus Arbitrage Omni FOF;Direct Plan;Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846K01U09,,2026-12-04
 147890,Axis Income Plus Arbitrage Omni FOF;Regular Plan;Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846K01V16,,2026-12-04
@@ -9842,10 +9842,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 148591,Union Aggressive Hybrid Fund;Regular Plan;Growth Option,Union Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF582M01HC4,,2026-12-04
 148592,Union Aggressive Hybrid Fund;Direct Plan;Growth Option,Union Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF582M01GY0,,2026-12-04
 148593,Union Aggressive Hybrid Fund;Direct Plan;IDCW Option,Union Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF582M01HA8,INF582M01GZ7,2026-12-04
-148594,DSP Value Fund;Regular Plan;Growth,DSP Mutual Fund,Equity Scheme - Value Fund,INF740KA1PM0,,2026-12-03
-148595,DSP Value Fund;Direct Plan;Growth,DSP Mutual Fund,Equity Scheme - Value Fund,INF740KA1PP3,,2026-12-03
-148596,DSP Value Fund;Direct Plan;IDCW,DSP Mutual Fund,Equity Scheme - Value Fund,INF740KA1PQ1,INF740KA1PR9,2026-12-03
-148597,DSP Value Fund;Regular Plan;IDCW,DSP Mutual Fund,Equity Scheme - Value Fund,INF740KA1PN8,INF740KA1PO6,2026-12-03
+148594,DSP Value Fund;Regular Plan;Growth,DSP Mutual Fund,Equity Scheme - Value Fund,INF740KA1PM0,,2026-12-04
+148595,DSP Value Fund;Direct Plan;Growth,DSP Mutual Fund,Equity Scheme - Value Fund,INF740KA1PP3,,2026-12-04
+148596,DSP Value Fund;Direct Plan;IDCW,DSP Mutual Fund,Equity Scheme - Value Fund,INF740KA1PQ1,INF740KA1PR9,2026-12-04
+148597,DSP Value Fund;Regular Plan;IDCW,DSP Mutual Fund,Equity Scheme - Value Fund,INF740KA1PN8,INF740KA1PO6,2026-12-04
 148598,ICICI Prudential QUANT FUND;Regular Plan;Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1O33,,2026-12-04
 148599,ICICI Prudential QUANT FUND;Regular Plan;IDCW,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1O58,INF109KC1O41,2026-12-04
 148600,ICICI Prudential QUANT FUND;Direct Plan;Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1O66,,2026-12-04
@@ -10148,10 +10148,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 149053,Axis Floating Interest Rates Fund;Regular Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,INF846K016B9,INF846K015B1,2026-12-04
 149054,Axis Floating Interest Rates Fund;Regular Plan;Daily IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,,INF846K019B3,2026-12-04
 149055,Axis Floating Interest Rates Fund;Direct Plan;Annual IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,INF846K016A1,INF846K015A3,2026-12-04
-149056,Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1HD1,,2026-12-03
-149058,Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;IDCW Option,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1HE9,INF174KA1HF6,2026-12-03
-149059,Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1HG4,,2026-12-03
-149060,Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;IDCW Option,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1HH2,INF174KA1HI0,2026-12-03
+149056,Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1HD1,,2026-12-04
+149058,Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;IDCW Option,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1HE9,INF174KA1HF6,2026-12-04
+149059,Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1HG4,,2026-12-04
+149060,Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;IDCW Option,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1HH2,INF174KA1HI0,2026-12-04
 149062,Aditya Birla Sun Life Fixed Term Plan - Series TJ (1838 days);;,Aditya Birla Sun Life Mutual Fund,Income,INF209KB16A3,,2026-07-27
 149063,Aditya Birla Sun Life Fixed Term Plan - Series TJ (1838 days);;,Aditya Birla Sun Life Mutual Fund,Income,INF209KB17A1,,2026-07-27
 149064,Aditya Birla Sun Life Fixed Term Plan - Series TJ (1838 days);;,Aditya Birla Sun Life Mutual Fund,Income,INF209KB14A8,,2026-07-27
@@ -10242,8 +10242,8 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 149173,SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days);Regular Plan;IDCW,SBI Mutual Fund,Income,INF200KA1Z56,,2026-09-23
 149174,SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days);Direct Plan;Growth,SBI Mutual Fund,Income,INF200KA1Z64,,2026-09-23
 149175,SBI Fixed Maturity Plan (FMP) - Series 50 (1843 Days);Direct Plan;IDCW,SBI Mutual Fund,Income,INF200KA1Z72,,2026-09-23
-149180,HDFC Developed World Overseas Equity Passive FOF;;,HDFC Mutual Fund,Other Scheme - FoF Overseas,INF179KC1BO4,,2026-12-03
-149181,HDFC Developed World Overseas Equity Passive FOF;;,HDFC Mutual Fund,Other Scheme - FoF Overseas,INF179KC1BP1,,2026-12-03
+149180,HDFC Developed World Overseas Equity Passive FOF;;,HDFC Mutual Fund,Other Scheme - FoF Overseas,INF179KC1BO4,,2026-12-04
+149181,HDFC Developed World Overseas Equity Passive FOF;;,HDFC Mutual Fund,Other Scheme - FoF Overseas,INF179KC1BP1,,2026-12-04
 149182,Kotak Multi Cap Fund;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Equity Schemes - Multi Cap Fund,INF174KA1HS9,,2026-12-04
 149183,Kotak Multi Cap Fund;Regular Plan;IDCW Option,Kotak Mahindra Mutual Fund,Equity Schemes - Multi Cap Fund,INF174KA1HT7,INF174KA1HU5,2026-12-04
 149185,Kotak Multi Cap Fund;Direct Plan;Growth,Kotak Mahindra Mutual Fund,Equity Schemes - Multi Cap Fund,INF174KA1HV3,,2026-12-04
@@ -10407,9 +10407,9 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 149391,ICICI Prudential Nifty Midcap 150 Index Fund;Direct Plan;IDCW,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,INF109KC1W66,INF109KC1W74,2026-12-04
 149392,DSP Nifty 50 ETF;;,DSP Mutual Fund,Other Scheme - Other  ETFs,INF740KA1CL0,,2026-12-04
 149393,Groww Overnight Fund;;,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,,2024-11-27
-149394,Groww Overnight Fund;;,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,,2026-12-05
-149395,Groww Overnight Fund;;,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,,2026-12-05
-149396,Groww Overnight Fund;;,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,,2026-12-05
+149394,Groww Overnight Fund;;,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,,2026-12-06
+149395,Groww Overnight Fund;;,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,,2026-12-06
+149396,Groww Overnight Fund;;,Groww Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,,2026-12-06
 149397,Kotak Nifty Alpha 50 ETF;;,Kotak Mahindra Mutual Fund,Other Scheme - Other  ETFs,INF174KA1IA5,,2026-12-04
 149398,BHARAT Bond ETF - April 2032;;,Edelweiss Mutual Fund,Other Scheme - Other  ETFs,INF754K01OB1,,2026-12-04
 149399,BHARAT Bond ETF FOF - April 2032;Regular Plan;Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,INF754K01NV1,,2026-12-04
@@ -10421,10 +10421,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 149405,Mahindra Manulife Balanced Advantage Fund;Regular Plan;IDCW,Mahindra Manulife Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF174V01BC4,INF174V01BD2,2026-12-04
 149406,Mahindra Manulife Balanced Advantage Fund;Direct Plan;Growth,Mahindra Manulife Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF174V01BE0,,2026-12-04
 149407,Mahindra Manulife Balanced Advantage Fund;Direct Plan;IDCW,Mahindra Manulife Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF174V01BF7,INF174V01BG5,2026-12-04
-149408,ICICI Prudential Overnight Fund;Direct Plan;Unclaimed IDCW Transitory Scheme,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC16H8,,2026-12-04
-149409,ICICI Prudential Overnight Fund;Direct Plan;Unclaimed Redemption Stable Scheme,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC17H6,,2026-12-04
-149410,ICICI Prudential Overnight Fund;Direct Plan;Unclaimed Redemption Transitory Scheme,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC15H0,,2026-12-04
-149411,ICICI Prudential Overnight Fund;Direct Plan;Unclaimed IDCW Stable Scheme,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC18H4,,2026-12-04
+149408,ICICI Prudential Overnight Fund;Direct Plan;Unclaimed IDCW Transitory Scheme,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC16H8,,2026-12-06
+149409,ICICI Prudential Overnight Fund;Direct Plan;Unclaimed Redemption Stable Scheme,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC17H6,,2026-12-06
+149410,ICICI Prudential Overnight Fund;Direct Plan;Unclaimed Redemption Transitory Scheme,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC15H0,,2026-12-06
+149411,ICICI Prudential Overnight Fund;Direct Plan;Unclaimed IDCW Stable Scheme,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,INF109KC18H4,,2026-12-06
 149412,BANK OF INDIA OVERNIGHT FUND;;,Bank of India Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
 149413,BANK OF INDIA OVERNIGHT FUND;;,Bank of India Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
 149414,BANK OF INDIA OVERNIGHT FUND;;,Bank of India Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
@@ -10438,10 +10438,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 149440,ICICI Prudential Passive Multi-Asset Fund of Funds;Regular Plan;IDCW,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1X99,INF109KC1Y07,2026-12-04
 149441,ICICI Prudential Passive Multi-Asset Fund of Funds;Direct Plan;Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1Y15,,2026-12-04
 149442,ICICI Prudential Passive Multi-Asset Fund of Funds;Direct Plan;IDCW,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1Y23,INF109KC1Y31,2026-12-04
-149443,Franklin India Overnight Fund;Regular Plan;Unclaimed IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-04
-149444,Franklin India Overnight Fund;Regular Plan;Unclaimed Redemption Investor Education,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-04
-149445,Franklin India Overnight Fund;Regular Plan;Unclaimed IDCW Investor Education,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-04
-149446,Franklin India Overnight Fund;Regular Plan;Unclaimed Redemption,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-04
+149443,Franklin India Overnight Fund;Regular Plan;Unclaimed IDCW,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
+149444,Franklin India Overnight Fund;Regular Plan;Unclaimed Redemption Investor Education,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
+149445,Franklin India Overnight Fund;Regular Plan;Unclaimed IDCW Investor Education,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
+149446,Franklin India Overnight Fund;Regular Plan;Unclaimed Redemption,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
 149447,Navi Nifty Next 50 Index Fund;Direct Plan;Growth,Navi Mutual Fund,Other Scheme - Index Funds,INF959L01FR8,,2026-12-04
 149448,Navi Nifty Next 50 Index Fund;Regular Plan;Growth,Navi Mutual Fund,Other Scheme - Index Funds,INF959L01FS6,,2026-12-04
 149449,Samco Flexi Cap Fund;Regular Plan;Growth,Samco Mutual Fund,Equity Schemes - Thematic Fund,INF0K1H01016,,2026-12-04
@@ -10515,11 +10515,11 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 149602,Sundaram Aggressive Hybrid Fund (Formerly Known as Principal Hybrid Equity Fund);Direct Plan;Monthly IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF173K01FB2,INF173K01FC0,2026-12-04
 149658,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Liquid Fund,,INF173K01DB7,2024-09-13
 149659,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Liquid Fund,,INF173K01DC5,2024-09-13
-149660,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Liquid Fund,INF173K01DD3,INF173K01DE1,2026-12-05
-149661,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;GROWTH,Sundaram Mutual Fund,Debt Scheme - Liquid Fund,INF173K01DA9,,2026-12-05
-149662,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Liquid Fund,INF173K01GV8,INF173K01GW6,2026-12-05
+149660,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Liquid Fund,INF173K01DD3,INF173K01DE1,2026-12-06
+149661,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Regular Plan;GROWTH,Sundaram Mutual Fund,Debt Scheme - Liquid Fund,INF173K01DA9,,2026-12-06
+149662,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Liquid Fund,INF173K01GV8,INF173K01GW6,2026-12-06
 149663,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Liquid Fund,,INF173K01GT2,2024-09-13
-149664,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;GROWTH,Sundaram Mutual Fund,Debt Scheme - Liquid Fund,INF173K01GU0,,2026-12-05
+149664,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;GROWTH,Sundaram Mutual Fund,Debt Scheme - Liquid Fund,INF173K01GU0,,2026-12-06
 149665,Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Debt Scheme - Liquid Fund,,INF173K01GY2,2024-09-13
 149666,Sundaram Multi Cap Fund (Formerly Known as Principal Multi Cap Growth Fund);Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal),Sundaram Mutual Fund,Equity Scheme - Multi Cap Fund,INF173K01957,INF173K01965,2026-12-04
 149667,Sundaram Multi Cap Fund (Formerly Known as Principal Multi Cap Growth Fund);Regular Plan;GROWTH,Sundaram Mutual Fund,Equity Scheme - Multi Cap Fund,INF173K01940,,2026-12-04
@@ -10607,10 +10607,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 149803,UTI BSE Sensex Index Fund;Direct Plan;Growth,UTI Mutual Fund,Index Funds - Equity Funds,INF789F1AVD7,,2026-12-04
 149804,Navi Nifty Bank Index Fund;Direct Plan;Growth,Navi Mutual Fund,Other Scheme - Index Funds,INF959L01FT4,,2026-12-04
 149805,Navi Nifty Bank Index Fund;Regular Plan;Growth,Navi Mutual Fund,Other Scheme - Index Funds,INF959L01FU2,,2026-12-04
-149814,DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;IDCW,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1QN6,INF740KA1QO4,2026-12-03
-149815,DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;IDCW,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1QQ9,INF740KA1QR7,2026-12-03
-149816,DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1QP1,,2026-12-03
-149817,DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1QM8,,2026-12-03
+149814,DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;IDCW,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1QN6,INF740KA1QO4,2026-12-04
+149815,DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;IDCW,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1QQ9,INF740KA1QR7,2026-12-04
+149816,DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1QP1,,2026-12-04
+149817,DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1QM8,,2026-12-04
 149822,SBI Fixed Maturity Plan (FMP) - Series 59 (1618 Days);;,SBI Mutual Fund,Income,INF200KA19D2,,2026-07-06
 149823,SBI Fixed Maturity Plan (FMP) - Series 59 (1618 Days);;,SBI Mutual Fund,Income,INF200KA10E9,,2026-07-06
 149824,SBI Fixed Maturity Plan (FMP) - Series 59 (1618 Days);;,SBI Mutual Fund,Income,INF200KA18D4,,2026-07-06
@@ -10813,10 +10813,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 150267,Baroda BNP Paribas India Consumption Fund;Regular Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF251K01PS9,INF251K01PR1,2026-12-04
 150268,Baroda BNP Paribas India Consumption Fund;Regular Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF251K01PQ3,,2026-12-04
 150269,Baroda BNP Paribas India Consumption Fund;Direct Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF251K01PV3,INF251K01PU5,2026-12-04
-150284,Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QQ1,,2026-12-03
-150285,Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QT5,,2026-12-03
-150286,Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QR9,INF251K01QS7,2026-12-03
-150287,Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QU3,INF251K01QV1,2026-12-03
+150284,Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QQ1,,2026-12-04
+150285,Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QT5,,2026-12-04
+150286,Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QR9,INF251K01QS7,2026-12-04
+150287,Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QU3,INF251K01QV1,2026-12-04
 150308,ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND;Regular Plan;Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC17B9,,2026-12-04
 150309,ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND;Regular Plan;IDCW,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC18B7,INF109KC19B5,2026-12-04
 150310,ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND;Direct Plan;Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC10C2,,2026-12-04
@@ -11042,8 +11042,8 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 150628,Nippon India Fixed Maturity Plan - XLIV - Series 1;Direct Plan;IDCW Option,Nippon India Mutual Fund,Income,INF204KC1642,,2026-12-04
 150629,Nippon India Fixed Maturity Plan - XLIV - Series 1;Regular Plan;Growth Option,Nippon India Mutual Fund,Income,INF204KC1618,,2026-12-04
 150630,Nippon India Fixed Maturity Plan - XLIV - Series 1;Regular Plan;IDCW Option,Nippon India Mutual Fund,Income,INF204KC1626,,2026-12-04
-150631,Samco Overnight Fund;Direct Plan;Growth,Samco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF0K1H01040,,2026-12-05
-150632,Samco Overnight Fund;Regular Plan;Growth,Samco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF0K1H01032,,2026-12-05
+150631,Samco Overnight Fund;Direct Plan;Growth,Samco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF0K1H01040,,2026-12-06
+150632,Samco Overnight Fund;Regular Plan;Growth,Samco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF0K1H01032,,2026-12-06
 150633,BANDHAN Nifty100 Low Volatility 30 Index Fund;Regular Plan;Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,INF194KB1DY1,,2026-12-04
 150634,BANDHAN Nifty100 Low Volatility 30 Index Fund;Direct Plan;IDCW,Bandhan Mutual Fund,Other Scheme - Index Funds,INF194KB1DW5,INF194KB1DX3,2026-12-04
 150635,BANDHAN Nifty100 Low Volatility 30 Index Fund;Regular Plan;IDCW,Bandhan Mutual Fund,Other Scheme - Index Funds,INF194KB1DZ8,INF194KB1EA9,2026-12-04
@@ -11219,10 +11219,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 150856,Union Multicap Fund;Regular Plan;IDCW Option,Union Mutual Fund,Equity Scheme - Multi Cap Fund,INF582M01IT6,INF582M01IU4,2026-12-04
 150857,Union Multicap Fund;Direct Plan;IDCW Option,Union Mutual Fund,Equity Scheme - Multi Cap Fund,INF582M01IP4,INF582M01IQ2,2026-12-04
 150858,Union Multicap Fund;Direct Plan;Growth Option,Union Mutual Fund,Equity Scheme - Multi Cap Fund,INF582M01IO7,,2026-12-04
-150863,Baroda BNP Paribas Multi Asset Fund;Regular Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF251K01RC9,,2026-12-04
-150864,Baroda BNP Paribas Multi Asset Fund;Regular Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF251K01RD7,INF251K01RE5,2026-12-04
-150865,Baroda BNP Paribas Multi Asset Fund;Direct Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF251K01RF2,,2026-12-04
-150866,Baroda BNP Paribas Multi Asset Fund;Direct Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF251K01RG0,INF251K01RH8,2026-12-04
+150863,Baroda BNP Paribas Multi Asset Allocation Fund;Regular Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF251K01RC9,,2026-12-04
+150864,Baroda BNP Paribas Multi Asset Allocation Fund;Regular Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF251K01RD7,INF251K01RE5,2026-12-04
+150865,Baroda BNP Paribas Multi Asset Allocation Fund;Direct Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF251K01RF2,,2026-12-04
+150866,Baroda BNP Paribas Multi Asset Allocation Fund;Direct Plan;IDCW Option,Baroda BNP Paribas Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF251K01RG0,INF251K01RH8,2026-12-04
 150867,BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - NOV 2026 INDEX FUND;Direct Plan;IDCW,Bandhan Mutual Fund,Other Scheme - Index Funds,INF194KB1EU7,INF194KB1EV5,2026-11-30
 150868,BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - NOV 2026 INDEX FUND;Direct Plan;Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,INF194KB1ET9,,2026-11-30
 150869,BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - NOV 2026 INDEX FUND;Regular Plan;Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,INF194KB1EW3,,2026-11-30
@@ -11428,10 +11428,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 151183,HDFC Nifty G-Sec Sep 2032 Index Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1EL4,,2026-12-04
 151184,UTI CRISIL SDL Maturity April 2033 Index Fund;Regular Plan;Growth,UTI Mutual Fund,Index Funds - Debt Funds,INF789F1AWW5,,2026-12-04
 151185,UTI CRISIL SDL Maturity April 2033 Index Fund;Direct Plan;Growth,UTI Mutual Fund,Index Funds - Debt Funds,INF789F1AWX3,,2026-12-04
-151190,quant Overnight Fund;Direct Plan;Growth Option,quant Mutual Fund,Debt Scheme - Overnight Fund,INF966L01AZ7,,2026-12-04
-151191,quant Overnight Fund;Regular Plan;IDCW Option,quant Mutual Fund,Debt Scheme - Overnight Fund,INF966L01BD2,INF966L01BE0,2026-12-04
-151193,quant Overnight Fund;Direct Plan;IDCW Option,quant Mutual Fund,Debt Scheme - Overnight Fund,INF966L01BA8,INF966L01BB6,2026-12-04
-151195,quant Overnight Fund;Regular Plan;Growth Option,quant Mutual Fund,Debt Scheme - Overnight Fund,INF966L01BC4,,2026-12-04
+151190,quant Overnight Fund;Direct Plan;Growth Option,quant Mutual Fund,Debt Scheme - Overnight Fund,INF966L01AZ7,,2026-12-06
+151191,quant Overnight Fund;Regular Plan;IDCW Option,quant Mutual Fund,Debt Scheme - Overnight Fund,INF966L01BD2,INF966L01BE0,2026-12-06
+151193,quant Overnight Fund;Direct Plan;IDCW Option,quant Mutual Fund,Debt Scheme - Overnight Fund,INF966L01BA8,INF966L01BB6,2026-12-06
+151195,quant Overnight Fund;Regular Plan;Growth Option,quant Mutual Fund,Debt Scheme - Overnight Fund,INF966L01BC4,,2026-12-06
 151196,ICICI Prudential Nifty 10 yr Benchmark G-sec ETF;;,ICICI Prudential Mutual Fund,Other Scheme - Other  ETFs,INF109KC18O0,,2026-12-04
 151201,Axis Long Term Fund;Regular Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Long Term Fund,INF846K018L4,INF846K010M9,2026-12-04
 151202,Axis Long Term Fund;Direct Plan;Monthly IDCW Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Long Term Fund,INF846K019L2,INF846K011M7,2026-12-04
@@ -11889,7 +11889,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 151905,Union Innovation & Opportunities Fund;Direct Plan;Growth Option,Union Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF582M01JE6,,2026-12-04
 151906,Union Innovation & Opportunities Fund;Regular Plan;IDCW Option,Union Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF582M01JB2,INF582M01JC0,2026-12-04
 151907,ICICI Prudential Nifty 200 Quality 30 ETF;;,ICICI Prudential Mutual Fund,Other Scheme - Other  ETFs,INF109KC18V5,,2026-12-04
-151908,Mirae Asset Nifty 1D Rate Liquid ETF-IDCW;;,Mirae Asset Mutual Fund,Exchange Traded Funds (ETFs) - Debt ETF,,INF769K01KS1,2026-12-05
+151908,Mirae Asset Nifty 1D Rate Liquid ETF-IDCW;;,Mirae Asset Mutual Fund,Exchange Traded Funds (ETFs) - Debt ETF,,INF769K01KS1,2026-12-06
 151909,Kotak Nifty Financial Services Ex-Bank Index Fund;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,INF174KA1OO4,,2026-12-04
 151910,Kotak Nifty Financial Services Ex-Bank Index Fund;Regular Plan;IDCW,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,INF174KA1OP1,INF174KA1OQ9,2026-12-04
 151911,Kotak Nifty Financial Services Ex-Bank Index Fund;Direct Plan;Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,INF174KA1OR7,,2026-12-04
@@ -11920,7 +11920,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 151956,LIC MF Short Term Fund;Regular Plan;Weekly IDCW,LIC Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF397L01430,INF397L01448,2026-12-04
 151959,LIC MF Short Term Fund;Direct Plan;Monthly IDCW,LIC Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF397L01BH1,INF397L01BI9,2026-12-04
 151960,LIC MF Short Term Fund;Direct Plan;Weekly IDCW,LIC Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF397L01BK5,INF397L01BL3,2026-12-04
-151961,LIC MF Gold Exchange Traded Fund;;,LIC Mutual Fund,Other Scheme - Gold ETF,INF767K01SM1,,2026-12-04
+151961,LIC MF Gold Exchange Traded Fund;;,LIC Mutual Fund,Other Scheme - Gold ETF,INF767K01SM1,,2026-12-07
 151973,LIC MF Gold ETF Fund of Fund;Regular Plan;Growth,LIC Mutual Fund,Other Scheme - FoF Domestic,INF397L01992,,2026-12-04
 151974,LIC MF Gold ETF Fund of Fund;Direct Plan;Growth,LIC Mutual Fund,Other Scheme - FoF Domestic,INF397L01BU4,,2026-12-04
 151986,LIC MF Medium to Long Term Fund;Regular Plan;Quarterly IDCW,LIC Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,INF397L01FU5,,2026-12-04
@@ -12079,7 +12079,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 152165,Bajaj Finserv Banking and PSU Debt Fund;Regular Plan;Growth,Bajaj Finserv Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF0QA701557,,2026-12-04
 152166,Bajaj Finserv Banking and PSU Debt Fund;Regular Plan;IDCW,Bajaj Finserv Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF0QA701565,INF0QA701573,2026-12-04
 152167,Bajaj Finserv Banking and PSU Debt Fund;Regular Plan;Monthly IDCW,Bajaj Finserv Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF0QA701599,INF0QA701581,2026-12-04
-152168,SBI NIFTY 1D Rate Liquid ETF - IDCW;Regular Plan;IDCW,SBI Mutual Fund,Other Scheme - Other  ETFs,,INF200KA13Z8,2026-12-04
+152168,SBI NIFTY 1D Rate Liquid ETF - IDCW;Regular Plan;IDCW,SBI Mutual Fund,Other Scheme - Other  ETFs,,INF200KA13Z8,2026-12-06
 152169,Kotak Consumption Fund;Direct Plan;Growth Option,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1PP8,,2026-12-04
 152170,Kotak Consumption Fund;Regular Plan;Growth Option,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1PM5,,2026-12-04
 152171,Kotak Consumption Fund;Regular Plan;IDCW option,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1PN3,INF174KA1PO1,2026-12-04
@@ -12690,7 +12690,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 152888,Axis CRISIL-IBX AAA Bond NBFC - Jun 2027 Index Fund;Direct Plan;IDCW Option,Axis Mutual Fund,Index Funds - Debt Funds,INF846K019X7,INF846K011Y2,2026-12-04
 152889,HDFC NIFTY LargeMidcap 250 Index Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1IQ4,,2026-12-04
 152890,HDFC NIFTY LargeMidcap 250 Index Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1IP6,,2026-12-04
-152891,Groww Nifty 1D Rate Liquid ETF;;,Groww Mutual Fund,Exchange Traded Funds (ETFs) - Debt ETF,INF666M01IP5,,2026-12-05
+152891,Groww Nifty 1D Rate Liquid ETF;;,Groww Mutual Fund,Exchange Traded Funds (ETFs) - Debt ETF,INF666M01IP5,,2026-12-06
 152906,SBI Nifty 500 Index Fund;Regular Plan;Growth,SBI Mutual Fund,Other Scheme - Index Funds,INF200KB1357,,2026-12-04
 152907,SBI Nifty 500 Index Fund;Regular Plan;IDCW,SBI Mutual Fund,Other Scheme - Index Funds,INF200KB1365,INF200KB1373,2026-12-04
 152908,SBI Nifty 500 Index Fund;Direct Plan;Growth,SBI Mutual Fund,Other Scheme - Index Funds,INF200KB1381,,2026-12-04
@@ -12793,7 +12793,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 153013,SBI Nifty India Consumption Index Fund;Regular Plan;IDCW,SBI Mutual Fund,Other Scheme - Index Funds,INF200KB1423,INF200KB1431,2026-12-04
 153014,SBI Nifty India Consumption Index Fund;Direct Plan;IDCW,SBI Mutual Fund,Other Scheme - Index Funds,INF200KB1456,INF200KB1464,2026-12-04
 153015,SBI Nifty India Consumption Index Fund;Direct Plan;Growth,SBI Mutual Fund,Other Scheme - Index Funds,INF200KB1449,,2026-12-04
-153021,Samco Overnight Fund;;,Samco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,,2026-12-05
+153021,Samco Overnight Fund;;,Samco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,,,2026-12-06
 153022,Motilal Oswal Nifty MidSmall Healthcare Index Fund;Regular Plan;Growth,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,INF247L01DT9,,2026-12-04
 153023,Motilal Oswal Nifty MidSmall Healthcare Index Fund;Direct Plan;Growth,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,INF247L01EA7,,2026-12-04
 153024,Motilal Oswal Nifty MidSmall India Consumption Index Fund;Regular Plan;Growth,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,INF247L01DV5,,2026-12-04
@@ -12817,7 +12817,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 153042,Franklin India Arbitrage Fund;Regular Plan;Growth,Franklin Templeton Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF090I01XP5,,2026-12-04
 153043,Franklin India Arbitrage Fund;Direct Plan;Growth,Franklin Templeton Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF090I01XS9,,2026-12-04
 153044,Franklin India Arbitrage Fund;Regular Plan;IDCW,Franklin Templeton Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF090I01XR1,INF090I01XQ3,2026-12-04
-153045,Mirae Asset Nifty 1D Rate Liquid ETF - Growth;;,Mirae Asset Mutual Fund,Exchange Traded Funds (ETFs) - Debt ETF,INF769K01MY5,,2026-12-05
+153045,Mirae Asset Nifty 1D Rate Liquid ETF - Growth;;,Mirae Asset Mutual Fund,Exchange Traded Funds (ETFs) - Debt ETF,INF769K01MY5,,2026-12-06
 153046,Invesco India Multi Asset Allocation Fund;Regular Plan;Growth,Invesco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF205KA1999,,2026-12-04
 153047,Invesco India Multi Asset Allocation Fund;Direct Plan;Growth,Invesco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF205KA1AC1,,2026-12-04
 153048,Invesco India Multi Asset Allocation Fund;Regular Plan;IDCW,Invesco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF205KA1AA5,INF205KA1AB3,2026-12-04
@@ -13130,7 +13130,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 153375,Kotak CRISIL-IBX Financial Services 3-6 Months Debt Index Fund;Regular Plan;Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,INF174KA1VN1,,2026-12-04
 153376,UNIFI DYNAMIC ASSET ALLOCATION FUND;Direct Plan;GROWTH,Unifi Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF1MIY01015,,2026-12-04
 153377,UNIFI DYNAMIC ASSET ALLOCATION FUND;Regular Plan;GROWTH,Unifi Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF1MIY01023,,2026-12-04
-153378,ICICI Prudential BSE Liquid Rate ETF - Growth;Regular Plan;Growth,ICICI Prudential Mutual Fund,Other Scheme - Other  ETFs,INF109K1A021,,2026-12-04
+153378,ICICI Prudential BSE Liquid Rate ETF - Growth;Regular Plan;Growth,ICICI Prudential Mutual Fund,Other Scheme - Other  ETFs,INF109K1A021,,2026-12-06
 153379,Mirae Asset BSE 200 Equal Weight ETF;;,Mirae Asset Mutual Fund,Exchange Traded Funds (ETFs) - Equity ETF,INF769K01OA1,,2026-12-04
 153380,Mirae Asset BSE 200 Equal Weight ETF Fund of Fund;Direct Plan;Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01OE3,,2026-12-04
 153381,Mirae Asset BSE 200 Equal Weight ETF Fund of Fund;Direct Plan;IDCW,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01OG8,INF769K01OF0,2026-12-04
@@ -13155,7 +13155,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 153400,Kotak Nifty Midcap 150 Index Fund;Regular Plan;IDCW PAYOUT AND REINVESTMENT,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,INF174KA1VU6,INF174KA1VV4,2026-12-04
 153401,Kotak Nifty Midcap 150 Index Fund;Direct Plan;GROWTH,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,INF174KA1VQ4,,2026-12-04
 153402,Kotak Nifty Midcap 150 Index Fund;Direct Plan;IDCW PAYOUT AND REINVESTMENT,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,INF174KA1VR2,INF174KA1VS0,2026-12-04
-153403,HDFC NIFTY 1D Rate Liquid ETF;;Growth Option,HDFC Mutual Fund,Other Scheme - Other  ETFs,INF179KC1JG3,,2026-12-04
+153403,HDFC NIFTY 1D Rate Liquid ETF;;Growth Option,HDFC Mutual Fund,Other Scheme - Other  ETFs,INF179KC1JG3,,2026-12-06
 153404,HDFC Nifty Top 20 Equal Weight Index Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1JH1,,2026-12-04
 153405,HDFC Nifty Top 20 Equal Weight Index Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1JI9,,2026-12-04
 153406,Motilal Oswal Nifty Capital Market ETF;;,Motilal Oswal Mutual Fund,Other Scheme - Other  ETFs,INF247L01EV3,,2026-12-04
@@ -13425,10 +13425,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 153697,Invesco India Income Plus Arbitrage Active Fund of Fund;Direct Plan;Growth,Invesco Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF205KA1BA3,,2026-12-04
 153698,Invesco India Income Plus Arbitrage Active Fund of Fund;Direct Plan;IDCW,Invesco Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF205KA1BB1,INF205KA1BC9,2026-12-04
 153699,Groww Nifty 50 ETF;;,Groww Mutual Fund,Exchange Traded Funds (ETFs) - Other ETF,INF666M01LL8,,2026-12-04
-153700,360 ONE Overnight Fund;Regular Plan;GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF579M01BD1,,2026-12-04
-153701,360 ONE Overnight Fund;Direct Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF579M01BH2,INF579M01BI0,2026-12-04
-153702,360 ONE Overnight Fund;Regular Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF579M01BE9,INF579M01BF6,2026-12-04
-153703,360 ONE Overnight Fund;Direct Plan;GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF579M01BG4,,2026-12-04
+153700,360 ONE Overnight Fund;Regular Plan;GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF579M01BD1,,2026-12-06
+153701,360 ONE Overnight Fund;Direct Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF579M01BH2,INF579M01BI0,2026-12-06
+153702,360 ONE Overnight Fund;Regular Plan;IDCW Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF579M01BE9,INF579M01BF6,2026-12-06
+153703,360 ONE Overnight Fund;Direct Plan;GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF579M01BG4,,2026-12-06
 153704,Groww Nifty 50 Index Fund;Direct Plan;Growth,Groww Mutual Fund,Index Funds - Equity Funds,INF666M01KT3,,2026-12-04
 153705,quant Equity Savings Fund;Direct Plan;Growth Option,quant Mutual Fund,Hybrid Scheme - Equity Savings,INF966L01EC8,,2026-12-04
 153706,quant Equity Savings Fund;Direct Plan;IDCW Option,quant Mutual Fund,Hybrid Scheme - Equity Savings,INF966L01ED6,INF966L01EE4,2026-12-04
@@ -13450,7 +13450,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 153722,Bandhan Multi-Factor Fund;Direct Plan;Growth,Bandhan Mutual Fund,Equity Schemes - Thematic Fund,INF194KB1JX0,,2026-12-04
 153723,Bandhan Multi-Factor Fund;Regular Plan;IDCW,Bandhan Mutual Fund,Equity Schemes - Thematic Fund,INF194KB1JV4,INF194KB1JW2,2026-12-04
 153724,Motilal Oswal Nifty Alpha 50 ETF;;,Motilal Oswal Mutual Fund,Other Scheme - Other  ETFs,INF247L01FR8,,2026-12-04
-153725,Nippon India Nifty 1D Rate Liquid ETF- Growth;Direct Plan;,Nippon India Mutual Fund,Other Scheme - Other  ETFs,INF204KC1FU1,,2026-12-04
+153725,Nippon India Nifty 1D Rate Liquid ETF- Growth;Direct Plan;,Nippon India Mutual Fund,Other Scheme - Other  ETFs,INF204KC1FU1,,2026-12-06
 153726,BANK OF INDIA MID CAP FUND;Regular Plan;Growth,Bank of India Mutual Fund,Equity Schemes - Mid Cap Fund,INF761K01HB0,,2026-12-04
 153727,BANK OF INDIA MID CAP FUND;Regular Plan;IDCW,Bank of India Mutual Fund,Equity Schemes - Mid Cap Fund,INF761K01HC8,INF761K01HD6,2026-12-04
 153728,BANK OF INDIA MID CAP FUND;Direct Plan;Growth,Bank of India Mutual Fund,Equity Schemes - Mid Cap Fund,INF761K01GY4,,2026-12-04
@@ -13509,7 +13509,7 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 153791,JioBlackRock Nifty 8-13 yr G-Sec Index Fund;Direct Plan;Growth Option,Jio BlackRock Mutual Fund,Index Funds - Debt Funds,INF22M001069,,2026-12-04
 153794,Baroda BNP Paribas Gold ETF Fund of Fund;Regular Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF251K01VE7,,2026-12-04
 153795,Baroda BNP Paribas Gold ETF Fund of Fund;Direct Plan;Growth Option,Baroda BNP Paribas Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF251K01VF4,,2026-12-04
-153796,SBI NIFTY 1D Rate Liquid ETF - Growth;Regular Plan;Growth,SBI Mutual Fund,Other Scheme - Other  ETFs,INF200KB1969,,2026-12-04
+153796,SBI NIFTY 1D Rate Liquid ETF - Growth;Regular Plan;Growth,SBI Mutual Fund,Other Scheme - Other  ETFs,INF200KB1969,,2026-12-06
 153797,Groww Nifty Next 50 Index Fund;Direct Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Index Funds - Equity Funds,INF666M01LU9,INF666M01LV7,2026-12-04
 153798,Groww Nifty Next 50 Index Fund;Regular Plan;Growth,Groww Mutual Fund,Index Funds - Equity Funds,INF666M01LW5,,2026-12-04
 153799,Groww Nifty Next 50 Index Fund;Regular Plan;Income Distribution cum capital withdrawal,Groww Mutual Fund,Index Funds - Equity Funds,INF666M01LX3,INF666M01LY1,2026-12-04
@@ -13666,10 +13666,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 153957,ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 ETF;Direct Plan;,Angel One Mutual Fund,Exchange Traded Funds (ETFs) - Equity ETF,INF1J2R01148,,2026-12-04
 153958,HDFC BSE India Sector Leaders Index Fund;Regular Plan;Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1JX8,,2026-12-04
 153959,HDFC BSE India Sector Leaders Index Fund;Direct Plan;Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1JY6,,2026-12-04
-153960,Axis Multi-Asset Omni FoF;Direct Plan;Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846KA1366,,2026-12-03
-153961,Axis Multi-Asset Omni FoF;Direct Plan;IDCW Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846KA1374,INF846KA1382,2026-12-03
-153962,Axis Multi-Asset Omni FoF;Regular Plan;IDCW Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846KA1341,INF846KA1358,2026-12-03
-153963,Axis Multi-Asset Omni FoF;Regular Plan;Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846KA1333,,2026-12-03
+153960,Axis Multi-Asset Omni FoF;Direct Plan;Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846KA1366,,2026-12-04
+153961,Axis Multi-Asset Omni FoF;Direct Plan;IDCW Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846KA1374,INF846KA1382,2026-12-04
+153962,Axis Multi-Asset Omni FoF;Regular Plan;IDCW Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846KA1341,INF846KA1358,2026-12-04
+153963,Axis Multi-Asset Omni FoF;Regular Plan;Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846KA1333,,2026-12-04
 153964,Parag Parikh Flexi Cap Fund;Direct Plan;Monthly IDCW Payout,PPFAS Mutual Fund,Equity Scheme - Flexi Cap Fund,,INF879O01308,2026-12-04
 153965,Parag Parikh Flexi Cap Fund;Regular Plan;Monthly IDCW Payout,PPFAS Mutual Fund,Equity Scheme - Flexi Cap Fund,,INF879O01324,2026-12-04
 153966,Edelweiss Nifty 50 ETF;;,Edelweiss Mutual Fund,Other Scheme - Other  ETFs,INF754K01VX0,,2026-12-04
@@ -13768,10 +13768,10 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 154079,JioBlackRock Short Term Fund;Direct Plan;Growth Option,Jio BlackRock Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF22M001143,,2026-12-04
 154081,JioBlackRock Ultra Short to Short Term Fund;Direct Plan;Growth Option,Jio BlackRock Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF22M001150,,2026-12-04
 154082,JioBlackRock Sector Rotation Fund;Direct Plan;Growth Option,Jio BlackRock Mutual Fund,Equity Schemes - Thematic Fund,INF22M001168,,2026-12-04
-154083,quant Overnight Fund;Direct Plan;Unclaimed IDCW Greater than 3 years,quant Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-04
-154084,quant Overnight Fund;Direct Plan;Unclaimed Redemption Less than 3 years,quant Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-04
-154085,quant Overnight Fund;Direct Plan;Unclaimed Redemption Greater than 3 years,quant Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-04
-154086,quant Overnight Fund;Direct Plan;Unclaimed IDCW Less than 3 years,quant Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-04
+154083,quant Overnight Fund;Direct Plan;Unclaimed IDCW Greater than 3 years,quant Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
+154084,quant Overnight Fund;Direct Plan;Unclaimed Redemption Less than 3 years,quant Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
+154085,quant Overnight Fund;Direct Plan;Unclaimed Redemption Greater than 3 years,quant Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
+154086,quant Overnight Fund;Direct Plan;Unclaimed IDCW Less than 3 years,quant Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-06
 154087,DSP Nifty Next 50 ETF;;,DSP Mutual Fund,Other Scheme - Other  ETFs,INF740KA1XU7,,2026-12-04
 154088,DSP Nifty 500 Index Fund;Direct Plan;Growth,DSP Mutual Fund,Other Scheme - Index Funds,INF740KA1XY9,,2026-12-04
 154089,DSP Nifty 500 Index Fund;Direct Plan;IDCW,DSP Mutual Fund,Other Scheme - Index Funds,INF740KA1XZ6,INF740KA1YA7,2026-12-04
@@ -14338,8 +14338,8 @@ code,name,fund_house,category,isin,isin_reinvest,nav_date
 154733,Kotak Multi Sector Omni FOF;Regular Plan;IDCW - Dividend Payout & Reinvestment,Kotak Mahindra Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF174KA1F81,INF174KA1F99,2026-12-04
 154734,Helios Balanced Advantage Fund;Direct Plan;Monthly IDCW,Helios Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF0R8701491,INF0R8701509,2026-12-04
 154735,Helios Balanced Advantage Fund;Regular Plan;Monthly IDCW,Helios Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF0R8701475,INF0R8701483,2026-12-04
-154736,LAKSHYA OVERNIGHT FUND;Direct Plan;GROWTH,Lakshya Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF2ZPR01014,,2026-12-06
-154737,LAKSHYA OVERNIGHT FUND;Regular Plan;GROWTH,Lakshya Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF2ZPR01022,,2026-12-06
+154736,LAKSHYA OVERNIGHT FUND;Direct Plan;GROWTH,Lakshya Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF2ZPR01014,,2026-12-07
+154737,LAKSHYA OVERNIGHT FUND;Regular Plan;GROWTH,Lakshya Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF2ZPR01022,,2026-12-07
 154738,Axis Nifty500 Low Volatility 50 Index Fund;Direct Plan;Growth,Axis Mutual Fund,Index Funds - Equity Funds,INF846KA1614,,2026-12-04
 154739,Axis Nifty500 Low Volatility 50 Index Fund;Regular Plan;Growth,Axis Mutual Fund,Index Funds - Equity Funds,INF846KA1606,,2026-12-04
 154740,ICICI Prudential Contra Fund;Direct Plan;Growth,ICICI Prudential Mutual Fund,Equity Schemes - Contra Fund,INF109K1A682,,2026-12-04
