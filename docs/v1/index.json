@@ -5,20 +5,20 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "830aab2f3f",
- "updated": "2026-12-07",
+ "version": "4104d751b9",
+ "updated": "2026-12-08",
  "counts": {
   "fundHouses": 52,
-  "schemes": 2070,
+  "schemes": 2071,
   "funds": 8948,
-  "stocks": 2183,
-  "liveFundsCovered": 94.3
+  "stocks": 2184,
+  "liveFundsCovered": 94.2
  },
  "months": [
   {
    "month": "2026-11",
-   "fundHouses": 6,
-   "schemes": 51,
+   "fundHouses": 19,
+   "schemes": 481,
    "schemesPath": "2026-11/schemes.json",
    "holdingsPath": "2026-11/holdings.csv.gz"
   },
@@ -33,19 +33,19 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "cea2a2e2e5"
+   "v": "79a0ed7322"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
-   "v": "e60517ec5c"
+   "v": "8250825def"
   },
   "stocks": {
    "path": "latest/stocks.json",
-   "v": "167df204ff"
+   "v": "735ee0c4ed"
   },
   "fundIsins": {
    "path": "latest/fund-isins.json",
-   "v": "2e9cb79d5d"
+   "v": "73554f5e71"
   }
  },
  "coverage": "coverage.json",
@@ -73,11 +73,11 @@
   {
    "id": "aditya-birla-sun-life",
    "name": "Aditya Birla Sun Life Mutual Fund",
-   "month": "2026-10",
-   "schemes": 106,
-   "funds": 397,
-   "v": "120a27ed35",
-   "updated": "2026-12-05",
+   "month": "2026-11",
+   "schemes": 107,
+   "funds": 401,
+   "v": "2dafb93b69",
+   "updated": "2026-12-08",
    "path": "latest/aditya-birla-sun-life/index.json"
   },
   {
@@ -96,8 +96,8 @@
    "month": "2026-10",
    "schemes": 86,
    "funds": 392,
-   "v": "2db1bd279b",
-   "updated": "2026-12-04",
+   "v": "1862f51b68",
+   "updated": "2026-12-08",
    "path": "latest/axis/index.json"
   },
   {
@@ -143,11 +143,11 @@
   {
    "id": "canara-robeco",
    "name": "Canara Robeco Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 27,
    "funds": 130,
-   "v": "7f85e40bf5",
-   "updated": "2026-12-04",
+   "v": "5077366722",
+   "updated": "2026-12-08",
    "path": "latest/canara-robeco/index.json"
   },
   {
@@ -173,11 +173,11 @@
   {
    "id": "choice",
    "name": "Choice Mutual Fund",
-   "month": "2026-10",
-   "schemes": 2,
-   "funds": 3,
-   "v": "a441e082f6",
-   "updated": "2026-12-04",
+   "month": "2026-11",
+   "schemes": 4,
+   "funds": 7,
+   "v": "49172f598e",
+   "updated": "2026-12-08",
    "path": "latest/choice/index.json"
   },
   {
@@ -186,8 +186,8 @@
    "month": "2026-10",
    "schemes": 91,
    "funds": 357,
-   "v": "c97b52ac2d",
-   "updated": "2026-12-04",
+   "v": "4c6cb68841",
+   "updated": "2026-12-08",
    "path": "latest/dsp/index.json"
   },
   {
@@ -206,8 +206,8 @@
    "month": "2026-10",
    "schemes": 42,
    "funds": 216,
-   "v": "6b5606f1ad",
-   "updated": "2026-12-04",
+   "v": "fdf77bb6a0",
+   "updated": "2026-12-08",
    "path": "latest/franklin-templeton/index.json"
   },
   {
@@ -226,28 +226,28 @@
    "month": "2026-10",
    "schemes": 112,
    "funds": 363,
-   "v": "b7b6f5949e",
-   "updated": "2026-12-04",
+   "v": "5c9434624c",
+   "updated": "2026-12-08",
    "path": "latest/hdfc/index.json"
   },
   {
    "id": "helios",
    "name": "Helios Mutual Fund",
-   "month": "2026-10",
-   "schemes": 7,
-   "funds": 30,
-   "v": "a8fad82bd3",
-   "updated": "2026-12-04",
+   "month": "2026-11",
+   "schemes": 6,
+   "funds": 24,
+   "v": "332187c4fd",
+   "updated": "2026-12-08",
    "path": "latest/helios/index.json"
   },
   {
    "id": "hsbc",
    "name": "HSBC Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 45,
    "funds": 232,
-   "v": "15ce545687",
-   "updated": "2026-12-04",
+   "v": "5b32e0aa38",
+   "updated": "2026-12-08",
    "path": "latest/hsbc/index.json"
   },
   {
@@ -256,8 +256,8 @@
    "month": "2026-10",
    "schemes": 150,
    "funds": 714,
-   "v": "66c6bc3e44",
-   "updated": "2026-12-05",
+   "v": "3260e0ba3f",
+   "updated": "2026-12-08",
    "path": "latest/icici-prudential/index.json"
   },
   {
@@ -306,8 +306,8 @@
    "month": "2026-10",
    "schemes": 121,
    "funds": 444,
-   "v": "a6b6d194c2",
-   "updated": "2026-12-04",
+   "v": "60428addc3",
+   "updated": "2026-12-08",
    "path": "latest/kotak-mahindra/index.json"
   },
   {
@@ -366,18 +366,18 @@
    "month": "2026-10",
    "schemes": 18,
    "funds": 72,
-   "v": "16679cd17e",
-   "updated": "2026-12-04",
+   "v": "60c460a9b2",
+   "updated": "2026-12-08",
    "path": "latest/navi/index.json"
   },
   {
    "id": "nippon-india",
    "name": "Nippon India Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 109,
    "funds": 612,
-   "v": "9a875faf49",
-   "updated": "2026-12-04",
+   "v": "de6445a6b7",
+   "updated": "2026-12-08",
    "path": "latest/nippon-india/index.json"
   },
   {
@@ -393,21 +393,21 @@
   {
    "id": "old-bridge",
    "name": "Old Bridge Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 3,
    "funds": 12,
-   "v": "a27789c315",
-   "updated": "2026-12-04",
+   "v": "ba8abd8dac",
+   "updated": "2026-12-08",
    "path": "latest/old-bridge/index.json"
   },
   {
    "id": "pgim-india",
    "name": "PGIM India Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 26,
    "funds": 199,
-   "v": "024264a8d1",
-   "updated": "2026-12-04",
+   "v": "c415a670e1",
+   "updated": "2026-12-08",
    "path": "latest/pgim-india/index.json"
   },
   {
@@ -433,11 +433,11 @@
   {
    "id": "quantum",
    "name": "Quantum Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 14,
    "funds": 43,
-   "v": "3b5b345c5f",
-   "updated": "2026-12-04",
+   "v": "cb0b92738b",
+   "updated": "2026-12-08",
    "path": "latest/quantum/index.json"
   },
   {
@@ -463,11 +463,11 @@
   {
    "id": "shriram",
    "name": "Shriram Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 11,
    "funds": 39,
-   "v": "7380407811",
-   "updated": "2026-12-04",
+   "v": "fdf1607679",
+   "updated": "2026-12-08",
    "path": "latest/shriram/index.json"
   },
   {
@@ -476,28 +476,28 @@
    "month": "2026-10",
    "schemes": 40,
    "funds": 269,
-   "v": "1061ca522f",
-   "updated": "2026-12-05",
+   "v": "ff266d2408",
+   "updated": "2026-12-08",
    "path": "latest/sundaram/index.json"
   },
   {
    "id": "tata",
    "name": "Tata Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 68,
    "funds": 365,
-   "v": "6d1a366b1f",
-   "updated": "2026-12-04",
+   "v": "d7550e570d",
+   "updated": "2026-12-08",
    "path": "latest/tata/index.json"
   },
   {
    "id": "taurus",
    "name": "Taurus Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 8,
    "funds": 34,
-   "v": "f5289d1ae5",
-   "updated": "2026-12-04",
+   "v": "02692ffc7c",
+   "updated": "2026-12-08",
    "path": "latest/taurus/index.json"
   },
   {
@@ -513,11 +513,11 @@
   {
    "id": "unifi",
    "name": "Unifi Mutual Fund",
-   "month": "2026-10",
-   "schemes": 3,
-   "funds": 6,
-   "v": "119b89b793",
-   "updated": "2026-12-04",
+   "month": "2026-11",
+   "schemes": 2,
+   "funds": 4,
+   "v": "3c4c45379a",
+   "updated": "2026-12-08",
    "path": "latest/unifi/index.json"
   },
   {
@@ -566,8 +566,8 @@
    "month": "2026-10",
    "schemes": 24,
    "funds": 24,
-   "v": "36ea0489a2",
-   "updated": "2026-12-04",
+   "v": "86dd5807b4",
+   "updated": "2026-12-08",
    "path": "latest/zerodha-case/index.json"
   }
  ]
