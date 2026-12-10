@@ -5,20 +5,20 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "872fe85074",
- "updated": "2026-12-09",
+ "version": "d64495768f",
+ "updated": "2026-12-11",
  "counts": {
   "fundHouses": 52,
-  "schemes": 2075,
-  "funds": 8940,
+  "schemes": 2073,
+  "funds": 8906,
   "stocks": 2174,
-  "liveFundsCovered": 94.1
+  "liveFundsCovered": 93.4
  },
  "months": [
   {
    "month": "2026-11",
-   "fundHouses": 32,
-   "schemes": 1170,
+   "fundHouses": 39,
+   "schemes": 1456,
    "schemesPath": "2026-11/schemes.json",
    "holdingsPath": "2026-11/holdings.csv.gz"
   },
@@ -33,19 +33,19 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "f3390c2c63"
+   "v": "d30b0e67c7"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
-   "v": "41b1e88071"
+   "v": "88b0dfeec6"
   },
   "stocks": {
    "path": "latest/stocks.json",
-   "v": "fab35c515d"
+   "v": "e62dc03431"
   },
   "fundIsins": {
    "path": "latest/fund-isins.json",
-   "v": "4fdc39add2"
+   "v": "baf1dcc514"
   }
  },
  "coverage": "coverage.json",
@@ -53,11 +53,11 @@
   {
    "id": "360-one",
    "name": "360 ONE Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 12,
    "funds": 45,
-   "v": "6a56e5b2ba",
-   "updated": "2026-12-04",
+   "v": "5c68cfbcba",
+   "updated": "2026-12-11",
    "path": "latest/360-one/index.json"
   },
   {
@@ -213,11 +213,11 @@
   {
    "id": "groww",
    "name": "Groww Mutual Fund",
-   "month": "2026-10",
-   "schemes": 62,
-   "funds": 217,
-   "v": "08cb9ac36f",
-   "updated": "2026-12-09",
+   "month": "2026-11",
+   "schemes": 61,
+   "funds": 205,
+   "v": "13d9c2fd04",
+   "updated": "2026-12-11",
    "path": "latest/groww/index.json"
   },
   {
@@ -256,28 +256,28 @@
    "month": "2026-11",
    "schemes": 151,
    "funds": 715,
-   "v": "08adbf3b21",
-   "updated": "2026-12-09",
+   "v": "281ae0e7dd",
+   "updated": "2026-12-11",
    "path": "latest/icici-prudential/index.json"
   },
   {
    "id": "invesco",
    "name": "Invesco Mutual Fund",
-   "month": "2026-10",
-   "schemes": 49,
-   "funds": 245,
-   "v": "068fd53e7a",
-   "updated": "2026-12-09",
+   "month": "2026-11",
+   "schemes": 48,
+   "funds": 223,
+   "v": "4b860541d7",
+   "updated": "2026-12-11",
    "path": "latest/invesco/index.json"
   },
   {
    "id": "iti",
    "name": "ITI Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 21,
    "funds": 114,
-   "v": "b3540d7504",
-   "updated": "2026-12-04",
+   "v": "d1c5b910f5",
+   "updated": "2026-12-11",
    "path": "latest/iti/index.json"
   },
   {
@@ -293,11 +293,11 @@
   {
    "id": "jm-financial",
    "name": "JM Financial Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 17,
    "funds": 155,
-   "v": "cd6276af3f",
-   "updated": "2026-12-04",
+   "v": "152fc94713",
+   "updated": "2026-12-11",
    "path": "latest/jm-financial/index.json"
   },
   {
@@ -323,21 +323,21 @@
   {
    "id": "mahindra-manulife",
    "name": "Mahindra Manulife Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 27,
    "funds": 122,
-   "v": "ce550869be",
-   "updated": "2026-12-04",
+   "v": "8cfcb71144",
+   "updated": "2026-12-11",
    "path": "latest/mahindra-manulife/index.json"
   },
   {
    "id": "mirae-asset",
    "name": "Mirae Asset Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 100,
    "funds": 284,
-   "v": "e162815de6",
-   "updated": "2026-12-09",
+   "v": "d78ebe7819",
+   "updated": "2026-12-11",
    "path": "latest/mirae-asset/index.json"
   },
   {
@@ -436,8 +436,8 @@
    "month": "2026-11",
    "schemes": 14,
    "funds": 43,
-   "v": "f376cf9895",
-   "updated": "2026-12-09",
+   "v": "3caacade05",
+   "updated": "2026-12-11",
    "path": "latest/quantum/index.json"
   },
   {
@@ -556,8 +556,8 @@
    "month": "2026-10",
    "schemes": 23,
    "funds": 82,
-   "v": "1af2f3d332",
-   "updated": "2026-12-09",
+   "v": "005374cd5b",
+   "updated": "2026-12-11",
    "path": "latest/whiteoak-capital/index.json"
   },
   {
