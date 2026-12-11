@@ -101,7 +101,7 @@ All under `https://jagadeeshkmanne.github.io/capital-friends-india-mf-data/v1`.
 
 Beside them, at the top of the site: [`/api/`](https://jagadeeshkmanne.github.io/capital-friends-india-mf-data/api/) is the API explorer and [`/openapi.json`](https://jagadeeshkmanne.github.io/capital-friends-india-mf-data/openapi.json) describes every file and field for tools such as Postman or a code generator.
 
-"Latest" is taken fund house by fund house. Fund houses publish on different days in the first ten days of a month, so for a few days some are a month ahead of others. Every file states its month.
+"Latest" is each fund's most recent month, the way a package's "latest" is its newest version. Fund houses publish on different days in the first ten days of a month, so for a few days some are a month ahead of others, and a fund house's files can come in a few at a time: a fund its newest month does not have yet keeps the month before, as long as AMFI still lists it. Every file states its month.
 
 A scheme's address is its name (`ppfas/parag-parikh-flexi-cap-fund`), so it changes if the fund is renamed. An AMFI code never changes: use the code to find a fund, and the address it gives you to fetch the scheme.
 

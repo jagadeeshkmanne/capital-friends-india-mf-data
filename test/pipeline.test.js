@@ -134,5 +134,28 @@ eq([J('latest/funds/333331.json').lookThrough.assets.equityIndia, J('latest/sche
 const la = J('latest/byhand/loop-a.json').lookThrough, lb = J('latest/byhand/loop-b.json').lookThrough;
 eq([la.assets.cash, la.assets.fundUnits, la.followed, lb.assets], [75, 25, 100, la.assets], 'two funds that hold each other: each is followed into the other once, never round and round');
 
+
+// 11. "latest" is each fund's most recent month: a fund the newer month does not have keeps the month before (a fund
+//     house's files can come in a few at a time), for as long as AMFI lists it; where the newer month has the fund, it wins
+const oct = AR.readMonth(key), flexiOct = oct.find(s => s.id === 'sample/parag-parikh-flexi-cap-fund');
+const like = (id, name, codes) => Object.assign(JSON.parse(JSON.stringify(flexiOct)), { id: 'sample/' + id, key: id, name: name, amfiCodes: codes });
+AR.writeMonth(key, oct.concat([
+  like('sample-liquid-fund', 'Sample Liquid Fund', [111113]),          // November does not have it yet
+  like('sample-old-fund', 'Sample Old Fund', [111114]),                // AMFI has had no NAV for it for years
+  like('flexi-cap-old-name', 'Flexi Cap (old name)', [111111]),        // the same fund under the name it had before
+]), names);
+const novNow = AR.readMonth('2026-11');
+novNow.find(s => s.id === 'sample/parag-parikh-flexi-cap-fund').amfiCodes = [111111];   // November's read found only the direct plan
+AR.writeMonth('2026-11', novNow, names);
+pub = P.publish({});
+eq([111111, 111112, 111113].map(c => J('latest/funds/' + c + '.json').scheme.month), ['2026-11', '2026-11', '2026-10'], 'latest per fund: November where it has the scheme (its other plan joins it), October for the fund November does not have');
+eq(J('latest/amfi-codes.json').codes[111113], 'sample/sample-liquid-fund', 'the fund from October is published under its own scheme');
+ok(!fs.existsSync(path.join(S.root, 'docs', 'v1', 'latest', 'funds', '111114.json')), 'a fund AMFI no longer lists does not come back from an earlier month');
+ok(!fs.existsSync(path.join(S.root, 'docs', 'v1', 'latest', 'sample', 'flexi-cap-old-name.json')), 'an earlier copy of a fund that the newer month has (under another name) is left out');
+eq(J('index.json').fundHouses.find(h => h.id === 'sample').month, '2026-11', 'the fund house still says its newest month');
+const covNov = J('coverage.json').fundHouses.find(c => c.id === 'sample');
+eq([covNov.month, covNov.withHoldings, covNov.missing, covNov.fromEarlierMonth], ['2026-11', 3, [], ['Sample Liquid Fund (2026-10)']], 'coverage counts it, and says which schemes come from an earlier month');
+eq(P.publish({}).changed, 0, 'and publishing again changes nothing');
+
 S.stop();
 console.log('all ' + n + ' checks passed');

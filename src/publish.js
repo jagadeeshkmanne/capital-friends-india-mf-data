@@ -1,8 +1,11 @@
 /**
  * Stage 3: the months saved in docs/v1/<month>/ -> the files people and apps read, docs/v1/latest/... and docs/v1/index.json.
  *
- * "Latest" is taken fund house by fund house: each one's newest month. Fund houses publish on different days in the
- * first ten days of a month, so for a while some are a month ahead of others; every file says which month it is for.
+ * "Latest" is each fund's most recent month, the way a package's "latest" is its newest version. A fund house's newest
+ * month is taken whole; a fund that month does not have (a fund house's files can come in a few at a time, or one was
+ * missed) keeps the most recent month that has it, for as long as AMFI still lists the fund - so a month that is not
+ * complete yet never takes away what an earlier one had. Fund houses publish on different days in the first ten days
+ * of a month, so for a while some are a month ahead of others; every file says which month it is for.
  *
  * Caching: every list carries a short mark ("v") for each thing it points to, and index.json carries the marks of the
  * lists. A mark changes only when that file's content changes, so an app can keep what it has and fetch only what moved.
@@ -77,17 +80,42 @@ function publish(opt) {
   const mcap = A.readMarketCap();
 
   // each fund house's newest month
-  const months = AR.months(), monthInfo = [], newest = {};
+  const months = AR.months(), monthInfo = [], newest = {}, listed = {};
   months.forEach(function (month) {
     const list = JSON.parse(fs.readFileSync(path.join(AR.V1, month, 'schemes.json'), 'utf8')).schemes, hs = {};
+    listed[month] = list;
     list.forEach(function (sc) { hs[sc.fundHouse] = 1; newest[sc.fundHouse] = month; });
     monthInfo.push({ month: month, fundHouses: Object.keys(hs).length, schemes: list.length, schemesPath: month + '/schemes.json', holdingsPath: month + '/holdings.csv.gz' });
   });
-  const need = {};
-  Object.keys(newest).forEach(function (id) { need[newest[id]] = 1; });
+  // each fund's most recent month: newest month first, a fund house's newest month whole, then from each earlier month
+  // only the funds (AMFI codes) no later month has and AMFI still lists. pick[month][scheme id] = the codes it keeps
+  // (null: all of its own)
+  const liveCode = {}, covered = {}, pick = {};
+  funds.forEach(function (f) { if (isLive(f)) liveCode[f.code] = 1; });
+  months.slice().reverse().forEach(function (month) {
+    listed[month].forEach(function (sc) {
+      const p = pick[month] = pick[month] || {};
+      if (newest[sc.fundHouse] === month) { p[sc.id] = null; sc.amfiCodes.forEach(function (c) { covered[c] = 1; }); return; }
+      const left = sc.amfiCodes.filter(function (c) { return !covered[c] && liveCode[c]; });
+      if (!left.length) return;
+      left.forEach(function (c) { covered[c] = 1; });
+      p[sc.id] = left;
+    });
+  });
   let schemes = [];
-  Object.keys(need).sort().forEach(function (month) { schemes = schemes.concat(AR.readMonth(month).filter(function (sc) { return newest[sc.fundHouse] === month; })); });
+  const byId = {};
+  months.slice().reverse().forEach(function (month) {
+    if (!Object.keys(pick[month] || {}).length) return;   // nothing from this month: its holdings are not even read
+    AR.readMonth(month).forEach(function (sc) {
+      if (!(sc.id in pick[month])) return;
+      const keep = pick[month][sc.id], same = byId[sc.id];
+      if (same) { same.amfiCodes = same.amfiCodes.concat(keep || []); return; }   // the same scheme in a later month: these plans join it
+      if (keep) sc.amfiCodes = keep;
+      schemes.push(sc); byId[sc.id] = sc;
+    });
+  });
   schemes.sort(function (a, b) { return a.id < b.id ? -1 : a.id > b.id ? 1 : 0; });
+  const earlier = schemes.filter(function (sc) { return sc.month !== newest[sc.fundHouse]; }).length;
 
   const out = path.join(AR.V1, 'latest'), written = {};
   let changed = 0;
@@ -134,8 +162,8 @@ function publish(opt) {
     list.forEach(function (sc) { sc.amfiCodes.forEach(function (c) { codes[c] = 1; }); });
     const v = AR.hash(list.map(function (sc) { return sc.id + ':' + sc.v; }).join('|'));
     const updated = prevHouse[id] && prevHouse[id].v === v ? prevHouse[id].updated : day;
-    put(id + '/index.json', json({ id: id, name: h.name, month: list[0].month, v: v, updated: updated, schemes: list.map(function (sc) { return Object.assign(summary(sc), { v: sc.v }); }), credit: CREDIT }));
-    houseList.push({ id: id, name: h.name, month: list[0].month, schemes: list.length, funds: Object.keys(codes).length, v: v, updated: updated, path: 'latest/' + id + '/index.json' });
+    put(id + '/index.json', json({ id: id, name: h.name, month: newest[id], v: v, updated: updated, schemes: list.map(function (sc) { return Object.assign(summary(sc), { v: sc.v }); }), credit: CREDIT }));
+    houseList.push({ id: id, name: h.name, month: newest[id], schemes: list.length, funds: Object.keys(codes).length, v: v, updated: updated, path: 'latest/' + id + '/index.json' });
   });
 
   // 3. the lists across all fund houses
@@ -176,11 +204,12 @@ function publish(opt) {
       .map(function (k) { return commonName(groups[k].map(function (f) { return A.schemeName(f.name); })); }).sort();
     const list = (h && byHouse[h.id]) || [];
     total.liveFunds += live.length; total.withHoldings += have;
-    cover.push({ id: h ? h.id : '', name: name, month: list.length ? list[0].month : '', schemes: list.length, liveFunds: live.length, withHoldings: have,
+    cover.push({ id: h ? h.id : '', name: name, month: list.length ? newest[h.id] : '', schemes: list.length, liveFunds: live.length, withHoldings: have,
       percent: live.length ? Math.round(have * 1000 / live.length) / 10 : 0,
       status: !h ? 'Not in fund-houses.json yet' : !h.format ? 'No rule yet' : list.length ? 'OK' : 'No data yet',
       withoutAmfiCode: list.filter(function (sc) { return !sc.amfiCodes.length; }).map(function (sc) { return sc.name; }),
       totalOff: list.filter(function (sc) { return sc.total < 98 || sc.total > 102; }).map(function (sc) { return sc.name + ' (' + sc.total + '%)'; }),
+      fromEarlierMonth: list.filter(function (sc) { return sc.month !== newest[h.id]; }).map(function (sc) { return sc.name + ' (' + sc.month + ')'; }),
       missing: missing });
   });
   total.percent = total.liveFunds ? Math.round(total.withHoldings * 1000 / total.liveFunds) / 10 : 0;
@@ -209,7 +238,7 @@ function publish(opt) {
   };
   if (AR.writeIfChanged(path.join(AR.V1, 'index.json'), JSON.stringify(index, null, 1) + '\n')) changed++;
   AR.writeIfChanged(path.join(AR.DOCS, '.nojekyll'), '');
-  say('Published: ' + houseList.length + ' fund houses, ' + schemes.length + ' schemes, ' + codeKeys.length + ' AMFI funds, ' + stockList.length + ' stocks - ' + changed + ' file(s) changed, ' + removed + ' removed');
+  say('Published: ' + houseList.length + ' fund houses, ' + schemes.length + ' schemes' + (earlier ? ' (' + earlier + ' kept from an earlier month)' : '') + ', ' + codeKeys.length + ' AMFI funds, ' + stockList.length + ' stocks - ' + changed + ' file(s) changed, ' + removed + ' removed');
   return { index: index, changed: changed, removed: removed, coverage: { total: total, fundHouses: cover } };
 }
 
