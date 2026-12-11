@@ -157,5 +157,17 @@ const covNov = J('coverage.json').fundHouses.find(c => c.id === 'sample');
 eq([covNov.month, covNov.withHoldings, covNov.missing, covNov.fromEarlierMonth], ['2026-11', 3, [], ['Sample Liquid Fund (2026-10)']], 'coverage counts it, and says which schemes come from an earlier month');
 eq(P.publish({}).changed, 0, 'and publishing again changes nothing');
 
+// 12. a saved month with clearly fewer funds than the month before was read while the fund house's files were still
+//     coming in: the run downloads it again. Only AMFI's live funds count, and a month that has them all is left alone.
+const fundsNow = A.readFunds(), isLiveNow = A.liveCheck(fundsNow), liveSet = {};
+fundsNow.forEach(f => { if (isLiveNow(f)) liveSet[f.code] = 1; });
+const liveNow = c => !!liveSet[c];
+eq(AR.thinHouses('2026-11', key, liveNow), { sample: { got: 1, had: 3 } }, 'thin: November has 1 of the 3 live funds October had (the old fund AMFI dropped does not count)');
+const novFull = AR.readMonth('2026-11');
+novFull.find(s => s.id === 'sample/parag-parikh-flexi-cap-fund').amfiCodes = [111111, 111112];
+novFull.push(Object.assign(JSON.parse(JSON.stringify(novFull[0])), { id: 'sample/sample-liquid-fund', key: 'sample-liquid-fund', name: 'Sample Liquid Fund', amfiCodes: [111113] }));
+AR.writeMonth('2026-11', novFull, names);
+eq(AR.thinHouses('2026-11', key, liveNow), {}, 'not thin once November has them all');
+
 S.stop();
 console.log('all ' + n + ' checks passed');

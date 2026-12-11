@@ -7,7 +7,8 @@
  *   3. publish  docs/v1/latest/... and docs/v1/index.json from the saved months             (src/publish.js)
  *
  * Then commit and push: GitHub Pages serves docs/ as the API. Run it as often as you like - what is already there is
- * not fetched again, and a fund house that has not published yet is picked up by the next run.
+ * not fetched again, a fund house that has not published yet is picked up by the next run, and one whose saved month has
+ * clearly fewer funds than the month before (its files were still coming in when it was read) is downloaded again.
  *
  *   npm run month -- 2026-10            a month of your choice
  *   npm run month -- --house=hdfc,axis  only these fund houses (ids from fund-houses.json)
@@ -56,19 +57,27 @@ async function browserFor(opt) {
 }
 
 /** Stage 1 for one month and a list of fund houses. Returns { id: { status, detail, files } }. */
-async function fetchMonth(m, houses, opt) {
+async function fetchMonth(m, houses, opt, funds) {
   const key = F.fhKey_(m), out = {}, later = [], saved = AR.housesIn(key);
+  // A saved month with clearly fewer of AMFI's live funds than the month before was read while the fund house's files
+  // were still coming in: it is downloaded again on every run until it is complete. A read that is no better changes
+  // nothing, because archive.putHouse keeps what is saved.
+  const liveCode = {};
+  if (funds) { const isLive = A.liveCheck(funds); funds.forEach(function (f) { if (isLive(f)) liveCode[f.code] = 1; }); }
+  const thin = funds ? AR.thinHouses(key, F.fhKey_(F.fhPrevMonth_(m)), function (c) { return !!liveCode[c]; }) : {};
   say('');
   say('Fetching ' + F.fhLabel_(m) + ' (' + houses.length + ' fund houses)');
   houses.forEach(function (h) {
+    const again = !!thin[h.id] && !opt.refetch;
     // A fund house whose month is already saved in docs/ and has no folder here (a fresh copy of the repo, or a run on
-    // GitHub) is not downloaded all over again. --refetch does it anyway.
-    if (saved[h.id] && !opt.refetch && !fs.existsSync(read.houseDir(key, h.id))) {
+    // GitHub) is not downloaded all over again. --refetch does it anyway, and so does a month saved incomplete.
+    if (saved[h.id] && !opt.refetch && !again && !fs.existsSync(read.houseDir(key, h.id))) {
       out[h.id] = { status: 'SAVED', detail: '', files: 0, log: [] };
       if (opt.verbose) say('  ' + pad(h.name, 36) + 'already saved (' + saved[h.id] + ' schemes)');
       return;
     }
-    const r = fetcher.fetchHouse(h, m, opt);
+    if (again) say('  ' + pad(h.name, 36) + 'has ' + thin[h.id].got + ' of the ' + thin[h.id].had + ' funds it had the month before: downloading it again');
+    const r = fetcher.fetchHouse(h, m, again ? Object.assign({}, opt, { refetch: true }) : opt);
     out[h.id] = r;
     const open = r.status !== 'OK' && r.status !== 'SKIPPED';
     // Chrome is tried for a fund house that has a recipe, and for any other whose site refused the plain requests
@@ -143,13 +152,13 @@ async function main() {
     funds = A.refreshFunds(say);
     A.refreshMarketCap(say);
     const enabled = houses.filter(function (h) { return h.enabled; });
-    const got = await fetchMonth(target, enabled, opt);
+    const got = await fetchMonth(target, enabled, opt, funds);
     if (!opt.month) {
       // A fund house with nothing for last month yet, and nothing saved for the month before either: that month is tried too.
       const have = {};
       AR.readMonth(prevKey).forEach(function (sc) { have[sc.fundHouse] = 1; });
       const behind = enabled.filter(function (h) { return !have[h.id] && !(got[h.id] && (got[h.id].files || got[h.id].status === 'SAVED')); });
-      if (behind.length) { await fetchMonth(prev, behind, opt); months.push(prevKey); }
+      if (behind.length) { await fetchMonth(prev, behind, opt, funds); months.push(prevKey); }
     }
     if (session && session.close) await session.close();
     if (RT.trace) { say(''); say('Requests made:'); RT.trace.forEach(function (t) { say('  ' + t.code + ' ' + pad(t.bytes + ' bytes', 15) + pad(t.ms + ' ms', 10) + t.url.slice(0, 200)); }); }

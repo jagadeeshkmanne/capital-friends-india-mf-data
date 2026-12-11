@@ -42,7 +42,7 @@ npm run month
 git add -A && git commit -m "Add Nov 2026 holdings" && git push
 ```
 
-`npm run month` can be run as often as you like. A file that is already there is not fetched again, a fund house whose month is already saved is left alone, one that has not published yet is picked up by the next run, and at the end it says which fund houses are still missing.
+`npm run month` can be run as often as you like. A file that is already there is not fetched again, a fund house whose month is already saved is left alone, one that has not published yet is picked up by the next run, and at the end it says which fund houses are still missing. One whose saved month has clearly fewer funds than its month before (under 90%: its files were still coming in when it was read) is downloaded again on every run until it is complete; a read that is no better changes nothing.
 
 ```bash
 npm run month -- 2026-10              # a month of your choice

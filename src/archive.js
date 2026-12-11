@@ -67,6 +67,32 @@ function housesIn(month) {
   return out;
 }
 
+/** The AMFI codes a saved month has, by fund house: { id: { code: 1 } }. */
+function codesIn(month) {
+  const file = path.join(V1, month, 'schemes.json'), out = {};
+  if (!fs.existsSync(file)) return out;
+  JSON.parse(fs.readFileSync(file, 'utf8')).schemes.forEach(function (sc) {
+    const o = out[sc.fundHouse] = out[sc.fundHouse] || {};
+    sc.amfiCodes.forEach(function (c) { o[c] = 1; });
+  });
+  return out;
+}
+
+/**
+ * The fund houses whose saved month has clearly fewer funds than their month before - under 90%, the line putHouse draws
+ * too - counting only the funds AMFI still lists (live(code) says which). A fund house can put its files up a few at a
+ * time, and a run that came early saved only part of them: these are the ones to download again. { id: { got, had } }
+ */
+function thinHouses(month, before, live) {
+  const now = codesIn(month), was = codesIn(before), out = {};
+  const count = function (o) { return Object.keys(o || {}).filter(function (c) { return live(c); }).length; };
+  Object.keys(now).forEach(function (id) {
+    const got = count(now[id]), had = count(was[id]);
+    if (got < had * 0.9) out[id] = { got: got, had: had };
+  });
+  return out;
+}
+
 /** A month from the repo: [scheme]. [] when the month has not been saved. */
 function readMonth(month) {
   const dir = path.join(V1, month), file = path.join(dir, 'schemes.json');
@@ -132,4 +158,4 @@ function putHouse(all, houseId, fresh, force) {
 }
 
 module.exports = { DOCS: DOCS, V1: V1, CSV_HEAD: CSV_HEAD, slug: slug, hash: hash, today: today, writeIfChanged: writeIfChanged, splitOf: splitOf, giveIds: giveIds,
-  months: months, housesIn: housesIn, readMonth: readMonth, writeMonth: writeMonth, houseMark: houseMark, putHouse: putHouse };
+  months: months, housesIn: housesIn, codesIn: codesIn, thinHouses: thinHouses, readMonth: readMonth, writeMonth: writeMonth, houseMark: houseMark, putHouse: putHouse };
