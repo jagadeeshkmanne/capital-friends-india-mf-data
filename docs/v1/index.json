@@ -5,20 +5,20 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "90761db897",
+ "version": "c44179a5ed",
  "updated": "2026-12-12",
  "counts": {
   "fundHouses": 52,
-  "schemes": 2183,
-  "funds": 9350,
+  "schemes": 2193,
+  "funds": 9359,
   "stocks": 2195,
-  "liveFundsCovered": 98.3
+  "liveFundsCovered": 98.4
  },
  "months": [
   {
    "month": "2026-11",
-   "fundHouses": 39,
-   "schemes": 1553,
+   "fundHouses": 50,
+   "schemes": 1940,
    "schemesPath": "2026-11/schemes.json",
    "holdingsPath": "2026-11/holdings.csv.gz"
   },
@@ -33,15 +33,15 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "39842d6bef"
+   "v": "4e7217aa66"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
-   "v": "d8668acb34"
+   "v": "071ecf560b"
   },
   "stocks": {
    "path": "latest/stocks.json",
-   "v": "c617858a6d"
+   "v": "648148a2db"
   },
   "fundIsins": {
    "path": "latest/fund-isins.json",
@@ -63,11 +63,11 @@
   {
    "id": "abakkus",
    "name": "Abakkus Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 4,
    "funds": 19,
-   "v": "0464365cd1",
-   "updated": "2026-12-04",
+   "v": "f04ce7c48c",
+   "updated": "2026-12-12",
    "path": "latest/abakkus/index.json"
   },
   {
@@ -83,11 +83,11 @@
   {
    "id": "angel-one",
    "name": "Angel One Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 11,
    "funds": 16,
-   "v": "98bb9e896d",
-   "updated": "2026-12-04",
+   "v": "a6be165325",
+   "updated": "2026-12-12",
    "path": "latest/angel-one/index.json"
   },
   {
@@ -103,11 +103,11 @@
   {
    "id": "bajaj-finserv",
    "name": "Bajaj Finserv Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 25,
    "funds": 108,
-   "v": "050a3a7b83",
-   "updated": "2026-12-04",
+   "v": "757445127c",
+   "updated": "2026-12-12",
    "path": "latest/bajaj-finserv/index.json"
   },
   {
@@ -133,11 +133,11 @@
   {
    "id": "baroda-bnp-paribas",
    "name": "Baroda BNP Paribas Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 47,
    "funds": 251,
-   "v": "58f3f13051",
-   "updated": "2026-12-07",
+   "v": "0c47ff1616",
+   "updated": "2026-12-12",
    "path": "latest/baroda-bnp-paribas/index.json"
   },
   {
@@ -193,11 +193,11 @@
   {
    "id": "edelweiss",
    "name": "Edelweiss Mutual Fund",
-   "month": "2026-10",
-   "schemes": 76,
-   "funds": 299,
-   "v": "f133e595a5",
-   "updated": "2026-12-04",
+   "month": "2026-11",
+   "schemes": 77,
+   "funds": 300,
+   "v": "2f0fc930fa",
+   "updated": "2026-12-12",
    "path": "latest/edelweiss/index.json"
   },
   {
@@ -283,11 +283,11 @@
   {
    "id": "jio-blackrock",
    "name": "Jio BlackRock Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 17,
    "funds": 35,
-   "v": "ca4d41c049",
-   "updated": "2026-12-04",
+   "v": "f7f5eca832",
+   "updated": "2026-12-12",
    "path": "latest/jio-blackrock/index.json"
   },
   {
@@ -363,11 +363,11 @@
   {
    "id": "navi",
    "name": "Navi Mutual Fund",
-   "month": "2026-10",
-   "schemes": 18,
-   "funds": 72,
-   "v": "60c460a9b2",
-   "updated": "2026-12-08",
+   "month": "2026-11",
+   "schemes": 25,
+   "funds": 74,
+   "v": "dc49b9cc63",
+   "updated": "2026-12-12",
    "path": "latest/navi/index.json"
   },
   {
@@ -436,8 +436,8 @@
    "month": "2026-11",
    "schemes": 14,
    "funds": 43,
-   "v": "3caacade05",
-   "updated": "2026-12-11",
+   "v": "d0ad1d03cb",
+   "updated": "2026-12-12",
    "path": "latest/quantum/index.json"
   },
   {
@@ -473,11 +473,11 @@
   {
    "id": "sundaram",
    "name": "Sundaram Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 40,
    "funds": 269,
-   "v": "05eb1339be",
-   "updated": "2026-12-09",
+   "v": "027061c4a6",
+   "updated": "2026-12-12",
    "path": "latest/sundaram/index.json"
   },
   {
@@ -523,21 +523,21 @@
   {
    "id": "union",
    "name": "Union Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 32,
    "funds": 148,
-   "v": "9ea8ca3d1c",
-   "updated": "2026-12-04",
+   "v": "038c9fab2f",
+   "updated": "2026-12-12",
    "path": "latest/union/index.json"
   },
   {
    "id": "uti",
    "name": "UTI Mutual Fund",
-   "month": "2026-10",
-   "schemes": 85,
-   "funds": 411,
-   "v": "859a0e5b51",
-   "updated": "2026-12-04",
+   "month": "2026-11",
+   "schemes": 87,
+   "funds": 417,
+   "v": "597c03dc9c",
+   "updated": "2026-12-12",
    "path": "latest/uti/index.json"
   },
   {
@@ -553,11 +553,11 @@
   {
    "id": "whiteoak-capital",
    "name": "WhiteOak Capital Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 23,
    "funds": 82,
-   "v": "005374cd5b",
-   "updated": "2026-12-11",
+   "v": "ca78ddcac3",
+   "updated": "2026-12-12",
    "path": "latest/whiteoak-capital/index.json"
   },
   {
