@@ -1650,6 +1650,13 @@
           "type": "string"
          },
          "description": "Live funds of this fund house with no holdings here."
+        },
+        "fromEarlierMonth": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         },
+         "description": "Schemes kept from an earlier month because the fund house's newest month does not have them yet, as \"Name (YYYY-MM)\"."
         }
        },
        "required": [
@@ -1663,7 +1670,8 @@
         "status",
         "withoutAmfiCode",
         "totalOff",
-        "missing"
+        "missing",
+        "fromEarlierMonth"
        ]
       }
      },
