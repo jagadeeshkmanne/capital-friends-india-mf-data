@@ -65,6 +65,9 @@ async function fetchMonth(m, houses, opt, funds) {
   const liveCode = {};
   if (funds) { const isLive = A.liveCheck(funds); funds.forEach(function (f) { if (isLive(f)) liveCode[f.code] = 1; }); }
   const thin = funds ? AR.thinHouses(key, F.fhKey_(F.fhPrevMonth_(m)), function (c) { return !!liveCode[c]; }) : {};
+  // After the 10th every fund house has published the month: one that plain requests still did not find is tried in
+  // Chrome too (its page may now be filled in by a script, or turn plain requests away without saying so)
+  const due = Date.now() >= Date.UTC(m.y, m.m, 11);
   say('');
   say('Fetching ' + F.fhLabel_(m) + ' (' + houses.length + ' fund houses)');
   houses.forEach(function (h) {
@@ -82,7 +85,7 @@ async function fetchMonth(m, houses, opt, funds) {
     const open = r.status !== 'OK' && r.status !== 'SKIPPED';
     // Chrome is tried for a fund house that has a recipe, and for any other whose site refused the plain requests
     const refused = r.status === 'ERROR' || r.status === 'PARTIAL' || r.log.some(function (l) { return /could not be read|-> HTTP/.test(l); });
-    const chrome = open && opt.browser && (h.browser || refused);
+    const chrome = open && opt.browser && (h.browser || refused || due);
     if (chrome) later.push(h);
     if (r.status === 'SKIPPED') { if (opt.verbose) say('  ' + pad(h.name, 36) + 'already here (' + r.files + ' file(s))'); return; }
     say('  ' + pad(h.name, 36) + (r.status === 'OK' ? r.files + ' file(s)' : r.status === 'NOT_PUBLISHED' ? (r.log.some(function (l) { return /could not be read/.test(l); }) ? 'its page could not be read' : 'not on its site yet') : r.status === 'PARTIAL' ? 'part: ' + r.detail : 'could not be fetched: ' + r.detail) +

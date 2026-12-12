@@ -324,11 +324,12 @@
       "enabled": true,
       "site": "https://www.kotakmf.com/Information/forms-and-downloads",
       "format": "https://vatseelabs-s3.kotakmf.com/FormsDownloads/Portfolios/{*}/ConsolidatedSEBIPortfolio{Month}{YYYY}.xlsx",
+      "browser": "page",
       "page": "https://www.kotakmf.com/api/kotakapi/forms/user/getsubheaderList/417?option=51&pagination=1&pageSize=60&pageNumber=1 BASE:https://vatseelabs-s3.kotakmf.com",
       "names": {
         "KGI": "Kotak Gilt Fund -Investment"
       },
-      "note": "One workbook, a sheet per scheme (about 120); the folder changes every month, so the list comes from its API. The list gives each file as \"FormsDownloads/Portfolios/<folder>/<file>\", and the folder can hold a comma (\"...-November-30,-2026\")."
+      "note": "One workbook, a sheet per scheme (about 120); the folder changes every month, so the list comes from its API. The list gives each file as \"FormsDownloads/Portfolios/<folder>/<file>\", and the folder can hold a comma (\"...-November-30,-2026\"). Since December 2026 plain requests no longer find the links, so the page is read in Chrome."
     },
     {
       "id": "lakshya",
@@ -492,6 +493,7 @@
       "enabled": true,
       "site": "https://www.sbimf.com/portfolios",
       "format": "https://www.sbimf.com/docs/default-source/scheme-portfolios/all-schemes-monthly-portfolio---as-on-{Dth}-{month}-{YYYY}{*}.xlsx",
+      "browser": "page",
       "page": "https://www.sbimf.com/portfolios",
       "names": {
         "CRIIBXSDLIndexJune34": "SBI Crisil - IBX SDL Index - June 2034 Index Fund",
@@ -507,7 +509,7 @@
         "SFMP- Series 60": "SBI Fixed Maturity Plan (FMP) - Series 60",
         "SFMP- Series 61": "SBI Fixed Maturity Plan (FMP) - Series 61"
       },
-      "note": "One workbook, a sheet per scheme. From November 2026 the name can carry extra characters after the year."
+      "note": "One workbook, a sheet per scheme. From November 2026 the name can carry extra characters after the year. Since December 2026 plain requests no longer find the links, so the page is read in Chrome."
     },
     {
       "id": "shriram",

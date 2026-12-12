@@ -42,6 +42,8 @@ npm run month
 git add -A && git commit -m "Add Nov 2026 holdings" && git push
 ```
 
+Or just `./month.sh`: it gets what GitHub has published, runs the tests, runs `npm run month`, then commits and pushes what is new. It takes the same choices, e.g. `./month.sh --house=sbi`.
+
 `npm run month` can be run as often as you like. A file that is already there is not fetched again, a fund house whose month is already saved is left alone, one that has not published yet is picked up by the next run, and at the end it says which fund houses are still missing. One whose saved month has clearly fewer funds than its month before (under 90%: its files were still coming in when it was read) is downloaded again on every run until it is complete; a read that is no better changes nothing.
 
 ```bash
@@ -70,7 +72,7 @@ and run `npm run month` again. Whatever is in the folder is read, whoever put it
 
 The same run also works on GitHub's own machines, so nobody's laptop is needed for most fund houses. [`.github/workflows/monthly.yml`](.github/workflows/monthly.yml) runs it every morning from the 2nd to the 16th of each month, commits whatever is new and lets GitHub Pages publish it. The **Run workflow** button on the [Actions page](../../actions) starts it at any other time, for any month or a few fund houses.
 
-Some fund house sites refuse requests that come from a data centre. For those, run `npm run month` on your own machine and push; the two ways can be mixed freely, because unchanged data is never rewritten and a smaller read never replaces a fuller one.
+Some fund house sites refuse requests that come from a data centre. For those, run `./month.sh` on your own machine (it also pushes); from the 11th the GitHub run fails, so GitHub emails you, while a fund house is still on an older month ([`src/missing.js`](src/missing.js)); the two ways can be mixed freely, because unchanged data is never rewritten and a smaller read never replaces a fuller one.
 
 GitHub Pages serves the `docs/` folder of the `main` branch: **Settings → Pages → Deploy from a branch → `main` / `docs`**.
 

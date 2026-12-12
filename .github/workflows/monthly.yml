@@ -69,3 +69,6 @@ jobs:
           git commit -m "Update holdings data"
           git pull --rebase
           git push
+      - name: Fund houses still missing after the 10th
+        # fails, so GitHub emails you, when a fund house is still on an older month after the 10th: run ./month.sh on your Mac
+        run: node src/missing.js
