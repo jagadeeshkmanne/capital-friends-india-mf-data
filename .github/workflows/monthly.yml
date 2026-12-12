@@ -46,7 +46,7 @@ jobs:
           HOUSES: ${{ inputs.houses }}
           REFETCH: ${{ inputs.refetch }}
         run: |
-          args=(--headless)
+          args=(--headless --verbose)
           if [[ "$MONTH" =~ ^[0-9]{4}-[0-9]{2}$ ]]; then args+=("$MONTH"); fi
           if [[ "$HOUSES" =~ ^[a-z0-9,-]+$ ]]; then args+=("--house=$HOUSES"); fi
           if [[ "$REFETCH" == "true" ]]; then args+=(--refetch); fi

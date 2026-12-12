@@ -15,10 +15,10 @@
       "name": "Abakkus Mutual Fund",
       "enabled": true,
       "site": "https://www.abakkusmf.com/statutory-disclosures.html",
-      "format": "https://www.abakkusmf.com/uploads/Abakkus_MF_{Month}_{DD}_{YYYY}_{*}.xls",
+      "format": "https://www.abakkusmf.com/uploads/Abakkus_MF_{Month}_{DD}_{YYYY}_{*}.xls | https://www.abakkusmf.com/uploads/{*}Monthly_Portfolio_{DD}_{Mon}_{*}.xls",
       "page": "https://www.abakkusmf.com/statutory-disclosures.html",
       "browser": "page",
-      "note": "One workbook for all schemes. The page is filled in by a script, so it is read in the browser."
+      "note": "One workbook for all schemes. The page is filled in by a script, so it is read in the browser. From November 2026 it is \"Final_Monthly_Portfolio_30_Nov_<id>.xls\", with no year: the file's own date is checked."
     },
     {
       "id": "aditya-birla-sun-life",
@@ -104,13 +104,13 @@
       "name": "Baroda BNP Paribas Mutual Fund",
       "enabled": true,
       "site": "https://www.barodabnpparibasmf.in/downloads/monthly-portfolio-scheme",
-      "format": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_{DD}-{MM}-{YYYY}_{*}.xls",
+      "format": "https://www.barodabnpparibasmf.in/assets/download_documents/BOBBNPMF_Monthly_Portfolio_{DD}-{MM}-{YYYY}_{*}.xls | https://www.barodabnpparibasmf.in/assets/download_documents/Monthly_Portfolio_BOBBNPMF_{Dth}_{Mon}_{*}.xls",
       "page": "https://www.barodabnpparibasmf.in/downloads/monthly-portfolio-scheme",
       "names": {
         "T0ME43": "Baroda BNP Paribas Income Plus Arbitrage Active FOF",
         "T0ME48": "Baroda BNP Paribas Best-in-Class Strategy Fund"
       },
-      "note": "One workbook for all schemes (an .xlsx named .xls); its link ends in a document number."
+      "note": "One workbook for all schemes (an .xlsx named .xls); its link ends in a document number. From November 2026 it is \"Monthly_Portfolio_BOBBNPMF_30th_Nov_<number>.xls\", with no year: the file's own date is checked."
     },
     {
       "id": "canara-robeco",
@@ -324,11 +324,11 @@
       "enabled": true,
       "site": "https://www.kotakmf.com/Information/forms-and-downloads",
       "format": "https://vatseelabs-s3.kotakmf.com/FormsDownloads/Portfolios/{*}/ConsolidatedSEBIPortfolio{Month}{YYYY}.xlsx",
-      "page": "https://www.kotakmf.com/api/kotakapi/forms/user/getsubheaderList/417?option=51&pagination=1&pageSize=60&pageNumber=1 BASE:https://vatseelabs-s3.kotakmf.com/FormsDownloads",
+      "page": "https://www.kotakmf.com/api/kotakapi/forms/user/getsubheaderList/417?option=51&pagination=1&pageSize=60&pageNumber=1 BASE:https://vatseelabs-s3.kotakmf.com",
       "names": {
         "KGI": "Kotak Gilt Fund -Investment"
       },
-      "note": "One workbook, a sheet per scheme (about 120); the folder changes every month, so the list comes from its API."
+      "note": "One workbook, a sheet per scheme (about 120); the folder changes every month, so the list comes from its API. The list gives each file as \"FormsDownloads/Portfolios/<folder>/<file>\", and the folder can hold a comma (\"...-November-30,-2026\")."
     },
     {
       "id": "lakshya",
@@ -491,7 +491,7 @@
       "name": "SBI Mutual Fund",
       "enabled": true,
       "site": "https://www.sbimf.com/portfolios",
-      "format": "https://www.sbimf.com/docs/default-source/scheme-portfolios/all-schemes-monthly-portfolio---as-on-{Dth}-{month}-{YYYY}.xlsx",
+      "format": "https://www.sbimf.com/docs/default-source/scheme-portfolios/all-schemes-monthly-portfolio---as-on-{Dth}-{month}-{YYYY}{*}.xlsx",
       "page": "https://www.sbimf.com/portfolios",
       "names": {
         "CRIIBXSDLIndexJune34": "SBI Crisil - IBX SDL Index - June 2034 Index Fund",
@@ -507,7 +507,7 @@
         "SFMP- Series 60": "SBI Fixed Maturity Plan (FMP) - Series 60",
         "SFMP- Series 61": "SBI Fixed Maturity Plan (FMP) - Series 61"
       },
-      "note": "One workbook, a sheet per scheme."
+      "note": "One workbook, a sheet per scheme. From November 2026 the name can carry extra characters after the year."
     },
     {
       "id": "shriram",
@@ -595,9 +595,9 @@
       "name": "UTI Mutual Fund",
       "enabled": true,
       "site": "https://www.utimf.com/downloads/consolidate-all-portfolio-disclosure",
-      "format": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/{*}/uti_mf_scheme_portfolios_{DD}.{MM}.{YYYY}{*}.zip",
+      "format": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/{*}uti_mf_scheme_portfolios_{DD}.{MM}.{YYYY}{*}.zip",
       "page": "https://www.utimf.com/api/get-consolidate-portfolio-disclosure?year={YYYY}&month={Month}",
-      "note": "A zip a month; one sheet in it holds every scheme, one under another; the zip's link comes from a JSON list."
+      "note": "A zip a month; one sheet in it holds every scheme, one under another; the zip's link comes from a JSON list. The name can start with \"fw_\" (November 2026)."
     },
     {
       "id": "wealth-company",

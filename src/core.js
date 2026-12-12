@@ -112,7 +112,9 @@ function fhTryMonth_(s, m, R) {
       if (fhOver_(R)) { out.cut = true; return; }
       // The link's own title names the scheme only when the link carries the scheme's code. Otherwise it is the title of a
       // whole file ("Monthly portfolio"), and every scheme in the file would be given it: the sheet's own name comes first.
-      var got2 = fhFile_(L.url, { code: L.code, name: known ? known.name : L.code ? L.title : '', title: L.title }, s, key, R);
+      // a link that does not name the month and year (Baroda's "..._30th_Nov_21254.xls"): the file's own date must agree,
+      // so last year's file of the same month, still on the page, is not taken for this one
+      var got2 = fhFile_(L.url, { code: L.code, name: known ? known.name : L.code ? L.title : '', title: L.title, asOn: !fhMonthHit_(fhDecode_(L.url), m) }, s, key, R);
       if (!got2.ok) { if (!got2.missing) errors++; return; }
       seen[L.code || L.url] = 1;
       take(got2);

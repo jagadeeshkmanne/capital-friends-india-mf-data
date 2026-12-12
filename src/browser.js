@@ -54,7 +54,8 @@ async function antPick(page, nth, want) {
     const sel = document.querySelectorAll('.ant-select')[a.nth];
     if (!sel) return 'no dropdown';
     if (sel.textContent.trim() === a.want) return 'ok';
-    sel.querySelector('.ant-select-selector').dispatchEvent(new MouseEvent('mousedown', { bubbles: true }));
+    // Ant Design 6 (Jio, December 2026) has .ant-select-content where 5 had .ant-select-selector
+    (sel.querySelector('.ant-select-selector') || sel.querySelector('.ant-select-content') || sel).dispatchEvent(new MouseEvent('mousedown', { bubbles: true }));
     await wait(600);
     const dd = document.querySelector('.ant-select-dropdown:not(.ant-select-dropdown-hidden)');
     if (!dd) return 'did not open';
@@ -262,7 +263,8 @@ const RECIPES = {
     const url = sitePage(c);
     await open(page, url);
     await pick(page, 'Cbx_Category', 'Monthly');
-    await page.locator('input[value="View"], button:has-text("View"), a:has-text("View")').first().click({ timeout: 15000 });
+    // the button whose text is just "View": the site's menus also have "View/Modify KYC" links, hidden until opened
+    await page.locator('input[value="View"], button:text-is("View"), a:text-is("View")').first().click({ timeout: 15000 });
     await settle(page, 15000);
     return { html: await page.content(), url: url };
   },
@@ -314,7 +316,10 @@ async function start(opt) {
   try {
     const channel = process.env.MFDATA_BROWSER || 'chrome';   // "msedge" works too; "bundled" uses a browser Playwright installed itself
     const browser = await pw.chromium.launch(Object.assign({ headless: !!(opt && opt.headless) }, channel === 'bundled' ? {} : { channel: channel }));
-    const context = await browser.newContext({ acceptDownloads: true, viewport: { width: 1366, height: 900 } });
+    // without a window Chrome calls itself "HeadlessChrome", and some sites show such a browser nothing: it gives its usual name
+    let ua = '';
+    if (opt && opt.headless) { try { const p = await browser.newPage(); ua = (await p.evaluate(function () { return navigator.userAgent; })).replace(/HeadlessChrome/g, 'Chrome'); await p.close(); } catch (e) { ua = ''; } }
+    const context = await browser.newContext(Object.assign({ acceptDownloads: true, viewport: { width: 1366, height: 900 } }, ua ? { userAgent: ua } : {}));
     return { browser: browser, context: context, close: function () { return browser.close().catch(function () {}); } };
   } catch (e) { return { error: 'Chrome could not be started (' + String(e.message || e).split('\n')[0].slice(0, 120) + ')' }; }
 }
@@ -342,7 +347,7 @@ async function fetchHouse(session, h, m, dir, man) {
         if (have[F.fhSrcKey_(links[i].url)]) continue;
         const buf = await download(page, links[i].url), kind = F.fhSniff_(buf);
         if (!kind) continue;
-        keep(dir, man, { url: links[i].url, kind: kind, buf: buf, k: { code: links[i].code || '', title: links[i].title || '' }, via: 'browser' });
+        keep(dir, man, { url: links[i].url, kind: kind, buf: buf, k: { code: links[i].code || '', title: links[i].title || '', asOn: !F.fhMonthHit_(F.fhDecode_(links[i].url), m) }, via: 'browser' });
         have[F.fhSrcKey_(links[i].url)] = 1;
         got++;
       }
