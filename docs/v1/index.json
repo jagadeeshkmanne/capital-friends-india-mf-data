@@ -5,14 +5,14 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "9531eda115",
- "updated": "2026-12-11",
+ "version": "90761db897",
+ "updated": "2026-12-12",
  "counts": {
   "fundHouses": 52,
   "schemes": 2183,
-  "funds": 9351,
+  "funds": 9350,
   "stocks": 2195,
-  "liveFundsCovered": 98.4
+  "liveFundsCovered": 98.3
  },
  "months": [
   {
@@ -33,11 +33,11 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "7c94511a2c"
+   "v": "39842d6bef"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
-   "v": "2e37e1a1bd"
+   "v": "d8668acb34"
   },
   "stocks": {
    "path": "latest/stocks.json",
@@ -45,7 +45,7 @@
   },
   "fundIsins": {
    "path": "latest/fund-isins.json",
-   "v": "baf1dcc514"
+   "v": "5e5574653a"
   }
  },
  "coverage": "coverage.json",
@@ -76,8 +76,8 @@
    "month": "2026-11",
    "schemes": 107,
    "funds": 401,
-   "v": "3ad8b73a0c",
-   "updated": "2026-12-11",
+   "v": "d26760d946",
+   "updated": "2026-12-12",
    "path": "latest/aditya-birla-sun-life/index.json"
   },
   {
@@ -265,9 +265,9 @@
    "name": "Invesco Mutual Fund",
    "month": "2026-11",
    "schemes": 51,
-   "funds": 253,
-   "v": "1f7ad2bdb4",
-   "updated": "2026-12-11",
+   "funds": 252,
+   "v": "ab580727b9",
+   "updated": "2026-12-12",
    "path": "latest/invesco/index.json"
   },
   {
