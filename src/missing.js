@@ -16,5 +16,5 @@ const late = cov.fundHouses.filter(function (h) { return h.month && h.month < wa
 if (!late.length) { console.log('Every fund house is in for ' + want + '.'); process.exit(0); }
 const msg = late.length + ' fund house(s) not in for ' + want + ' yet: ' + late.join(', ') + '.';
 if (now.getUTCDate() <= 10) { console.log(msg + ' They have until the 10th.'); process.exit(0); }
-console.log('::error title=Run ./month.sh on your Mac::' + msg + ' Their sites may refuse GitHub\'s computers: run ./month.sh on your Mac.');
+console.log('::error title=Run ./month.sh on your Mac::' + msg + ' Their sites may refuse GitHub\'s computers. On your Mac, in Terminal:  cd ~/Desktop/capital-friends-india-mf-data && ./month.sh');
 process.exit(1);
