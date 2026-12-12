@@ -5,20 +5,20 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "c44179a5ed",
+ "version": "153f3eee5d",
  "updated": "2026-12-12",
  "counts": {
   "fundHouses": 52,
-  "schemes": 2193,
-  "funds": 9359,
+  "schemes": 2195,
+  "funds": 9367,
   "stocks": 2195,
-  "liveFundsCovered": 98.4
+  "liveFundsCovered": 98.5
  },
  "months": [
   {
    "month": "2026-11",
-   "fundHouses": 50,
-   "schemes": 1940,
+   "fundHouses": 52,
+   "schemes": 2179,
    "schemesPath": "2026-11/schemes.json",
    "holdingsPath": "2026-11/holdings.csv.gz"
   },
@@ -33,15 +33,15 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "4e7217aa66"
+   "v": "ed772c70eb"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
-   "v": "071ecf560b"
+   "v": "79b54b40f2"
   },
   "stocks": {
    "path": "latest/stocks.json",
-   "v": "648148a2db"
+   "v": "445b1deec8"
   },
   "fundIsins": {
    "path": "latest/fund-isins.json",
@@ -76,7 +76,7 @@
    "month": "2026-11",
    "schemes": 107,
    "funds": 401,
-   "v": "d26760d946",
+   "v": "bcc84e52ae",
    "updated": "2026-12-12",
    "path": "latest/aditya-birla-sun-life/index.json"
   },
@@ -96,8 +96,8 @@
    "month": "2026-11",
    "schemes": 87,
    "funds": 394,
-   "v": "9f49903b0f",
-   "updated": "2026-12-09",
+   "v": "e725dba8ee",
+   "updated": "2026-12-12",
    "path": "latest/axis/index.json"
   },
   {
@@ -196,7 +196,7 @@
    "month": "2026-11",
    "schemes": 77,
    "funds": 300,
-   "v": "2f0fc930fa",
+   "v": "4646165a6e",
    "updated": "2026-12-12",
    "path": "latest/edelweiss/index.json"
   },
@@ -206,8 +206,8 @@
    "month": "2026-11",
    "schemes": 41,
    "funds": 216,
-   "v": "a4c0a47392",
-   "updated": "2026-12-09",
+   "v": "d3668e5a37",
+   "updated": "2026-12-12",
    "path": "latest/franklin-templeton/index.json"
   },
   {
@@ -216,8 +216,8 @@
    "month": "2026-11",
    "schemes": 63,
    "funds": 217,
-   "v": "d5123c2dc9",
-   "updated": "2026-12-11",
+   "v": "c9535898f2",
+   "updated": "2026-12-12",
    "path": "latest/groww/index.json"
   },
   {
@@ -303,11 +303,11 @@
   {
    "id": "kotak-mahindra",
    "name": "Kotak Mahindra Mutual Fund",
-   "month": "2026-10",
-   "schemes": 121,
-   "funds": 445,
-   "v": "80353ab4d5",
-   "updated": "2026-12-09",
+   "month": "2026-11",
+   "schemes": 123,
+   "funds": 453,
+   "v": "4c0e1c11c9",
+   "updated": "2026-12-12",
    "path": "latest/kotak-mahindra/index.json"
   },
   {
@@ -406,8 +406,8 @@
    "month": "2026-11",
    "schemes": 26,
    "funds": 199,
-   "v": "4de8cf3efc",
-   "updated": "2026-12-09",
+   "v": "56d7dcb853",
+   "updated": "2026-12-12",
    "path": "latest/pgim-india/index.json"
   },
   {
@@ -436,7 +436,7 @@
    "month": "2026-11",
    "schemes": 14,
    "funds": 43,
-   "v": "d0ad1d03cb",
+   "v": "6d44286466",
    "updated": "2026-12-12",
    "path": "latest/quantum/index.json"
   },
@@ -453,11 +453,11 @@
   {
    "id": "sbi",
    "name": "SBI Mutual Fund",
-   "month": "2026-10",
+   "month": "2026-11",
    "schemes": 118,
    "funds": 462,
-   "v": "44b2ed4b0f",
-   "updated": "2026-12-04",
+   "v": "31a86f7f64",
+   "updated": "2026-12-12",
    "path": "latest/sbi/index.json"
   },
   {
