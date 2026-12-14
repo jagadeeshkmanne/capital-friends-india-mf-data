@@ -1,4 +1,4 @@
-{"total":{"liveFunds":8912,"withHoldings":8776,"percent":98.5},"marketCapList":"Jan-Jun 2026","fundHouses":[
+{"total":{"liveFunds":8911,"withHoldings":8775,"percent":98.5},"marketCapList":"Jan-Jun 2026","fundHouses":[
 {"id":"360-one","name":"360 ONE Mutual Fund","month":"2026-11","schemes":12,"liveFunds":45,"withHoldings":45,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"ask","name":"ASK MUTUAL FUND","month":"","schemes":0,"liveFunds":7,"withHoldings":0,"percent":0,"status":"No rule yet","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":["ASK Liquid Fund"]},
 {"id":"abakkus","name":"Abakkus Mutual Fund","month":"2026-11","schemes":4,"liveFunds":19,"withHoldings":19,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
@@ -31,7 +31,7 @@
 {"id":"lic","name":"LIC Mutual Fund","month":"2026-11","schemes":43,"liveFunds":220,"withHoldings":220,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"lakshya","name":"Lakshya Mutual Fund","month":"","schemes":0,"liveFunds":2,"withHoldings":0,"percent":0,"status":"No rule yet","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":["LAKSHYA OVERNIGHT FUND"]},
 {"id":"mahindra-manulife","name":"Mahindra Manulife Mutual Fund","month":"2026-11","schemes":27,"liveFunds":120,"withHoldings":120,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
-{"id":"mirae-asset","name":"Mirae Asset Mutual Fund","month":"2026-11","schemes":100,"liveFunds":286,"withHoldings":284,"percent":99.3,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":["Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund"]},
+{"id":"mirae-asset","name":"Mirae Asset Mutual Fund","month":"2026-11","schemes":100,"liveFunds":285,"withHoldings":283,"percent":99.3,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":["Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund"]},
 {"id":"monarch","name":"Monarch Mutual Fund","month":"2026-11","schemes":1,"liveFunds":3,"withHoldings":3,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"motilal-oswal","name":"Motilal Oswal Mutual Fund","month":"2026-11","schemes":98,"liveFunds":231,"withHoldings":231,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":["Motilal Oswal Asset Allocation FOF- C (2026-10)"],"missing":[]},
 {"id":"nj","name":"NJ Mutual Fund","month":"2026-11","schemes":7,"liveFunds":25,"withHoldings":25,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
