@@ -1,4 +1,4 @@
-{"total":{"liveFunds":8911,"withHoldings":8775,"percent":98.5},"marketCapList":"Jan-Jun 2026","fundHouses":[
+{"total":{"liveFunds":8917,"withHoldings":8775,"percent":98.4},"marketCapList":"Jan-Jun 2026","fundHouses":[
 {"id":"360-one","name":"360 ONE Mutual Fund","month":"2026-11","schemes":12,"liveFunds":45,"withHoldings":45,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"ask","name":"ASK MUTUAL FUND","month":"","schemes":0,"liveFunds":7,"withHoldings":0,"percent":0,"status":"No rule yet","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":["ASK Liquid Fund"]},
 {"id":"abakkus","name":"Abakkus Mutual Fund","month":"2026-11","schemes":4,"liveFunds":19,"withHoldings":19,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
@@ -6,8 +6,8 @@
 {"id":"alphagrep","name":"AlphaGrep Mutual Fund","month":"","schemes":0,"liveFunds":12,"withHoldings":0,"percent":0,"status":"No data yet","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":["ALPHAGREP LIQUID OMNI FOF","AlphaGrep Flexi Cap Fund","AlphaGrep Multi Asset Allocation Fund"]},
 {"id":"angel-one","name":"Angel One Mutual Fund","month":"2026-11","schemes":11,"liveFunds":16,"withHoldings":16,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"axis","name":"Axis Mutual Fund","month":"2026-11","schemes":87,"liveFunds":387,"withHoldings":387,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
-{"id":"bajaj-finserv","name":"Bajaj Finserv Mutual Fund","month":"2026-11","schemes":25,"liveFunds":108,"withHoldings":108,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
-{"id":"bandhan","name":"Bandhan Mutual Fund","month":"2026-11","schemes":77,"liveFunds":407,"withHoldings":407,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":["Bandhan Multi-Factor Fund (96.64%)"],"fromEarlierMonth":[],"missing":[]},
+{"id":"bajaj-finserv","name":"Bajaj Finserv Mutual Fund","month":"2026-11","schemes":25,"liveFunds":112,"withHoldings":108,"percent":96.4,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":["Bajaj Finserv Business Cycle Fund"]},
+{"id":"bandhan","name":"Bandhan Mutual Fund","month":"2026-11","schemes":77,"liveFunds":409,"withHoldings":407,"percent":99.5,"status":"OK","withoutAmfiCode":[],"totalOff":["Bandhan Multi-Factor Fund (96.64%)"],"fromEarlierMonth":[],"missing":["Bandhan Nifty Commodities Index Fund"]},
 {"id":"bank-of-india","name":"Bank of India Mutual Fund","month":"2026-11","schemes":25,"liveFunds":138,"withHoldings":138,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":["Bank Of India Arbitrage Fund (2026-10)"],"missing":[]},
 {"id":"baroda-bnp-paribas","name":"Baroda BNP Paribas Mutual Fund","month":"2026-11","schemes":47,"liveFunds":243,"withHoldings":243,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"canara-robeco","name":"Canara Robeco Mutual Fund","month":"2026-11","schemes":27,"liveFunds":134,"withHoldings":130,"percent":97,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":["Canara Robeco Arbitrage Fund"]},

@@ -5,14 +5,14 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "153f3eee5d",
- "updated": "2026-12-12",
+ "version": "e1b683f1d5",
+ "updated": "2026-12-16",
  "counts": {
   "fundHouses": 52,
   "schemes": 2195,
   "funds": 9367,
   "stocks": 2195,
-  "liveFundsCovered": 98.5
+  "liveFundsCovered": 98.4
  },
  "months": [
   {
@@ -33,7 +33,7 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "ed772c70eb"
+   "v": "765135885c"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
@@ -45,7 +45,7 @@
   },
   "fundIsins": {
    "path": "latest/fund-isins.json",
-   "v": "5e5574653a"
+   "v": "6248f9f0e2"
   }
  },
  "coverage": "coverage.json",
@@ -106,8 +106,8 @@
    "month": "2026-11",
    "schemes": 25,
    "funds": 108,
-   "v": "757445127c",
-   "updated": "2026-12-12",
+   "v": "f684986b3a",
+   "updated": "2026-12-16",
    "path": "latest/bajaj-finserv/index.json"
   },
   {
@@ -306,8 +306,8 @@
    "month": "2026-11",
    "schemes": 123,
    "funds": 453,
-   "v": "4c0e1c11c9",
-   "updated": "2026-12-12",
+   "v": "d87a818314",
+   "updated": "2026-12-16",
    "path": "latest/kotak-mahindra/index.json"
   },
   {
