@@ -5,12 +5,12 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "e1b683f1d5",
+ "version": "8d01dca56c",
  "updated": "2026-12-16",
  "counts": {
   "fundHouses": 52,
   "schemes": 2195,
-  "funds": 9367,
+  "funds": 9352,
   "stocks": 2195,
   "liveFundsCovered": 98.4
  },
@@ -33,11 +33,11 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "765135885c"
+   "v": "b3a0267023"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
-   "v": "79b54b40f2"
+   "v": "b60c9b6197"
   },
   "stocks": {
    "path": "latest/stocks.json",
@@ -45,7 +45,7 @@
   },
   "fundIsins": {
    "path": "latest/fund-isins.json",
-   "v": "6248f9f0e2"
+   "v": "ac33466ee0"
   }
  },
  "coverage": "coverage.json",
@@ -475,9 +475,9 @@
    "name": "Sundaram Mutual Fund",
    "month": "2026-11",
    "schemes": 40,
-   "funds": 269,
-   "v": "027061c4a6",
-   "updated": "2026-12-12",
+   "funds": 254,
+   "v": "7aad68ff72",
+   "updated": "2026-12-16",
    "path": "latest/sundaram/index.json"
   },
   {

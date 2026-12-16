@@ -1,4 +1,4 @@
-{"total":{"liveFunds":8917,"withHoldings":8775,"percent":98.4},"marketCapList":"Jan-Jun 2026","fundHouses":[
+{"total":{"liveFunds":8902,"withHoldings":8760,"percent":98.4},"marketCapList":"Jan-Jun 2026","fundHouses":[
 {"id":"360-one","name":"360 ONE Mutual Fund","month":"2026-11","schemes":12,"liveFunds":45,"withHoldings":45,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"ask","name":"ASK MUTUAL FUND","month":"","schemes":0,"liveFunds":7,"withHoldings":0,"percent":0,"status":"No rule yet","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":["ASK Liquid Fund"]},
 {"id":"abakkus","name":"Abakkus Mutual Fund","month":"2026-11","schemes":4,"liveFunds":19,"withHoldings":19,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
@@ -44,7 +44,7 @@
 {"id":"sbi","name":"SBI Mutual Fund","month":"2026-11","schemes":118,"liveFunds":466,"withHoldings":462,"percent":99.1,"status":"OK","withoutAmfiCode":["SBI Resurgent India Opportunities Scheme"],"totalOff":[],"fromEarlierMonth":["SBI Fixed Maturity Plan (FMP) - Series 53 (2026-10)","SBI Fixed Maturity Plan (FMP) - Series 54 (2026-10)"],"missing":["SBI BSE India Defence ETF FOF"]},
 {"id":"samco","name":"Samco Mutual Fund","month":"2026-11","schemes":14,"liveFunds":31,"withHoldings":31,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"shriram","name":"Shriram Mutual Fund","month":"2026-11","schemes":11,"liveFunds":39,"withHoldings":39,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
-{"id":"sundaram","name":"Sundaram Mutual Fund","month":"2026-11","schemes":40,"liveFunds":176,"withHoldings":176,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":["Sundaram Long Term Micro Cap Tax Advantage Fund Series III (2026-10)"],"missing":[]},
+{"id":"sundaram","name":"Sundaram Mutual Fund","month":"2026-11","schemes":40,"liveFunds":161,"withHoldings":161,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":["Sundaram Long Term Micro Cap Tax Advantage Fund Series III (2026-10)"],"missing":[]},
 {"id":"tata","name":"Tata Mutual Fund","month":"2026-11","schemes":68,"liveFunds":363,"withHoldings":363,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"taurus","name":"Taurus Mutual Fund","month":"2026-11","schemes":8,"liveFunds":34,"withHoldings":34,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
 {"id":"wealth-company","name":"The Wealth Company Mutual Fund","month":"2026-11","schemes":12,"liveFunds":49,"withHoldings":49,"percent":100,"status":"OK","withoutAmfiCode":[],"totalOff":[],"fromEarlierMonth":[],"missing":[]},
