@@ -3,7 +3,7 @@
  *
  *   NPS Trust   every NPS scheme with its latest NAV      -> docs/v1/nps/prices.json, and a line a day in docs/v1/nps/<year>.json
  *   NSDL        every bond in demat form: interest rate,  -> docs/v1/bonds/<two characters>.json and docs/v1/bonds/index.json
- *               how often it pays, face value, maturity
+ *               how often it pays, face value, maturity   docs/v1/bonds/companies.json to search by name
  *
  * A bond's file is characters 4 and 5 of its ISIN: INE148I07QX7 is in 14.json. So an app reads one small file, not all of them.
  *
@@ -116,6 +116,16 @@ function publishBonds(all, on, V1) {
   isins.forEach(i => { (files[fileOf(i)] = files[fileOf(i)] || []).push(i); });
   let changed = 0;
   Object.keys(files).forEach(k => { if (put(path.join(dir, k + '.json'), '{"bonds":{\n' + files[k].map(i => '"' + i + '":' + JSON.stringify(all[i])).join(',\n') + '\n},"credit":' + JSON.stringify(CREDIT) + '}\n')) changed++; });
+  // the companies with bonds still running, to search by name: [name, the first 7 characters of its ISINs, how many bonds]
+  const by = {};
+  isins.forEach(i => {
+    const b = all[i], k = i.slice(0, 7);
+    if (b.matures && b.matures < on) return;
+    const c = by[k] || (by[k] = { name: b.name, issued: '', n: 0 });
+    c.n++; if ((b.issued || '') > c.issued) { c.name = b.name; c.issued = b.issued; }   // a company that changed its name goes by the new one
+  });
+  const rows = Object.keys(by).map(k => [by[k].name, k, by[k].n]).sort((a, b) => (a[0] + a[1] < b[0] + b[1] ? -1 : 1));
+  if (put(path.join(dir, 'companies.json'), '{"companies":[\n' + rows.map(r => JSON.stringify(r)).join(',\n') + '\n],"credit":' + JSON.stringify(CREDIT) + '}\n')) changed++;
   if (put(path.join(dir, 'index.json'), JSON.stringify({ on: on, bonds: isins.length, how: 'A bond is in the file named by characters 4 and 5 of its ISIN: INE148I07QX7 is in 14.json', files: Object.keys(files).sort().map(k => ({ file: k + '.json', bonds: files[k].length })), source: NSDL_PAGE, credit: CREDIT }) + '\n')) changed++;
   return { on: on, bonds: isins.length, changed: changed };
 }

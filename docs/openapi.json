@@ -671,6 +671,27 @@
      }
     }
    }
+  },
+  "/bonds/companies.json": {
+   "get": {
+    "tags": [
+     "Bonds"
+    ],
+    "summary": "Companies with bonds, to search by name",
+    "description": "Each company as `[name, the first 7 characters of its ISINs, how many bonds are still running]`. Then open the company's file: characters 4 and 5.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/BondCompanies"
+        }
+       }
+      }
+     }
+    }
+   }
   }
  },
  "components": {
@@ -2018,6 +2039,32 @@
      "source": {
       "type": "string",
       "description": "Where it was read from."
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show with the data."
+     }
+    }
+   },
+   "BondCompanies": {
+    "type": "object",
+    "required": [
+     "companies",
+     "credit"
+    ],
+    "properties": {
+     "companies": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "description": "Name, ISIN start, number of bonds.",
+       "items": {
+        "type": [
+         "string",
+         "integer"
+        ]
+       }
+      }
      },
      "credit": {
       "type": "string",

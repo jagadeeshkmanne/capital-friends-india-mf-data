@@ -115,6 +115,7 @@ Beside the funds, two feeds that change every working day:
 | `/nps/prices.json` | Every NPS scheme of every pension fund with its latest price (NAV): Tier I and II, equity, corporate, government and the rest |
 | `/nps/{year}.json` | The prices of a year, day by day |
 | `/bonds/{two characters}.json` | Bonds by ISIN: company, interest rate, how often it pays, face value, maturity date |
+| `/bonds/companies.json` | Every company with bonds, and how its ISINs start: to search by name |
 | `/bonds/index.json` | The date of the list and the files |
 
 A bond's file is characters 4 and 5 of its ISIN, so an app reads one small file:

@@ -43,8 +43,9 @@ const many = Object.assign({}, bonds); for (let i = 0; i < 20500; i++) many['INE
 const all = {}; Object.keys(many).forEach(k => { all[k.length === 12 ? k : k + '0'] = many[k]; });
 ok(D.publishBonds(all, '2026-12-30', V1).bonds, 20504); ok(json('bonds/14.json').bonds.INE148I07QX7.rate, 10.03); ok(json('bonds/index.json').on, '2026-12-30');
 ok(json('bonds/index.json').files.reduce((s, f) => s + f.bonds, 0), 20504);
-const more = Object.assign({}, all, { INE148I07QY5: { name: 'NEW', matures: '2031-01-01' } }), r = D.publishBonds(more, '2026-12-31', V1);
-ok([r.bonds, r.changed], [20505, 2], 'one new bond changes its file and the index only');
+const more = Object.assign({}, all, { INE148I07QY5: { name: 'OLD NAME LIMITED', matures: '2031-01-01', issued: '2020-01-01' } }), r = D.publishBonds(more, '2026-12-31', V1);
+ok([r.bonds, r.changed], [20505, 3], 'one new bond changes its file, its company\'s count and the index only');
+ok(json('bonds/companies.json').companies.filter(c => c[1] === 'INE148I' || c[1] === 'INE000A'), [['SAMPLE FINANCE LIMITED', 'INE148I', 2]], 'a company, by its newest name; one whose bonds have all ended is not there');
 assert.throws(() => D.publishBonds(all, '2026-12-30', V1), /older/); assert.throws(() => D.publishBonds(bonds, '2027-01-01', V1), /only 4 bonds/); n += 2;
 ok(json('bonds/index.json').bonds, 20505);
 
