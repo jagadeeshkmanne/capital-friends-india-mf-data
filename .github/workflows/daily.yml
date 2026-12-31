@@ -1,0 +1,43 @@
+# NPS prices and bond details: reads the two public lists (src/daily.js) and publishes what is new.
+# It runs by itself every morning from Monday to Saturday, and from the "Run workflow" button on the Actions page at any time.
+name: Daily data
+
+on:
+  schedule:
+    - cron: '45 2 * * 1-6'   # 08:15 in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-data        # never at the same time as the monthly run
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node test/daily.test.js
+      - name: Read and publish
+        id: read
+        continue-on-error: true
+        run: node src/daily.js
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs/v1/nps docs/v1/bonds
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Update NPS prices and bonds"
+          git pull --rebase
+          git push
+      - name: A list could not be read
+        # fails, so GitHub emails you; what was published before stays
+        if: steps.read.outcome == 'failure'
+        run: exit 1

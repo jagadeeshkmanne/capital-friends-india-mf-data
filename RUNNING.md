@@ -76,6 +76,18 @@ Some fund house sites refuse requests that come from a data centre. For those, r
 
 GitHub Pages serves the `docs/` folder of the `main` branch: **Settings → Pages → Deploy from a branch → `main` / `docs`**.
 
+## NPS prices and bonds, every working day
+
+`npm run daily` (`src/daily.js`) reads two public lists and publishes them under `docs/v1/nps` and `docs/v1/bonds`. GitHub runs it every morning from Monday to Saturday (`.github/workflows/daily.yml`), or from the "Run workflow" button.
+
+```bash
+npm run daily                                   # both
+npm run daily -- --only=nps                     # one of them: nps or bonds
+npm run daily -- --bonds-file=list.xls          # from a list you downloaded (--nps-file= the same way)
+```
+
+A list that looks cut short, has other columns, or is older than the one published changes nothing: the last good one stays, and the run fails so GitHub emails you.
+
 ## When a fund house changes its site
 
 Sooner or later a fund house renames its files or rebuilds its site, and its line in the run says "could not be fetched". The fix is almost always one entry in [`fund-houses.json`](fund-houses.json):

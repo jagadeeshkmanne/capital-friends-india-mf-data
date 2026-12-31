@@ -15,7 +15,7 @@ Every data file carries the same line in its `credit` field.
 ## What the licence covers
 
 The holdings themselves are facts that each fund house publishes in its monthly portfolio disclosure, and the fund
-names, codes and ISINs are from AMFI. This licence covers what this project adds: collecting them every month,
+names, codes and ISINs are from AMFI. NPS prices are published by NPS Trust, and the details of bonds by NSDL. This licence covers what this project adds: collecting them every month,
 reading and checking them, matching them to AMFI's funds, and the way they are arranged here.
 
 ## No warranty

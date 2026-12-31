@@ -3,7 +3,7 @@
  "info": {
   "title": "Capital Friends - India mutual fund data",
   "version": "1.0.0",
-  "description": "What every Indian mutual fund holds, read every month from the fund houses' own portfolio disclosures.\n\nThe \"API\" is a set of plain files on GitHub Pages: read-only, no key, no sign-up, readable from any site. Start at `/index.json`. Look a fund up by its AMFI code (which never changes); a scheme's own address is its name and changes if the fund is renamed.\n\n\"Latest\" is each fund house's newest month, so files can be for different months for a few days at the start of a month. Every file states its month.\n\nEvery list carries a mark, `v`, for each thing it points to. A mark changes only when that file's content changes, so an app can keep what it has and fetch only what moved.",
+  "description": "What every Indian mutual fund holds, read every month from the fund houses' own portfolio disclosures.\n\nThe \"API\" is a set of plain files on GitHub Pages: read-only, no key, no sign-up, readable from any site. Start at `/index.json`. Look a fund up by its AMFI code (which never changes); a scheme's own address is its name and changes if the fund is renamed.\n\n\"Latest\" is each fund house's newest month, so files can be for different months for a few days at the start of a month. Every file states its month.\n\nEvery list carries a mark, `v`, for each thing it points to. A mark changes only when that file's content changes, so an app can keep what it has and fetch only what moved.\n\nBeside the funds: `/nps/...` has the price of every NPS scheme, and `/bonds/...` the interest rate and maturity date of bonds by ISIN.",
   "license": {
    "name": "Data: CC BY 4.0 - credit \"Data: Capital Friends (capitalfriends.in)\"",
    "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -41,6 +41,14 @@
   {
    "name": "Months",
    "description": "A whole month in two files."
+  },
+  {
+   "name": "NPS",
+   "description": "Every NPS scheme with its price (NAV), each working day. From NPS Trust."
+  },
+  {
+   "name": "Bonds",
+   "description": "A bond's interest rate, payout, face value and maturity date, by its ISIN. From NSDL's list of debt instruments."
   }
  ],
  "paths": {
@@ -551,6 +559,117 @@
       "example": "2026-10"
      }
     ]
+   }
+  },
+  "/nps/prices.json": {
+   "get": {
+    "tags": [
+     "NPS"
+    ],
+    "summary": "Every NPS scheme with its latest price",
+    "description": "All ten pension funds: Tier I and Tier II, equity, corporate, government and the other schemes. Updated every working day.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/NpsPrices"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/nps/{year}.json": {
+   "get": {
+    "tags": [
+     "NPS"
+    ],
+    "summary": "A year of NPS prices, day by day",
+    "description": "The days, and for each scheme its price on each of them, in the same order. Kept since 30 December 2026.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/NpsYear"
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "year",
+      "in": "path",
+      "required": true,
+      "description": "The year.",
+      "schema": {
+       "type": "integer"
+      },
+      "example": 2026
+     }
+    ]
+   }
+  },
+  "/bonds/{file}.json": {
+   "get": {
+    "tags": [
+     "Bonds"
+    ],
+    "summary": "Bonds by ISIN",
+    "description": "The file is characters 4 and 5 of the ISIN: `INE148I07QX7` is in `14.json`. Bonds still running, and those that ended since the start of last year.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Bonds"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No bond has these two characters."
+     }
+    },
+    "parameters": [
+     {
+      "name": "file",
+      "in": "path",
+      "required": true,
+      "description": "Characters 4 and 5 of the ISIN.",
+      "schema": {
+       "type": "string"
+      },
+      "example": "14"
+     }
+    ]
+   }
+  },
+  "/bonds/index.json": {
+   "get": {
+    "tags": [
+     "Bonds"
+    ],
+    "summary": "The bond files",
+    "description": "The date of the list, how many bonds it has, and the files.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/BondIndex"
+        }
+       }
+      }
+     }
+    }
    }
   }
  },
@@ -1686,6 +1805,225 @@
      "fundHouses",
      "credit"
     ]
+   },
+   "NpsScheme": {
+    "type": "object",
+    "required": [
+     "id",
+     "fund",
+     "name",
+     "nav",
+     "on"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "The scheme's code at NPS Trust.",
+      "pattern": "^SM\\d{6}$"
+     },
+     "fund": {
+      "type": "string",
+      "description": "The pension fund."
+     },
+     "name": {
+      "type": "string",
+      "description": "The scheme, with its tier and plan."
+     },
+     "nav": {
+      "type": "number",
+      "description": "The price of one unit, in rupees."
+     },
+     "on": {
+      "type": "string",
+      "description": "The day of the price.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     }
+    }
+   },
+   "NpsPrices": {
+    "type": "object",
+    "required": [
+     "on",
+     "schemes",
+     "source",
+     "credit"
+    ],
+    "properties": {
+     "on": {
+      "type": "string",
+      "description": "The latest day in the list.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "schemes": {
+      "type": "array",
+      "items": {
+       "$ref": "#/components/schemas/NpsScheme"
+      }
+     },
+     "source": {
+      "type": "string",
+      "description": "Where it was read from."
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show with the data."
+     }
+    }
+   },
+   "NpsYear": {
+    "type": "object",
+    "required": [
+     "year",
+     "days",
+     "navs",
+     "credit"
+    ],
+    "properties": {
+     "year": {
+      "type": "integer"
+     },
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      }
+     },
+     "navs": {
+      "type": "object",
+      "description": "Scheme code -> its price on each of the days; null where it had none.",
+      "additionalProperties": {
+       "type": "array",
+       "items": {
+        "type": [
+         "number",
+         "null"
+        ]
+       }
+      }
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show with the data."
+     }
+    }
+   },
+   "Bond": {
+    "type": "object",
+    "required": [
+     "name"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "The company."
+     },
+     "rate": {
+      "type": "number",
+      "description": "Interest, % a year. Missing when it is not a plain number (linked to an index, reset, or not given)."
+     },
+     "pays": {
+      "type": "string",
+      "description": "How often interest is paid.",
+      "enum": [
+       "Monthly",
+       "Quarterly",
+       "Half-yearly",
+       "Yearly",
+       "At maturity"
+      ]
+     },
+     "matures": {
+      "type": "string",
+      "description": "The maturity date.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "perpetual": {
+      "type": "boolean",
+      "description": "True for a bond without a maturity date."
+     },
+     "face": {
+      "type": "number",
+      "description": "The face value of one bond, in rupees."
+     },
+     "issued": {
+      "type": "string",
+      "description": "The date of allotment.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     }
+    }
+   },
+   "Bonds": {
+    "type": "object",
+    "required": [
+     "bonds",
+     "credit"
+    ],
+    "properties": {
+     "bonds": {
+      "type": "object",
+      "description": "ISIN -> the bond.",
+      "additionalProperties": {
+       "$ref": "#/components/schemas/Bond"
+      }
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show with the data."
+     }
+    }
+   },
+   "BondIndex": {
+    "type": "object",
+    "required": [
+     "on",
+     "bonds",
+     "how",
+     "files",
+     "source",
+     "credit"
+    ],
+    "properties": {
+     "on": {
+      "type": "string",
+      "description": "The date of NSDL's list.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "bonds": {
+      "type": "integer",
+      "description": "How many bonds."
+     },
+     "how": {
+      "type": "string",
+      "description": "How to find the file of a bond."
+     },
+     "files": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "file",
+        "bonds"
+       ],
+       "properties": {
+        "file": {
+         "type": "string"
+        },
+        "bonds": {
+         "type": "integer"
+        }
+       }
+      }
+     },
+     "source": {
+      "type": "string",
+      "description": "Where it was read from."
+     },
+     "credit": {
+      "type": "string",
+      "description": "The credit to show with the data."
+     }
+    }
    }
   }
  }

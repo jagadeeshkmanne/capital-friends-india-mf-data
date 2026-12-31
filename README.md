@@ -21,6 +21,7 @@ As of December 2026: **52 fund houses, 2,166 schemes, 9,313 AMFI fund codes** â€
 - [What you get](#what-you-get)
 - [Use it in one minute](#use-it-in-one-minute)
 - [The files](#the-files)
+- [NPS prices and bonds](#nps-prices-and-bonds)
 - [What one scheme looks like](#what-one-scheme-looks-like)
 - [Keeping a copy up to date](#keeping-a-copy-up-to-date)
 - [Coverage and quality](#coverage-and-quality)
@@ -104,6 +105,27 @@ Beside them, at the top of the site: [`/api/`](https://jagadeeshkmanne.github.io
 "Latest" is each fund's most recent month, the way a package's "latest" is its newest version. Fund houses publish on different days in the first ten days of a month, so for a few days some are a month ahead of others, and a fund house's files can come in a few at a time: a fund its newest month does not have yet keeps the month before, as long as AMFI still lists it. Every file states its month.
 
 A scheme's address is its name (`ppfas/parag-parikh-flexi-cap-fund`), so it changes if the fund is renamed. An AMFI code never changes: use the code to find a fund, and the address it gives you to fetch the scheme.
+
+## NPS prices and bonds
+
+Beside the funds, two feeds that change every working day:
+
+| File | What it is |
+| --- | --- |
+| `/nps/prices.json` | Every NPS scheme of every pension fund with its latest price (NAV): Tier I and II, equity, corporate, government and the rest |
+| `/nps/{year}.json` | The prices of a year, day by day |
+| `/bonds/{two characters}.json` | Bonds by ISIN: company, interest rate, how often it pays, face value, maturity date |
+| `/bonds/index.json` | The date of the list and the files |
+
+A bond's file is characters 4 and 5 of its ISIN, so an app reads one small file:
+
+```js
+const isin = 'INE148I07QX7';
+const { bonds } = await fetch(`${BASE}/bonds/${isin.slice(3, 5)}.json`).then(r => r.json());
+bonds[isin];   // { name: 'SAMMAAN CAPITAL LIMITED', rate: 10.03, pays: 'Monthly', matures: '2030-11-09', face: 571.42, issued: '2023-11-09' }
+```
+
+About 30,000 bonds in demat form, all with a maturity date or marked `perpetual`. About one in four has no `rate`: it is linked to an index, reset from time to time, or not in the list. There is no market price here: a bond's price is on the holder's own demat statement.
 
 ## What one scheme looks like
 
@@ -208,8 +230,10 @@ Everything here is made by one command, `npm run month`, which anyone can run: i
 - Holdings: each fund house's monthly portfolio disclosure, published on its own website as SEBI requires.
 - Fund names, codes and ISINs: [AMFI](https://www.amfiindia.com)'s daily NAV file.
 - Large, mid and small cap: AMFI's half-yearly categorisation of stocks.
+- NPS prices: [NPS Trust](https://npstrust.org.in)'s daily list of scheme NAVs.
+- Bonds: [NSDL's list of debt instruments](https://nsdl.com/resources/data/detailed-list-debt-instruments), which SEBI asked the depositories to give the public free of charge. NSDL compiles it from what the issuers send: check with the issuer before relying on a detail.
 
-This is information, not advice. It is provided as it is, with no promise that it is complete or correct. Before acting on a number, check it against the fund house's own document, linked as `source` in every scheme file. This project is not connected to AMFI, SEBI or any fund house.
+This is information, not advice. It is provided as it is, with no promise that it is complete or correct. Before acting on a number, check it against the fund house's own document, linked as `source` in every scheme file. This project is not connected to AMFI, SEBI, NPS Trust, NSDL or any fund house.
 
 ## Licence and credit
 

@@ -11,7 +11,8 @@ let n = 0;
 function check(v, s, at) {
   if (s.$ref) return check(v, spec.components.schemas[s.$ref.replace('#/components/schemas/', '')], at);
   const kind = Array.isArray(v) ? 'array' : v === null ? 'null' : Number.isInteger(v) ? 'integer' : typeof v;
-  if (s.type && !(s.type === kind || (s.type === 'number' && kind === 'integer'))) return at + ': is ' + kind + ', described as ' + s.type;
+  const types = [].concat(s.type || []);   // one, or a list such as ["number", "null"]
+  if (types.length && !types.some(t => t === kind || (t === 'number' && kind === 'integer'))) return at + ': is ' + kind + ', described as ' + types.join(' or ');
   if (s.enum && s.enum.indexOf(v) < 0) return at + ': "' + v + '" is not one of ' + s.enum.join(', ');
   if (s.pattern && !new RegExp(s.pattern).test(v)) return at + ': "' + v + '" does not look like ' + s.pattern;
   if (kind === 'array' && s.items) { for (let i = 0; i < v.length; i++) { const e = check(v[i], s.items, at + '[' + i + ']'); if (e) return e; } }
