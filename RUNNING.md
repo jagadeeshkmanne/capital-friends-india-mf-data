@@ -164,3 +164,7 @@ This project is built so that anyone can keep it going:
 3. Once a month, after the 10th: let the workflow run, or `npm install && npm run month`, then commit and push.
 
 There is no server, no database, no account and no secret key. If a fund house's rule breaks, the section above is all there is to it.
+
+## RBI and SEBI news
+
+`npm run news` (`src/news.js`) reads the two official feeds and adds what can matter to a family to `docs/v1/news/latest.json`. GitHub runs it six times a day from Monday to Saturday (`.github/workflows/news.yml`). It prints each release it added. If one feed cannot be read, the other is still used. When SEBI's cannot be read the run fails, so GitHub emails you; RBI's has answered "not found" since 1 January 2027, so that alone does not fail the run.

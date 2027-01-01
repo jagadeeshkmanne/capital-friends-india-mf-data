@@ -12,7 +12,8 @@
     "fetch": "node src/month.js --only=fetch",
     "build": "node src/month.js --only=build",
     "daily": "node src/daily.js",
-    "test": "node test/reader.test.js && node test/parts.test.js && node test/pipeline.test.js && node test/daily.test.js && node test/api.test.js",
+    "news": "node src/news.js",
+    "test": "node test/reader.test.js && node test/parts.test.js && node test/pipeline.test.js && node test/daily.test.js && node test/news.test.js && node test/api.test.js",
     "test:browser": "node test/browser.test.js"
   },
   "dependencies": {

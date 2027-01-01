@@ -1,0 +1,43 @@
+# RBI and SEBI news: reads the two official feeds (src/news.js) and publishes what can matter to a family.
+# It runs by itself six times a day from Monday to Saturday, and from the "Run workflow" button on the Actions page at any time.
+name: News
+
+on:
+  schedule:
+    - cron: '0 4,7,10,13,15,17 * * 1-6'   # 9:30 am, 12:30, 3:30, 6:30, 8:30 and 10:30 pm in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-data        # never at the same time as the monthly or the daily run
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node test/news.test.js
+      - name: Read and publish
+        id: read
+        continue-on-error: true
+        run: node src/news.js
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs/v1/news
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Update RBI and SEBI news"
+          git pull --rebase
+          git push
+      - name: A feed could not be read
+        # fails, so GitHub emails you; what was published before stays
+        if: steps.read.outcome == 'failure'
+        run: exit 1

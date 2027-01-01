@@ -49,6 +49,10 @@
   {
    "name": "Bonds",
    "description": "A bond's interest rate, payout, face value and maturity date, by its ISIN. From NSDL's list of debt instruments."
+  },
+  {
+   "name": "News",
+   "description": "RBI and SEBI releases for families who invest"
   }
  ],
  "paths": {
@@ -686,6 +690,27 @@
        "application/json": {
         "schema": {
          "$ref": "#/components/schemas/BondCompanies"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/news/latest.json": {
+   "get": {
+    "tags": [
+     "News"
+    ],
+    "summary": "RBI's and SEBI's releases that can matter to a family",
+    "description": "The last 90 days, read six times a day from the two official feeds: gold bond prices, action against banks, rate decisions, SEBI orders that name a company, and warnings. Titles and links only; what a release says is on its own page.",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/News"
         }
        }
       }
@@ -2069,6 +2094,168 @@
      "credit": {
       "type": "string",
       "description": "The credit to show with the data."
+     }
+    }
+   },
+   "News": {
+    "type": "object",
+    "required": [
+     "days",
+     "read",
+     "items",
+     "note",
+     "sources"
+    ],
+    "properties": {
+     "days": {
+      "type": "integer",
+      "description": "How many days back it goes"
+     },
+     "read": {
+      "type": "object",
+      "required": [
+       "rbi",
+       "sebi"
+      ],
+      "description": "The last day each feed could be read; empty when it never could",
+      "properties": {
+       "rbi": {
+        "type": "string"
+       },
+       "sebi": {
+        "type": "string"
+       }
+      }
+     },
+     "items": {
+      "type": "array",
+      "description": "The newest first",
+      "items": {
+       "$ref": "#/components/schemas/NewsItem"
+      }
+     },
+     "note": {
+      "type": "string"
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   },
+   "NewsItem": {
+    "type": "object",
+    "description": "One release. `kind` says which of the other facts it has.",
+    "required": [
+     "id",
+     "by",
+     "on",
+     "kind",
+     "title",
+     "url"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^(rbi|sebi)-\\d+$"
+     },
+     "by": {
+      "type": "string",
+      "enum": [
+       "RBI",
+       "SEBI"
+      ]
+     },
+     "on": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "The day it came out"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "gold",
+       "bank",
+       "rate",
+       "savings",
+       "order",
+       "caution",
+       "rule"
+      ],
+      "description": "gold: a government gold bond's redemption price. bank: RBI against a bank or a finance company. rate: the repo rate decision. savings: the interest of RBI's floating rate savings bonds. order: a SEBI order that names a company. caution: a SEBI warning. rule: a SEBI circular on funds, demat accounts or nominees"
+     },
+     "title": {
+      "type": "string",
+      "description": "As RBI or SEBI wrote it"
+     },
+     "url": {
+      "type": "string",
+      "description": "The release on rbi.org.in or sebi.gov.in"
+     },
+     "series": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2} [IVX]+$"
+      },
+      "description": "gold: the series, such as 2018-19 IV"
+     },
+     "what": {
+      "type": "string",
+      "enum": [
+       "final",
+       "early"
+      ],
+      "description": "gold: the final or an early redemption"
+     },
+     "price": {
+      "type": "number",
+      "description": "gold: rupees a gram"
+     },
+     "due": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "gold: the day it is paid"
+     },
+     "act": {
+      "type": "string",
+      "enum": [
+       "fined",
+       "limits",
+       "closed",
+       "lifted"
+      ],
+      "description": "bank: fined, limits on taking money out, licence cancelled, limits removed"
+     },
+     "name": {
+      "type": "string",
+      "description": "bank: who it is about"
+     },
+     "names": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "order: every company it names"
+     },
+     "repo": {
+      "type": "number",
+      "description": "rate: the repo rate, percent"
+     },
+     "move": {
+      "type": "string",
+      "enum": [
+       "up",
+       "down",
+       "same"
+      ],
+      "description": "rate: what was decided"
+     },
+     "rate": {
+      "type": "number",
+      "description": "savings: the interest, percent a year"
      }
     }
    }

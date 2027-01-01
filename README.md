@@ -22,6 +22,7 @@ As of December 2026: **52 fund houses, 2,166 schemes, 9,313 AMFI fund codes** â€
 - [Use it in one minute](#use-it-in-one-minute)
 - [The files](#the-files)
 - [NPS prices and bonds](#nps-prices-and-bonds)
+- [RBI and SEBI news](#rbi-and-sebi-news)
 - [What one scheme looks like](#what-one-scheme-looks-like)
 - [Keeping a copy up to date](#keeping-a-copy-up-to-date)
 - [Coverage and quality](#coverage-and-quality)
@@ -127,6 +128,21 @@ bonds[isin];   // { name: 'SAMMAAN CAPITAL LIMITED', rate: 10.03, pays: 'Monthly
 ```
 
 About 30,000 bonds in demat form, all with a maturity date or marked `perpetual`. About one in four has no `rate`: it is linked to an index, reset from time to time, or not in the list. There is no market price here: a bond's price is on the holder's own demat statement.
+
+## RBI and SEBI news
+
+`/news/latest.json` has the releases of the last 90 days that can matter to a family, the newest first, read six times a day from the official feeds of [RBI](https://rbi.org.in/pressreleases_rss.xml) and [SEBI](https://www.sebi.gov.in/rss.html):
+
+| `kind` | What it is | Facts beside the title, the day and the link |
+|---|---|---|
+| `gold` | RBI's price for a government gold bond (SGB), final or early redemption | `series`, `what`, `price`, `due` |
+| `bank` | RBI against a bank or a finance company | `act` (fined, limits, closed, lifted), `name` |
+| `rate` | RBI's rate decision | `repo`, `move` (up, down, same) |
+| `savings` | The interest of RBI's Floating Rate Savings Bonds | `rate` |
+| `order` | A SEBI order that names a company | `names` |
+| `caution`, `rule` | A SEBI warning; a SEBI circular on funds, demat accounts or nominees | |
+
+`read` has the last day each feed could be read. (RBI's feed has answered "not found" since 1 January 2027; it is asked again at every run.) Auctions, statistics and recoveries from persons are left out. Only titles, days, links and these few facts are kept: the titles are RBI's and SEBI's, and what a release says is on its own page.
 
 ## What one scheme looks like
 
