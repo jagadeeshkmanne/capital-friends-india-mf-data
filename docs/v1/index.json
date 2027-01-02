@@ -5,14 +5,14 @@
  "docs": "https://github.com/jagadeeshkmanne/capital-friends-india-mf-data#readme",
  "licence": "CC BY 4.0",
  "credit": "Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0",
- "version": "8d01dca56c",
- "updated": "2026-12-16",
+ "version": "e18abdd8bc",
+ "updated": "2027-01-02",
  "counts": {
   "fundHouses": 52,
-  "schemes": 2195,
-  "funds": 9352,
+  "schemes": 2192,
+  "funds": 9338,
   "stocks": 2195,
-  "liveFundsCovered": 98.4
+  "liveFundsCovered": 97.6
  },
  "months": [
   {
@@ -33,19 +33,19 @@
  "lists": {
   "schemes": {
    "path": "latest/schemes.json",
-   "v": "b3a0267023"
+   "v": "00485542f9"
   },
   "amfiCodes": {
    "path": "latest/amfi-codes.json",
-   "v": "b60c9b6197"
+   "v": "cee2210bcc"
   },
   "stocks": {
    "path": "latest/stocks.json",
-   "v": "445b1deec8"
+   "v": "a547cd493f"
   },
   "fundIsins": {
    "path": "latest/fund-isins.json",
-   "v": "ac33466ee0"
+   "v": "95b2cafe38"
   }
  },
  "coverage": "coverage.json",
@@ -75,9 +75,9 @@
    "name": "Aditya Birla Sun Life Mutual Fund",
    "month": "2026-11",
    "schemes": 107,
-   "funds": 401,
-   "v": "bcc84e52ae",
-   "updated": "2026-12-12",
+   "funds": 402,
+   "v": "8a906ba19b",
+   "updated": "2027-01-02",
    "path": "latest/aditya-birla-sun-life/index.json"
   },
   {
@@ -126,8 +126,8 @@
    "month": "2026-11",
    "schemes": 25,
    "funds": 144,
-   "v": "7639619be1",
-   "updated": "2026-12-11",
+   "v": "fe243be180",
+   "updated": "2027-01-02",
    "path": "latest/bank-of-india/index.json"
   },
   {
@@ -186,8 +186,8 @@
    "month": "2026-11",
    "schemes": 92,
    "funds": 359,
-   "v": "c8df618ea8",
-   "updated": "2026-12-09",
+   "v": "52db9f55d6",
+   "updated": "2027-01-02",
    "path": "latest/dsp/index.json"
   },
   {
@@ -246,8 +246,8 @@
    "month": "2026-11",
    "schemes": 45,
    "funds": 232,
-   "v": "5b32e0aa38",
-   "updated": "2026-12-08",
+   "v": "a0ce60c890",
+   "updated": "2027-01-02",
    "path": "latest/hsbc/index.json"
   },
   {
@@ -256,8 +256,8 @@
    "month": "2026-11",
    "schemes": 151,
    "funds": 715,
-   "v": "b3428d31b7",
-   "updated": "2026-12-11",
+   "v": "b299419989",
+   "updated": "2027-01-02",
    "path": "latest/icici-prudential/index.json"
   },
   {
@@ -306,8 +306,8 @@
    "month": "2026-11",
    "schemes": 123,
    "funds": 453,
-   "v": "d87a818314",
-   "updated": "2026-12-16",
+   "v": "7bac0baa24",
+   "updated": "2027-01-02",
    "path": "latest/kotak-mahindra/index.json"
   },
   {
@@ -345,19 +345,19 @@
    "name": "Monarch Mutual Fund",
    "month": "2026-11",
    "schemes": 1,
-   "funds": 4,
-   "v": "64cba1d77f",
-   "updated": "2026-12-07",
+   "funds": 5,
+   "v": "3992a42603",
+   "updated": "2027-01-02",
    "path": "latest/monarch/index.json"
   },
   {
    "id": "motilal-oswal",
    "name": "Motilal Oswal Mutual Fund",
    "month": "2026-11",
-   "schemes": 98,
-   "funds": 231,
-   "v": "5c1117da71",
-   "updated": "2026-12-11",
+   "schemes": 97,
+   "funds": 229,
+   "v": "71be3d34b4",
+   "updated": "2027-01-02",
    "path": "latest/motilal-oswal/index.json"
   },
   {
@@ -405,9 +405,9 @@
    "name": "PGIM India Mutual Fund",
    "month": "2026-11",
    "schemes": 26,
-   "funds": 199,
-   "v": "56d7dcb853",
-   "updated": "2026-12-12",
+   "funds": 194,
+   "v": "ce55bd7a78",
+   "updated": "2027-01-02",
    "path": "latest/pgim-india/index.json"
   },
   {
@@ -426,8 +426,8 @@
    "month": "2026-11",
    "schemes": 35,
    "funds": 149,
-   "v": "5dc3af9caf",
-   "updated": "2026-12-09",
+   "v": "1333dcdab3",
+   "updated": "2027-01-02",
    "path": "latest/quant/index.json"
   },
   {
@@ -454,10 +454,10 @@
    "id": "sbi",
    "name": "SBI Mutual Fund",
    "month": "2026-11",
-   "schemes": 118,
-   "funds": 462,
-   "v": "31a86f7f64",
-   "updated": "2026-12-12",
+   "schemes": 117,
+   "funds": 458,
+   "v": "de040f5841",
+   "updated": "2027-01-02",
    "path": "latest/sbi/index.json"
   },
   {
@@ -466,18 +466,18 @@
    "month": "2026-11",
    "schemes": 11,
    "funds": 39,
-   "v": "fdf1607679",
-   "updated": "2026-12-08",
+   "v": "723cec359d",
+   "updated": "2027-01-02",
    "path": "latest/shriram/index.json"
   },
   {
    "id": "sundaram",
    "name": "Sundaram Mutual Fund",
    "month": "2026-11",
-   "schemes": 40,
-   "funds": 254,
-   "v": "7aad68ff72",
-   "updated": "2026-12-16",
+   "schemes": 39,
+   "funds": 249,
+   "v": "554f9edc04",
+   "updated": "2027-01-02",
    "path": "latest/sundaram/index.json"
   },
   {
@@ -536,8 +536,8 @@
    "month": "2026-11",
    "schemes": 87,
    "funds": 417,
-   "v": "597c03dc9c",
-   "updated": "2026-12-12",
+   "v": "e8a8fee8f4",
+   "updated": "2027-01-02",
    "path": "latest/uti/index.json"
   },
   {
@@ -566,8 +566,8 @@
    "month": "2026-11",
    "schemes": 25,
    "funds": 25,
-   "v": "539d7e8aeb",
-   "updated": "2026-12-09",
+   "v": "a4e62eb16e",
+   "updated": "2027-01-02",
    "path": "latest/zerodha-case/index.json"
   }
  ]
