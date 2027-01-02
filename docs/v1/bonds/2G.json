@@ -45,6 +45,7 @@
 "INE2GDJ08039":{"name":"KRVVY VENTURES PRIVATE LIMITED","rate":0.001,"pays":"At maturity","matures":"2027-03-01","face":100000,"issued":"2026-09-01"},
 "INE2GE708015":{"name":"SUNVIBE ENERGY PRIVATE LIMITED","rate":9,"pays":"Yearly","matures":"2027-09-29","face":1000,"issued":"2026-03-30"},
 "INE2GE708023":{"name":"SUNVIBE ENERGY PRIVATE LIMITED","rate":9,"pays":"Yearly","matures":"2027-10-08","face":1000,"issued":"2026-04-08"},
+"INE2GE807015":{"name":"SUPERHEALTH HOSPITALS PRIVATE LIMITED","rate":13.55,"pays":"Monthly","matures":"2029-02-01","face":100000,"issued":"2026-09-28"},
 "INE2GE808013":{"name":"SUPERHEALTH HOSPITALS PRIVATE LIMITED","rate":0,"pays":"At maturity","matures":"2036-04-30","face":100,"issued":"2026-05-01"},
 "INE2GE808021":{"name":"SUPERHEALTH HOSPITALS PRIVATE LIMITED","rate":0,"pays":"At maturity","matures":"2036-05-23","face":100,"issued":"2026-05-29"},
 "INE2GE808039":{"name":"SUPERHEALTH HOSPITALS PRIVATE LIMITED","rate":0,"pays":"At maturity","matures":"2036-07-07","face":100,"issued":"2026-07-07"},

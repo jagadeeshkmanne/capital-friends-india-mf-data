@@ -33,6 +33,7 @@
 "INE1MCN07027":{"name":"APG GREEN HOMES PRIVATE LIMITED","rate":13.5,"pays":"Monthly","matures":"2029-07-09","face":100000,"issued":"2026-07-10"},
 "INE1MCV08010":{"name":"KAIRAMYA AVIATION PRIVATE LIMITED","rate":8,"perpetual":true,"face":10,"issued":"2026-02-18"},
 "INE1MCV08028":{"name":"KAIRAMYA AVIATION PRIVATE LIMITED","rate":8,"perpetual":true,"face":10,"issued":"2026-10-08"},
+"INE1MCV08036":{"name":"KAIRAMYA AVIATION PRIVATE LIMITED","rate":8,"perpetual":true,"face":10,"issued":"2026-10-08"},
 "INE1MD908015":{"name":"SMARTSOC SOLUTIONS PRIVATE LIMITED","rate":8,"pays":"Yearly","matures":"2032-11-27","face":300,"issued":"2025-11-28"},
 "INE1MDP07012":{"name":"CARRUM MOBILITY SOLUTIONS PRIVATE LIMITED","rate":13.5,"pays":"Monthly","matures":"2028-01-31","face":1000000,"issued":"2025-02-04"},
 "INE1MDP07020":{"name":"CARRUM MOBILITY SOLUTIONS PRIVATE LIMITED","rate":14,"pays":"Monthly","matures":"2028-05-30","face":1000000,"issued":"2024-10-01"},

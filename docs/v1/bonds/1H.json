@@ -106,6 +106,7 @@
 "INE1HG808011":{"name":"HEXA ENERGY MH7 PRIVATE LIMITED","rate":13,"pays":"Yearly","matures":"2032-09-06","face":100,"issued":"2025-09-07"},
 "INE1HH908018":{"name":"HEXA ENERGY MH1 PRIVATE LIMITED","rate":13,"pays":"Yearly","matures":"2032-03-29","face":100,"issued":"2025-03-30"},
 "INE1HHB08011":{"name":"HEXA ENERGY MH2 PRIVATE LIMITED","rate":13,"pays":"Yearly","matures":"2032-03-29","face":100,"issued":"2025-03-30"},
+"INE1HHE07017":{"name":"JSW REALTY PRIVATE LIMITED","rate":10.7,"pays":"Yearly","matures":"2032-04-26","face":100000,"issued":"2026-12-30"},
 "INE1HHU08011":{"name":"MANDANA PROPERTY DEVELOPERS PRIVATE LIMITED","rate":0.1,"pays":"At maturity","matures":"2050-05-16","face":100000,"issued":"2025-05-16"},
 "INE1HJ508014":{"name":"MAHANGA COMMERCIAL PROPERTIES PRIVATE LIMITED","rate":0.1,"pays":"At maturity","matures":"2050-05-16","face":100000,"issued":"2025-05-16"},
 "INE1HJ707012":{"name":"SRI SUDHA SESAMUM AGRO FOODS AND EXPORTS PRIVATE LIMITED","rate":18,"pays":"Monthly","matures":"2026-01-31","face":33333.33,"issued":"2024-09-20"},

@@ -30,6 +30,7 @@
 "INE2NME07013":{"name":"GENOVA FORGING & AUTOMATION PRIVATE LIMITED","rate":5.75,"pays":"Quarterly","matures":"2034-06-30","face":100,"issued":"2024-10-01"},
 "INE2NNH08012":{"name":"AZUREUS RENEWABLE POWER PRIVATE LIMITED","rate":10,"pays":"Yearly","matures":"2046-05-27","face":100,"issued":"2026-05-27"},
 "INE2NOM08010":{"name":"MAHAN TRANSMISSION LIMITED","rate":0.01,"pays":"At maturity","matures":"2056-10-31","face":100,"issued":"2026-10-31"},
+"INE2NOM08028":{"name":"MAHAN TRANSMISSION LIMITED","rate":0.001,"pays":"At maturity","matures":"2056-12-01","face":100,"issued":"2026-12-01"},
 "INE2NON07010":{"name":"SAPPHIRE INTER GLOBLE PRIVATE LIMITED","rate":14,"pays":"Quarterly","matures":"2033-12-23","face":100000,"issued":"2025-12-24"},
 "INE2NQ207015":{"name":"NCC URBAN HOMES PRIVATE LIMITED","rate":12,"pays":"Quarterly","matures":"2031-11-04","face":1000000,"issued":"2026-11-04"},
 "INE2NSE07010":{"name":"NINI SKILLUP PRIVATE LIMITED","rate":15.5,"pays":"Monthly","matures":"2028-10-31","face":1000000,"issued":"2026-05-12"},

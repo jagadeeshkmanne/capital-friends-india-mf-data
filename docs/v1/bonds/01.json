@@ -657,7 +657,6 @@
 "INE01WI07268":{"name":"INCRED CAPITAL FINANCIAL SERVICES LIMITED","matures":"2027-09-06","face":1000000,"issued":"2024-08-21"},
 "INE01WI07276":{"name":"INCRED CAPITAL FINANCIAL SERVICES LIMITED","pays":"At maturity","matures":"2027-11-29","face":1000000,"issued":"2024-08-30"},
 "INE01WI07284":{"name":"INCRED CAPITAL FINANCIAL SERVICES LIMITED","pays":"At maturity","matures":"2026-11-27","face":1000000,"issued":"2024-09-27"},
-"INE01WI07300":{"name":"INCRED CAPITAL FINANCIAL SERVICES LIMITED","pays":"At maturity","matures":"2026-12-18","face":1000000,"issued":"2024-10-18"},
 "INE01WI07318":{"name":"INCRED CAPITAL FINANCIAL SERVICES LIMITED","matures":"2027-11-18","face":100000,"issued":"2024-10-29"},
 "INE01WI07334":{"name":"INCRED CAPITAL FINANCIAL SERVICES LIMITED","pays":"At maturity","matures":"2030-02-01","face":1000000,"issued":"2024-11-19"},
 "INE01WI07342":{"name":"INCRED CAPITAL FINANCIAL SERVICES LIMITED","pays":"At maturity","matures":"2029-03-01","face":1000000,"issued":"2024-11-29"},
@@ -812,6 +811,5 @@
 "INE01ZK08703":{"name":"HEDGE FINANCE LTD","rate":11,"pays":"Monthly","matures":"2032-03-23","face":100000,"issued":"2026-09-23"},
 "INE01ZN07014":{"name":"TARC PROJECTS LIMITED","rate":12.75,"pays":"Monthly","matures":"2029-09-30","face":80952.4,"issued":"2024-09-27"},
 "INE01ZN07022":{"name":"TARC PROJECTS LIMITED","rate":12,"pays":"Quarterly","matures":"2030-06-30","face":100000,"issued":"2026-12-30"},
-"INE01ZN07030":{"name":"TARC PROJECTS LIMITED","rate":12,"pays":"Quarterly","matures":"2030-06-30","face":100000,"issued":"2026-12-30"},
-"INE01ZV08015":{"name":"DP WORLD COLD CHAIN LOGISTICS PRIVATE LIMITED","rate":0.01,"pays":"Yearly","matures":"2026-12-30","face":100000,"issued":"2024-03-19"}
+"INE01ZN07030":{"name":"TARC PROJECTS LIMITED","rate":12,"pays":"Quarterly","matures":"2030-06-30","face":100000,"issued":"2026-12-30"}
 },"credit":"Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0"}

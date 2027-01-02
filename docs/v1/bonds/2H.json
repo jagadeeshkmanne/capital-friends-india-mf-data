@@ -53,5 +53,6 @@
 "INE2HYT08040":{"name":"CARNIC COMMERCIAL OFFICE PRIVATE LIMITED","rate":10,"pays":"Monthly","matures":"2035-05-11","face":10,"issued":"2025-05-21"},
 "INE2HZ507015":{"name":"SHAMBHAVI SYNTHESIS PRIVATE LIMITED","rate":3.75,"pays":"Quarterly","matures":"2033-09-17","face":100,"issued":"2025-09-18"},
 "INE2HZE08015":{"name":"SUNKIND PHOTOVOLTAICS PRIVATE LIMITED","matures":"2036-07-09","face":1000,"issued":"2026-07-09"},
-"INE2HZL07012":{"name":"URBANRISE ICON ESTATES PRIVATE LIMITED","rate":16.35,"pays":"Monthly","matures":"2030-12-31","face":100000,"issued":"2026-01-22"}
+"INE2HZL07012":{"name":"URBANRISE ICON ESTATES PRIVATE LIMITED","rate":16.35,"pays":"Monthly","matures":"2030-12-31","face":100000,"issued":"2026-01-22"},
+"INE2HZL07020":{"name":"URBANRISE ICON ESTATES PRIVATE LIMITED","rate":16.35,"pays":"Monthly","matures":"2030-12-31","face":100000,"issued":"2027-01-15"}
 },"credit":"Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0"}

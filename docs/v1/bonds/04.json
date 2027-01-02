@@ -252,6 +252,7 @@
 "INE04D307254":{"name":"SUBHKIRAN CAPITAL LIMITED","pays":"Monthly","matures":"2031-05-23","face":1000,"issued":"2026-05-23"},
 "INE04D307262":{"name":"SUBHKIRAN CAPITAL LIMITED","rate":11,"pays":"Monthly","matures":"2031-09-19","face":1000,"issued":"2026-09-19"},
 "INE04D307270":{"name":"SUBHKIRAN CAPITAL LIMITED","pays":"Monthly","matures":"2031-07-31","face":1000,"issued":"2026-07-31"},
+"INE04D307288":{"name":"SUBHKIRAN CAPITAL LIMITED","rate":11,"pays":"Monthly","matures":"2031-11-29","face":1000,"issued":"2026-11-29"},
 "INE04DT08010":{"name":"GV ROAD PROJECTS PRIVATE LIMITED","rate":4,"pays":"Yearly","matures":"2029-08-04","face":10,"issued":"2019-08-05"},
 "INE04E508017":{"name":"ALLCHECKDEALS INDIA PRIVATE LIMITED","rate":0.0001,"pays":"At maturity","matures":"2028-07-05","face":100,"issued":"2018-07-06"},
 "INE04E508025":{"name":"ALLCHECKDEALS INDIA PRIVATE LIMITED","rate":0.0001,"pays":"At maturity","matures":"2027-01-08","face":100,"issued":"2017-01-09"},

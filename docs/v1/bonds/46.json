@@ -150,5 +150,6 @@
 "INE468V07436":{"name":"BLACKSOIL CAPITAL PRIVATE LIMITED","rate":10,"pays":"Quarterly","matures":"2029-05-03","face":100000,"issued":"2026-05-04"},
 "INE468V07444":{"name":"BLACKSOIL CAPITAL PRIVATE LIMITED","rate":10.8,"pays":"Half-yearly","matures":"2032-06-30","face":500000,"issued":"2026-08-03"},
 "INE468V07451":{"name":"BLACKSOIL CAPITAL PRIVATE LIMITED","rate":10,"pays":"Quarterly","matures":"2029-08-30","face":100000,"issued":"2026-08-31"},
-"INE468V07469":{"name":"BLACKSOIL CAPITAL PRIVATE LIMITED","rate":10,"pays":"Quarterly","matures":"2029-11-25","face":100000,"issued":"2026-11-26"}
+"INE468V07469":{"name":"BLACKSOIL CAPITAL PRIVATE LIMITED","rate":10,"pays":"Quarterly","matures":"2029-11-25","face":100000,"issued":"2026-11-26"},
+"INE468V07477":{"name":"BLACKSOIL CAPITAL PRIVATE LIMITED","rate":10.15,"pays":"Quarterly","matures":"2029-12-21","face":100000,"issued":"2026-12-22"}
 },"credit":"Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0"}

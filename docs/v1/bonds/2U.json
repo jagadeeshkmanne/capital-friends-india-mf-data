@@ -72,6 +72,7 @@
 "INE2URS08015":{"name":"LEPAKSHI KNOWLEDGE HUB PRIVATE LIMITED","rate":0.001,"pays":"Half-yearly","matures":"2036-02-26","face":10,"issued":"2026-03-25"},
 "INE2URV08019":{"name":"MORENA I SEZ TRANSMISSION LIMITED","rate":18.677,"matures":"2032-05-03","face":10,"issued":"2026-03-18"},
 "INE2URV08027":{"name":"MORENA I SEZ TRANSMISSION LIMITED","rate":18.677,"matures":"2032-05-03","face":10,"issued":"2026-03-18"},
+"INE2URV08035":{"name":"MORENA I SEZ TRANSMISSION LIMITED","rate":8,"matures":"2032-05-03","face":10,"issued":"2026-03-18"},
 "INE2USA07013":{"name":"BETTERCINESTUDIO PRIVATE LIMITED","rate":12,"pays":"At maturity","matures":"2028-11-13","face":10,"issued":"2026-05-13"},
 "INE2USA07021":{"name":"BETTERCINESTUDIO PRIVATE LIMITED","rate":12,"pays":"At maturity","matures":"2028-12-22","face":10,"issued":"2026-06-22"},
 "INE2USA07039":{"name":"BETTERCINESTUDIO PRIVATE LIMITED","rate":12,"pays":"At maturity","matures":"2028-02-19","face":10,"issued":"2026-11-19"},

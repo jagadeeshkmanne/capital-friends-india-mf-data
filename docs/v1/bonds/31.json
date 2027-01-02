@@ -79,6 +79,7 @@
 "INE31HY07032":{"name":"APOLLO FOOD & BEVERAGES PRIVATE LIMITED","rate":13.6,"pays":"Monthly","matures":"2028-12-03","face":1000000,"issued":"2026-12-03"},
 "INE31HY07040":{"name":"APOLLO FOOD & BEVERAGES PRIVATE LIMITED","rate":13.6,"pays":"Monthly","matures":"2028-12-17","face":1000000,"issued":"2026-12-17"},
 "INE31KJ08019":{"name":"ACQUAFRONT INFRASTRUCTURE PRIVATE LIMITED","rate":0.01,"pays":"Yearly","matures":"2031-11-13","face":100,"issued":"2026-11-14"},
+"INE31L708011":{"name":"INFERIGENCE QUOTIENT PRIVATE LIMITED","rate":0.01,"pays":"Yearly","matures":"2027-09-12","face":2475,"issued":"2025-09-12"},
 "INE31NX08014":{"name":"SURVEY2CONNECT PRIVATE LIMITED","matures":"2028-12-26","face":100,"issued":"2018-12-27"},
 "INE31QR08019":{"name":"HRV HEALTHCARE PRIVATE LIMITED","rate":0.001,"pays":"At maturity","matures":"2036-11-05","face":5040,"issued":"2026-11-06"},
 "INE31SN08014":{"name":"SENORES BIOLOGICS PRIVATE LIMITED","matures":"2031-03-30","face":50,"issued":"2026-03-31"},

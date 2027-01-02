@@ -68,6 +68,7 @@
 "INE33E607012":{"name":"SANYUKTA HORIZON INFRA PRIVATE LIMITED","rate":16,"pays":"Quarterly","matures":"2029-03-10","face":100000,"issued":"2026-12-10"},
 "INE33E607020":{"name":"SANYUKTA HORIZON INFRA PRIVATE LIMITED","rate":16,"pays":"Quarterly","matures":"2029-03-10","face":100000,"issued":"2026-12-10"},
 "INE33FQ08010":{"name":"TRANSGREENX ENERGY PRIVATE LIMITED","rate":8.4,"pays":"Yearly","matures":"2036-12-16","face":100000,"issued":"2026-12-16"},
+"INE33OF08015":{"name":"ICE STEEL 1 ENTERPRISES PRIVATE LIMITED","rate":0.01,"pays":"At maturity","matures":"2029-12-31","face":1000,"issued":"2024-08-29"},
 "INE33TQ07013":{"name":"9N9 VENTURES PRIVATE LIMITED","rate":13.2,"pays":"Monthly","matures":"2027-12-02","face":100000,"issued":"2026-11-27"},
 "INE33WE07013":{"name":"DYULOKA INFRA LAND DEVELOPERS PRIVATE LIMITED","matures":"2029-12-31","face":100000,"issued":"2026-12-28"},
 "INE33ZM08017":{"name":"LOGIX REALTORS PRIVATE LIMITED","matures":"2028-04-03","face":1000000,"issued":"2023-04-03"},

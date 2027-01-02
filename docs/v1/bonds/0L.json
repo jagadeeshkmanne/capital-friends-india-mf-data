@@ -492,7 +492,7 @@
 "INE0LWH07179":{"name":"CSA INVESTMENTS PRIVATE LIMITED","rate":14.2,"pays":"Monthly","matures":"2029-01-31","face":100000,"issued":"2026-12-01"},
 "INE0LWH07187":{"name":"CSA INVESTMENTS PRIVATE LIMITED","rate":14.43,"pays":"At maturity","matures":"2028-06-10","face":100000,"issued":"2026-12-11"},
 "INE0LWH07195":{"name":"CSA INVESTMENTS PRIVATE LIMITED","rate":14.5,"pays":"Monthly","matures":"2029-12-21","face":100000,"issued":"2026-12-22"},
-"INE0LWH07203":{"name":"CSA INVESTMENTS PRIVATE LIMITED","rate":12,"pays":"Monthly","matures":"2031-12-23","face":100000,"issued":"2026-12-24"},
+"INE0LWH07203":{"name":"CSA INVESTMENTS PRIVATE LIMITED","rate":12,"pays":"Monthly","matures":"2031-12-31","face":100000,"issued":"2027-01-01"},
 "INE0LWH08011":{"name":"CSA INVESTMENTS PRIVATE LIMITED","rate":17.46,"pays":"At maturity","matures":"2028-07-02","face":100000,"issued":"2024-07-03"},
 "INE0LWN08019":{"name":"PRESTIGE ACRES PRIVATE LIMITED","rate":12,"pays":"Yearly","matures":"2027-01-01","face":10,"issued":"2022-01-01"},
 "INE0LWX08018":{"name":"AMPLUS EON PRIVATE LIMITED","rate":10,"pays":"Yearly","matures":"2049-06-18","face":10,"issued":"2024-06-19"},

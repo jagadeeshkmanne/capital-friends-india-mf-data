@@ -25,6 +25,7 @@
 "INE2D8M07026":{"name":"LONGIVITATE TECHNOLOGIES PRIVATE LIMITED","rate":13.9,"pays":"Monthly","matures":"2028-07-01","face":100000,"issued":"2026-06-24"},
 "INE2D8M07034":{"name":"LONGIVITATE TECHNOLOGIES PRIVATE LIMITED","rate":13.9,"pays":"Monthly","matures":"2028-08-31","face":100000,"issued":"2026-09-28"},
 "INE2D9208014":{"name":"MOKSHAMULTIVERSE PRIVATE LIMITED","rate":0.0001,"matures":"2035-09-18","face":100,"issued":"2025-09-18"},
+"INE2D9208022":{"name":"MOKSHAMULTIVERSE PRIVATE LIMITED","rate":0.0001,"matures":"2036-01-21","face":100,"issued":"2026-01-21"},
 "INE2DBF08012":{"name":"QZENSE LABS PRIVATE LIMITED","matures":"2028-04-29","face":5000,"issued":"2025-07-14"},
 "INE2DBF08020":{"name":"QZENSE LABS PRIVATE LIMITED","rate":3,"pays":"Yearly","matures":"2028-01-01","face":5000,"issued":"2025-01-02"},
 "INE2DCS08013":{"name":"GREENDAY FARMER SOLUTIONS PRIVATE LIMITED","rate":0.01,"pays":"At maturity","matures":"2027-01-14","face":1000,"issued":"2025-01-15"},

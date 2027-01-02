@@ -372,6 +372,13 @@
 "INE24RU07AX0":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":12.15,"pays":"Yearly","matures":"2031-08-28","face":1000,"issued":"2026-08-28"},
 "INE24RU07AY8":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":11.75,"pays":"Monthly","matures":"2031-08-28","face":1000,"issued":"2026-08-28"},
 "INE24RU07AZ5":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":12,"pays":"Monthly","matures":"2031-08-28","face":1000,"issued":"2026-08-28"},
+"INE24RU07BA6":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":11.9,"pays":"At maturity","matures":"2032-02-28","face":1000,"issued":"2026-08-28"},
+"INE24RU07BB4":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":12.15,"pays":"Monthly","matures":"2031-09-28","face":1000,"issued":"2026-09-28"},
+"INE24RU07BC2":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":11.75,"pays":"Monthly","matures":"2031-09-28","face":1000,"issued":"2026-09-28"},
+"INE24RU07BD0":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":12,"pays":"Monthly","matures":"2031-09-28","face":1000,"issued":"2026-09-28"},
+"INE24RU07BE8":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":12.25,"pays":"Monthly","matures":"2031-09-28","face":1000,"issued":"2026-09-28"},
+"INE24RU07BF5":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":12.5,"pays":"Monthly","matures":"2031-09-28","face":1000,"issued":"2026-09-28"},
+"INE24RU07BG3":{"name":"RICHMAX FINVEST PRIVATE LIMITED","rate":11.9,"pays":"At maturity","matures":"2032-03-28","face":1000,"issued":"2026-09-28"},
 "INE24ZD07017":{"name":"SIARA LOGISTEX PRIVATE LIMITED","rate":16.5,"pays":"Quarterly","matures":"2028-06-12","face":100000,"issued":"2025-05-13"},
 "INE24ZD07025":{"name":"SIARA LOGISTEX PRIVATE LIMITED","rate":16.5,"pays":"Quarterly","matures":"2028-03-31","face":100000,"issued":"2026-03-23"}
 },"credit":"Data: Capital Friends (https://capitalfriends.in) - free to use with this credit, CC BY 4.0"}

@@ -79,6 +79,7 @@
 "INE2MDJ08110":{"name":"ALCOWAVE ETHANOL PRIVATE LIMITED","matures":"2035-11-16","face":20000,"issued":"2025-11-17"},
 "INE2MDJ08128":{"name":"ALCOWAVE ETHANOL PRIVATE LIMITED","matures":"2036-03-30","face":20000,"issued":"2026-03-31"},
 "INE2MDJ08136":{"name":"ALCOWAVE ETHANOL PRIVATE LIMITED","matures":"2036-06-12","face":20000,"issued":"2026-06-13"},
+"INE2MEQ07016":{"name":"ABR CAFE AND BAKERS PRIVATE LIMITED","rate":15,"pays":"Monthly","matures":"2028-05-31","face":100000,"issued":"2025-05-31"},
 "INE2MH508018":{"name":"SUNRAYS INFRA SPACE TWO LIMITED","matures":"2045-09-11","face":100,"issued":"2025-09-11"},
 "INE2MKI08018":{"name":"DUNE ETHANOL PRIVATE LIMITED","matures":"2032-10-05","face":20000,"issued":"2022-10-06"},
 "INE2MKI08026":{"name":"DUNE ETHANOL PRIVATE LIMITED","matures":"2033-12-14","face":20000,"issued":"2023-12-15"},

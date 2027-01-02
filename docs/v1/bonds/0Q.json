@@ -103,6 +103,7 @@
 "INE0QDR07045":{"name":"PETFULLY YOURS PRIVATE LIMITED","rate":13.6,"pays":"Monthly","matures":"2027-02-15","face":100000,"issued":"2024-09-23"},
 "INE0QDW07011":{"name":"DANUB HOMES PRIVATE LIMITED","rate":10,"pays":"Quarterly","matures":"2031-01-31","face":100000,"issued":"2025-02-07"},
 "INE0QEL08010":{"name":"CASAGRAND BLUE HORIZON PRIVATE LIMITED","rate":0,"pays":"Yearly","matures":"2035-10-30","face":10,"issued":"2025-10-30"},
+"INE0QEL08028":{"name":"CASAGRAND BLUE HORIZON PRIVATE LIMITED","rate":0,"pays":"At maturity","matures":"2036-08-31","face":10,"issued":"2026-09-01"},
 "INE0QEP07013":{"name":"BIRCH REAL ESTATE PRIVATE LIMITED","rate":12,"pays":"Quarterly","matures":"2031-02-28","face":100000,"issued":"2026-02-17"},
 "INE0QEP07021":{"name":"BIRCH REAL ESTATE PRIVATE LIMITED","rate":12,"pays":"Quarterly","matures":"2030-03-31","face":100000,"issued":"2026-02-17"},
 "INE0QEP07039":{"name":"BIRCH REAL ESTATE PRIVATE LIMITED","matures":"2033-02-17","face":100000,"issued":"2026-02-17"},

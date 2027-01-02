@@ -64,6 +64,7 @@
 "INE0GIS07027":{"name":"RAGHVENDRA CONSTRUCTION COMPANY PRIVATE LIMITED","matures":"2027-07-01","face":100000,"issued":"2021-07-02"},
 "INE0GJH07010":{"name":"HOME & SOUL INFRATECH PRIVATE LIMITED","matures":"2027-02-18","face":1000000,"issued":"2022-02-19"},
 "INE0GLI07014":{"name":"MARINE DRIVE DEVELOPERS PRIVATE LIMITED","pays":"At maturity","matures":"2027-03-18","face":100000,"issued":"2022-03-19"},
+"INE0GLK07036":{"name":"FINCV CAPITAL PRIVATE LIMITED","rate":11.84,"pays":"Monthly","matures":"2031-06-12","face":1000,"issued":"2026-06-12"},
 "INE0GM607029":{"name":"VASUDHAIVA KUTUMBAKAM GROUP PRIVATE LIMITED","rate":13.95,"pays":"Monthly","matures":"2025-10-31","face":500000,"issued":"2024-05-06"},
 "INE0GM607037":{"name":"VASUDHAIVA KUTUMBAKAM GROUP PRIVATE LIMITED","rate":13.95,"pays":"Monthly","matures":"2027-02-28","face":1000000,"issued":"2024-10-03"},
 "INE0GM607045":{"name":"VASUDHAIVA KUTUMBAKAM GROUP PRIVATE LIMITED","rate":13.95,"pays":"Monthly","matures":"2027-02-28","face":1000000,"issued":"2025-04-04"},
